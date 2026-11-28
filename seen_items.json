@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/",
-    "title": "Japan Airlines suffers third-party data breach exposing passenger info",
-    "link": "https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/",
-    "published": "Thu, 29 Oct 2026 18:08:04 -0400",
-    "source": "BleepingComputer",
-    "summary": "Japan Airlines (JAL) has announced that a data breach at Amadeus&#x27;s Passenger Service System exposed the data of about 92,000 customers. [...]",
-    "created_at": "2026-10-29T22:31:04.572024+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
-    "title": "Hugging Face malware campaign returns to hijack GPUs for crypto mining",
-    "link": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
-    "published": "Thu, 29 Oct 2026 18:09:24 -0400",
-    "source": "BleepingComputer",
-    "summary": "A crypto-mining campaign abusing Hugging Face models returned days after takedown, hijacking GPU servers and planting backdoors, with one model downloaded over 28,000 times. Separately, a fake Solana starter kit on GitHub is positioned to trick AI co",
-    "created_at": "2026-10-29T22:31:15.971990+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/",
     "title": "Binance probes potential $5.8 billion crypto-theft hack",
     "link": "https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/",
