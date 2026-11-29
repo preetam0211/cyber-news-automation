@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
-    "title": "TeamViewer Flaw Lets Remote Computers Attack Users Who Connect to Control Them",
-    "link": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
-    "published": "Fri, 30 Oct 2026 20:47:28 +0530",
-    "source": "The Hacker News",
-    "summary": "TeamViewer has fixed a flaw that lets the machine being controlled in a remote session attack the computer that connected to control it. In a TeamViewer session, the computer that connects and takes control is the viewer, and the machine it controls ",
-    "created_at": "2026-10-30T17:01:40.289616+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
     "title": "Chinese Hackers Use AI-Powered ARTEX to Target Over 200 Organizations Worldwide",
     "link": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
