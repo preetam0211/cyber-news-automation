@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/10/syrian-hacker-behind-fake-tweet-that.html",
-    "title": "Syrian Hacker Behind Fake Tweet That Triggered $136 Billion Market Drop Gets 42 Months in Prison",
-    "link": "https://thehackernews.com/2026/10/syrian-hacker-behind-fake-tweet-that.html",
-    "published": "Fri, 30 Oct 2026 16:10:45 +0530",
-    "source": "The Hacker News",
-    "summary": "Ahmad Umar Agha, a Syrian Electronic Army hacker known online as &quot;Th3Pr0,&quot; has been sentenced by a U.S. federal court to 42 months in prison for his role in a hacking conspiracy that targeted Western news outlets.\n\nThe conspiracy was organi",
-    "created_at": "2026-10-30T12:31:09.638736+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html",
-    "title": "Why Urgent Security Fixes Aren't Fixed. Observe, Prove, Act, Confirm Gets Them Moving",
-    "link": "https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html",
-    "published": "Fri, 30 Oct 2026 17:28:53 +0530",
-    "source": "The Hacker News",
-    "summary": "The alert is critical. The fix is known. And the ticket sits in a queue for days. Security teams understand the risk, but the people who keep applications available need proof that the change won’t break anything. \n\nTheir concerns are practical. An I",
-    "created_at": "2026-10-30T12:31:22.723129+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html",
-    "title": "Trezor Warns of Suspected Hardware Implant in One of Its Wallets Sold by CryptoBilis",
-    "link": "https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html",
-    "published": "Fri, 30 Oct 2026 17:51:56 +0530",
-    "source": "The Hacker News",
-    "summary": "A Trezor Safe 5 hardware wallet bought from the reseller CryptoBilis has an extra circuit board that sends out the recovery phrase over a mobile network, a customer has reported.\n\nTrezor has not yet examined the device. It is telling everyone who bou",
-    "created_at": "2026-10-30T12:31:29.535899+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169682",
     "title": "Hackers Weaponize OpenAI API in NIK C2 Framework for Credential Theft and Remote System Control",
     "link": "https://cybersecuritynews.com/hackers-weaponize-openai-api/",
