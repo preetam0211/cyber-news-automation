@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/",
-    "title": "Drupal warns of critical Commerce Core flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/",
-    "published": "Fri, 30 Oct 2026 06:16:07 -0400",
-    "source": "BleepingComputer",
-    "summary": "Drupal warned admins to patch a critical access bypass vulnerability in the Commerce Core module that attackers are exploiting in the wild. [...]",
-    "created_at": "2026-10-30T10:31:04.982581+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169697",
     "title": "Trezor Warns of Suspected Spy Implant in Crypto Wallet That Could Steal Recovery Phrases",
     "link": "https://cybersecuritynews.com/trezor-suspected-hardware-implant/",
