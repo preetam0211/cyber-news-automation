@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=169529",
-    "title": "CISA Warns of Linux Kernel Missing Initialization Vulnerability Exploited in Attacks",
-    "link": "https://cybersecuritynews.com/linux-kernel-missing-initialization-vulnerability/",
-    "published": "Fri, 30 Oct 2026 04:10:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a Linux kernel vulnerability (CVE-2026-46300) that can help them gain control of affected systems. The flaw was added to CISA’s Known Exploited Vulnera",
-    "created_at": "2026-10-30T04:31:08.238955+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=169628",
-    "title": "Accenture Contractor Allegedly Gave Claude AI Agent Access to Secure Pentagon Network",
-    "link": "https://cybersecuritynews.com/accenture-contractor-allegedly-gave-claude-access/",
-    "published": "Fri, 30 Oct 2026 04:23:08 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An Accenture employee allegedly gave a personal Claude Code AI agent administrative access to a secure U.S. Department of Defense environment, allowing it to write and deploy code. The agent reportedly operated for about two months and appears to hav",
-    "created_at": "2026-10-30T04:31:19.876101+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
     "title": "Binance Suffers Security Breach Affecting $6.3 Billion in Assets, Nearly $3 Billion Frozen",
     "link": "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
