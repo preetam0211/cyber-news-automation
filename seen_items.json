@@ -9430,5 +9430,14 @@
     "source": "BleepingComputer",
     "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
     "created_at": "2026-11-28T18:01:12.342387+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176669",
+    "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+    "link": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+    "published": "Sun, 29 Nov 2026 02:23:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported getting unfamiliar device alerts even though they had",
+    "created_at": "2026-11-29T02:31:06.139912+00:00"
   }
 ]
