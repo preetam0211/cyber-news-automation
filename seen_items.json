@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
-    "title": "Chinese Hackers Use AI-Powered ARTEX to Target Over 200 Organizations Worldwide",
-    "link": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
-    "published": "Fri, 30 Oct 2026 22:28:44 +0530",
-    "source": "The Hacker News",
-    "summary": "Chinese state-sponsored threat actors have been observed using a Go-based artificial intelligence (AI)-powered penetration testing framework called ARTEX in attacks aimed at high-value targets simultaneously.\n\nThe activity has been attributed by Crow",
-    "created_at": "2026-10-30T18:31:15.276413+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
     "title": "Critical Linux kernel flaw allows remote root attacks on MPTCP servers",
     "link": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
