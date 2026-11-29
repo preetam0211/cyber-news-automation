@@ -9259,5 +9259,14 @@
     "source": "CybersecurityNews",
     "summary": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported getting unfamiliar device alerts even though they had",
     "created_at": "2026-11-29T02:31:06.139912+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176675",
+    "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+    "link": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+    "published": "Sun, 29 Nov 2026 11:07:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "College Board, the nonprofit that administers the SAT, disclosed a cyberattack that exposed users’ names and email addresses and allowed hackers to initiate password resets for some accounts. The attackers reached systems used to create new accounts ",
+    "created_at": "2026-11-29T11:31:04.464765+00:00"
   }
 ]
