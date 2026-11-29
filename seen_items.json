@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html",
-    "title": "WordPress RCE Flaw Draws Nearly 63,000 Attack Attempts in Just 24 Hours",
-    "link": "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html",
-    "published": "Fri, 30 Oct 2026 19:38:14 +0530",
-    "source": "The Hacker News",
-    "summary": "Threat actors have been observed attempting to exploit a high-severity security flaw in WordPress Core shortly after patches were released.\n\nThe vulnerability, which does not have a CVE identifier, relates to a case of remote code execution impacting",
-    "created_at": "2026-10-30T17:01:05.216227+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
     "title": "TeamViewer Flaw Lets Remote Computers Attack Users Who Connect to Control Them",
     "link": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
@@ -9106,5 +9097,14 @@
     "source": "BleepingComputer",
     "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
     "created_at": "2026-11-29T15:31:09.670708+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176679",
+    "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+    "link": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+    "published": "Sun, 29 Nov 2026 16:47:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New Balance Japan says up to 3.74 million customer records from its official online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company PLAID. In its November 26 breach notice, the reta",
+    "created_at": "2026-11-29T17:01:09.133303+00:00"
   }
 ]
