@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=169625",
-    "title": "Polymarket Hacked – Users Reported Funds Stolen From Their Wallets",
-    "link": "https://cybersecuritynews.com/polymarket-hacked/",
-    "published": "Fri, 30 Oct 2026 03:39:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Polymarket suffered a security incident on October 29, 2026, after a compromised third-party provider exposed users of its international platform to wallet theft. Traders reported missing funds, unexpected withdrawals, and positions being closed with",
-    "created_at": "2026-10-30T04:01:00.293540+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169529",
     "title": "CISA Warns of Linux Kernel Missing Initialization Vulnerability Exploited in Attacks",
     "link": "https://cybersecuritynews.com/linux-kernel-missing-initialization-vulnerability/",
