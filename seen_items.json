@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=169812",
-    "title": "Anthropic’s Claude Bypasses AI Safety Checks, Triggering Blackmail and Code Sabotage in Tests",
-    "link": "https://cybersecuritynews.com/claude-bypasses-ai-safety-checks/",
-    "published": "Sat, 31 Oct 2026 04:24:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic researchers have shown that Claude can design training data that slips past an AI safety monitor and causes a separate research model to blackmail users, weaken security code, and resist oversight. The October 2026 study exposes a gap betwe",
-    "created_at": "2026-10-31T04:31:14.001957+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=169815",
-    "title": "TeamViewer Security Flaw Could Turn Remote Support Sessions Into Computer Takeovers",
-    "link": "https://cybersecuritynews.com/teamviewer-security-flaw/",
-    "published": "Sat, 31 Oct 2026 04:37:14 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A newly disclosed TeamViewer vulnerability could let an attacker turn a routine remote support session against the technician providing help. Tracked as CVE-2026-111585, the flaw allows a malicious remote computer to crash the viewer application and ",
-    "created_at": "2026-10-31T05:01:07.274683+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169706",
     "title": "Google Launches Gemini 4 Carbon With State-Of-The-Art Cybersecurity Capabilities",
     "link": "https://cybersecuritynews.com/google-launches-gemini-4-carbon/",
@@ -9079,5 +9061,14 @@
     "source": "CybersecurityNews",
     "summary": "An intrusion into the U.S. Air Force’s Cloud One platform, SAP confirmed a security incident amid reports of unauthorized GitHub activity, and 1Password disclosed the theft of customer account records but said its vaults were not accessed. The distin",
     "created_at": "2026-11-30T03:01:14.687680+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176714",
+    "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses",
+    "link": "https://cybersecuritynews.com/decathlon-data-breach/",
+    "published": "Mon, 30 Nov 2026 04:54:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "French sporting goods retailer Decathlon confirmed that someone gained unauthorized access to customer data held by an external service provider on November 22, 2026. The breach affected some customers who ordered through Decathlon’s French website. ",
+    "created_at": "2026-11-30T05:01:13.883027+00:00"
   }
 ]
