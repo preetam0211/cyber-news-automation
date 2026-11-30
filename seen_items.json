@@ -9061,5 +9061,14 @@
     "source": "The Hacker News",
     "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as",
     "created_at": "2026-11-30T06:31:14.318637+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176770",
+    "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets",
+    "link": "https://cybersecuritynews.com/runescape-data-breach/",
+    "published": "Mon, 30 Nov 2026 08:07:17 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Jagex temporarily shut down login servers for RuneScape and Old School RuneScape on November 28, 2026, after detecting unauthorized access to some of its systems. The developer said it contained the breach, restored game access, and reset all authent",
+    "created_at": "2026-11-30T08:31:13.487306+00:00"
   }
 ]
