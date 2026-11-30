@@ -9070,5 +9070,59 @@
     "source": "CybersecurityNews",
     "summary": "Jagex temporarily shut down login servers for RuneScape and Old School RuneScape on November 28, 2026, after detecting unauthorized access to some of its systems. The developer said it contained the breach, restored game access, and reset all authent",
     "created_at": "2026-11-30T08:31:13.487306+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175453",
+    "title": "Top 10 Best Zero Trust Network Access (ZTNA) Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-ztna-solutions-2/",
+    "published": "Mon, 30 Nov 2026 08:31:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "ZTNA swaps the VPN’s blanket trust get on the network and you can reach the lot for per-session access to individual apps, verified against identity and device posture every time. But the label stretches from a pillar inside a full SASE fabric down t",
+    "created_at": "2026-11-30T09:01:14.755046+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175512",
+    "title": "Top 10 Best Zero Trust Security Platforms in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-zero-trust-platforms/",
+    "published": "Mon, 30 Nov 2026 08:34:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Zero trust is an architecture, not a product off the shelf “never trust, always verify, assume breach” so vendors arrive at it from different pillars: identity, network, device, or data. No one platform ships the whole architecture; you build it from",
+    "created_at": "2026-11-30T09:01:20.965074+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175554",
+    "title": "Top 10 Best AI Security (AI-SPM / LLM Security) Tools in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-ai-security-tools/",
+    "published": "Mon, 30 Nov 2026 08:36:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "“AI security” has become one label stretched over several separate problems: shielding LLM apps from prompt injection at runtime, finding and governing AI assets (AI-SPM), hardening the model supply chain, and red-teaming models before they ship. Few",
+    "created_at": "2026-11-30T09:01:31.210850+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176728",
+    "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
+    "link": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/",
+    "published": "Mon, 30 Nov 2026 08:50:23 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), allows unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress websites. WordPress administrators should update the plugin to 3.24.2 or later, even if they have ",
+    "created_at": "2026-11-30T09:01:42.783566+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+    "source": "BleepingComputer",
+    "summary": "Canadian domain name registrar easyDNS says attackers stole some customers&#x27; personal information and AWS keys after breaching its AWS account last week. [...]",
+    "created_at": "2026-11-30T09:01:54.204061+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176752",
+    "title": "Critical RubyGems Vulnerability Could Let Attackers Execute Code on Package Registry Servers",
+    "link": "https://cybersecuritynews.com/critical-rubygems-vulnerability/",
+    "published": "Mon, 30 Nov 2026 08:57:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "RubyGems.org disclosed a critical package upload flaw that could let authenticated attackers execute code on registry servers by exploiting how gem metadata is processed. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9",
+    "created_at": "2026-11-30T09:02:05.783953+00:00"
   }
 ]
