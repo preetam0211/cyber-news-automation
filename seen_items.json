@@ -9205,5 +9205,14 @@
     "source": "CybersecurityNews",
     "summary": "An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender runni",
     "created_at": "2026-11-30T15:01:15.062621+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "title": "AI agents can cut security corners—and you wouldn’t even notice",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "published": "Mon, 30 Nov 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI",
+    "created_at": "2026-11-30T15:31:16.292747+00:00"
   }
 ]
