@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-    "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
-    "link": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-    "published": "Sat, 31 Oct 2026 08:50:09 -0400",
-    "source": "BleepingComputer",
-    "summary": "Blockchain analytics firm Chainalysis disclosed a data breach after attackers used &quot;offensive agentic techniques&quot; to access internal systems and tools, exposing customer names, email addresses, user IDs, and organizational roles. [...]",
-    "created_at": "2026-10-31T13:01:08.103664+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
     "title": "From Beginner to Bug Hunter: Learning Cybersecurity in the AI Era.",
     "link": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
@@ -9169,5 +9160,32 @@
     "source": "The Hacker News",
     "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it&#x27;s immediately discontinuing the tool following its abuse b",
     "created_at": "2026-11-30T12:31:22.889282+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "published": "Mon, 30 Nov 2026 07:39:54 -0500",
+    "source": "BleepingComputer",
+    "summary": "An automated AI-powered credential theft campaign dubbed &quot;React2Keys&quot; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+    "created_at": "2026-11-30T13:01:32.853508+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176881",
+    "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fix",
+    "link": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
+    "published": "Mon, 30 Nov 2026 12:46:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenAI has unveiled its Daybreak plugin for Codex, giving security teams a single place to scan code, investigate complex vulnerabilities, and review proposed fixes. The plugin can bring findings from existing security tools into Codex, where teams c",
+    "created_at": "2026-11-30T13:02:10.023656+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176951",
+    "title": "Hackers Build 818 Fake Bank Websites to Trick Customers Into Giving Up Their Passwords",
+    "link": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
+    "published": "Mon, 30 Nov 2026 12:56:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A phishing operation built 818 fake bank websites to steal online banking passwords from customers of more than 170 U.S. banks and credit unions. Many of the sites copied regional and community lenders, and most used the .icu domain ending. The campa",
+    "created_at": "2026-11-30T13:02:19.961420+00:00"
   }
 ]
