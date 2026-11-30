@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/",
-    "title": "Reddit to lock content behind logins to fight scrapers",
-    "link": "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/",
-    "published": "Sat, 31 Oct 2026 10:05:15 -0400",
-    "source": "BleepingComputer",
-    "summary": "Reddit announced in a post by co-founder Steve Huffman that the site will gradually become a &quot;logged-in service,&quot; offering limited access to visitors without accounts. [...]",
-    "created_at": "2026-10-31T14:31:15.711460+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
     "title": "New Android SMS of Death exploit can remotely crash unpatched phones",
     "link": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
@@ -9205,5 +9196,14 @@
     "source": "CybersecurityNews",
     "summary": "Researchers tracked 10,848 services running autonomous AI hacking frameworks across 8,105 hosts worldwide in a November 24 snapshot. The study separately examined evidence from 128 AI-assisted intrusions, including activity targeting cryptocurrency e",
     "created_at": "2026-11-30T14:31:13.057327+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177022",
+    "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
+    "link": "https://cybersecuritynews.com/one-click-google-account/",
+    "published": "Mon, 30 Nov 2026 14:35:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender runni",
+    "created_at": "2026-11-30T15:01:15.062621+00:00"
   }
 ]
