@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
-    "title": "From Beginner to Bug Hunter: Learning Cybersecurity in the AI Era.",
-    "link": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
-    "published": "Sat, 31 Oct 2026 09:10:19 -0400",
-    "source": "BleepingComputer",
-    "summary": "[...]",
-    "created_at": "2026-10-31T13:31:15.076034+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/",
     "title": "Reddit to lock content behind logins to fight scrapers",
     "link": "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/",
@@ -9187,5 +9178,23 @@
     "source": "CybersecurityNews",
     "summary": "A phishing operation built 818 fake bank websites to steal online banking passwords from customers of more than 170 U.S. banks and credit unions. Many of the sites copied regional and community lenders, and most used the .icu domain ending. The campa",
     "created_at": "2026-11-30T13:02:19.961420+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "published": "Mon, 30 Nov 2026 17:53:02 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin&#x27;s OAuth2 login.\n\nThe maintainers disclosed",
+    "created_at": "2026-11-30T13:31:11.207695+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "published": "Mon, 30 Nov 2026 08:08:08 -0500",
+    "source": "BleepingComputer",
+    "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+    "created_at": "2026-11-30T13:31:23.397622+00:00"
   }
 ]
