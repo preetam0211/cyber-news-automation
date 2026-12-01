@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-    "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist",
-    "link": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-    "published": "Sun, 01 Nov 2026 12:14:27 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Federal Bureau of Investigation (FBI) has officially attributed the theft of more than $6 billion in virtual assets to TraderTraitor, a North Korea-aligned elite hacking group also tracked as Jade Sleet, Pressure Chollima, PUKCHONG, Slow Pis",
-    "created_at": "2026-11-01T08:01:12.866314+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
     "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection",
     "link": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
@@ -9367,5 +9358,14 @@
     "source": "BleepingComputer",
     "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labe",
     "created_at": "2026-12-01T07:31:22.853876+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177155",
+    "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies",
+    "link": "https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/",
+    "published": "Tue, 01 Dec 2026 07:44:38 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) says hackers are using AI tools such as ARTEX, PentAGI, and HexStrike to run cyberattacks faster and at greater scale. In a November 30 alert, CISA said it had observed and responded to",
+    "created_at": "2026-12-01T08:01:14.658771+00:00"
   }
 ]
