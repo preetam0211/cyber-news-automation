@@ -9322,5 +9322,23 @@
     "source": "CybersecurityNews",
     "summary": "An iPhone app that claimed to check mobile signal and call quality spent about six months on Apple’s App Store before researchers exposed it as spyware. The app, called MySupport, could turn on the microphone to record nearby sounds, track the phone’",
     "created_at": "2026-12-01T03:31:21.207624+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177129",
+    "title": "Anthropic’s Claude Discovers Theoretical Attack on NIST Post-Quantum Cryptography Standards",
+    "link": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
+    "published": "Tue, 01 Dec 2026 04:03:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic has published research from an unreleased Claude model that identifies a theoretical quantum attack on some of the mathematics behind two NIST post-quantum cryptography standards. The research does not show how to break either standard at t",
+    "created_at": "2026-12-01T04:31:11.136083+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177133",
+    "title": "Google Authenticator Update Crashes on iPhones, Then Locks Users Out of Accounts",
+    "link": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
+    "published": "Tue, 01 Dec 2026 04:23:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Google Authenticator update released on November 30, 2026, is crashing on some iPhones running iOS 27, leaving users unable to sign in to accounts that require a one-time code. People who installed version 5.2.2 say the app shows its logo and close",
+    "created_at": "2026-12-01T04:31:15.909635+00:00"
   }
 ]
