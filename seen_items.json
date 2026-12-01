@@ -9358,5 +9358,23 @@
     "source": "The Hacker News",
     "summary": "A crafted USB device can make an unpatched Linux machine run an attacker&#x27;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed &quot;USB2Shell,&quot; is ",
     "created_at": "2026-12-01T08:31:12.659893+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177137",
+    "title": "FBI Launches 90-Day Countershift Campaign to Combat AI-Driven Cyberattacks and Credential Theft",
+    "link": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
+    "published": "Tue, 01 Dec 2026 08:54:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The FBI launched Countershift on November 30, 2026, a 90-day national cyber defense campaign to help businesses, utilities, and local governments respond to faster cyberattacks, credential theft, and identity fraud. The campaign runs through March 1,",
+    "created_at": "2026-12-01T09:01:14.104304+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177149",
+    "title": "Microsoft Revamps Azure and Entra ID Bug Bounty Programs, Offers Up to $100,000 for Critical Flaws",
+    "link": "https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/",
+    "published": "Tue, 01 Dec 2026 08:58:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has revamped its Azure and Identity bug bounty programs, moving Microsoft Entra ID into the Identity program and changing how it sets rewards for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards of up to $100,000 ",
+    "created_at": "2026-12-01T09:01:25.632955+00:00"
   }
 ]
