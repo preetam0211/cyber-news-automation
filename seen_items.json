@@ -9538,5 +9538,23 @@
     "source": "BleepingComputer",
     "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help de",
     "created_at": "2026-12-01T15:31:15.066362+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "published": "Tue, 01 Dec 2026 21:10:23 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent&#x27;s reach.\n\nAfter one approval from the developer, a ",
+    "created_at": "2026-12-01T16:31:13.325906+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+    "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "published": "Tue, 01 Dec 2026 11:10:33 -0500",
+    "source": "BleepingComputer",
+    "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+    "created_at": "2026-12-01T16:31:18.115601+00:00"
   }
 ]
