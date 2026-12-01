@@ -9304,5 +9304,23 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before they merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes developers can commit, and c",
     "created_at": "2026-12-01T02:01:11.967082+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+    "source": "The Hacker News",
+    "summary": "A quantum algorithm found by Anthropic&#x27;s unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes ar",
+    "created_at": "2026-12-01T03:31:09.091990+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177125",
+    "title": "Spyware Hid in Apple’s App Store for Six Months, Could Steal WhatsApp Chats and Record Users",
+    "link": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/",
+    "published": "Tue, 01 Dec 2026 03:22:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An iPhone app that claimed to check mobile signal and call quality spent about six months on Apple’s App Store before researchers exposed it as spyware. The app, called MySupport, could turn on the microphone to record nearby sounds, track the phone’",
+    "created_at": "2026-12-01T03:31:21.207624+00:00"
   }
 ]
