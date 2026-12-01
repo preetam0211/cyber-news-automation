@@ -9592,5 +9592,14 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft began rolling out an extra verification step for Microsoft Entra ID users who rely on text messages or voice calls for multifactor authentication (MFA). The worldwide rollout began in mid-November 2026, according to Microsoft Message Center",
     "created_at": "2026-12-01T17:31:20.177038+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "published": "Tue, 01 Dec 2026 12:50:15 -0500",
+    "source": "BleepingComputer",
+    "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+    "created_at": "2026-12-01T18:01:16.390488+00:00"
   }
 ]
