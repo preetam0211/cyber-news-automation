@@ -9619,5 +9619,14 @@
     "source": "BleepingComputer",
     "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
     "created_at": "2026-12-01T21:01:09.138090+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "published": "Tue, 01 Dec 2026 16:59:05 -0500",
+    "source": "BleepingComputer",
+    "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers&#x27; API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+    "created_at": "2026-12-01T22:01:12.772975+00:00"
   }
 ]
