@@ -9340,5 +9340,32 @@
     "source": "The Hacker News",
     "summary": "Google on Monday said it&#x27;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.",
     "created_at": "2026-12-01T06:31:12.680449+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+    "source": "The Hacker News",
+    "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin",
+    "created_at": "2026-12-01T07:31:00.286716+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "published": "Tue, 01 Dec 2026 11:56:48 +0530",
+    "source": "The Hacker News",
+    "summary": "A breach of Canada&#x27;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, ",
+    "created_at": "2026-12-01T07:31:11.305385+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "published": "Tue, 01 Dec 2026 02:00:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labe",
+    "created_at": "2026-12-01T07:31:22.853876+00:00"
   }
 ]
