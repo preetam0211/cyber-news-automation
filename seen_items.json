@@ -9601,5 +9601,14 @@
     "source": "BleepingComputer",
     "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
     "created_at": "2026-12-01T18:01:16.390488+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "published": "Tue, 01 Dec 2026 13:07:57 -0500",
+    "source": "BleepingComputer",
+    "summary": "Canada&#x27;s federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+    "created_at": "2026-12-01T18:31:07.151499+00:00"
   }
 ]
