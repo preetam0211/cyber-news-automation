@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
-    "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection",
-    "link": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
-    "published": "Sun, 01 Nov 2026 12:32:58 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of what has been described as a &quot;highly sophisticated infection chain&quot; targeting government organizations in Asia.\n\nThe activity, detailed by Kaspersky this week, targeted a custom Windows 10",
-    "created_at": "2026-11-01T08:01:22.886793+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-    "title": "Hackers Steal About $2.7 Million From Polymarket Traders via Hijacked DebugBear Script",
-    "link": "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-    "published": "Sun, 01 Nov 2026 12:55:40 +0530",
-    "source": "The Hacker News",
-    "summary": "Malicious code on the website of prediction market Polymarket sold some signed-in traders&#x27; positions and moved their funds to the hackers on October 29. The code had replaced a page-speed script that the site loaded from an outside company.\n\nPol",
-    "created_at": "2026-11-01T08:01:34.869253+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
     "title": "CVSS 10.0 LXD, MicroCloud Flaw Lets Attackers Impersonate Trusted Clients Without a Private Key",
     "link": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
@@ -9367,5 +9349,14 @@
     "source": "CybersecurityNews",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) says hackers are using AI tools such as ARTEX, PentAGI, and HexStrike to run cyberattacks faster and at greater scale. In a November 30 alert, CISA said it had observed and responded to",
     "created_at": "2026-12-01T08:01:14.658771+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "published": "Tue, 01 Dec 2026 13:08:25 +0530",
+    "source": "The Hacker News",
+    "summary": "A crafted USB device can make an unpatched Linux machine run an attacker&#x27;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed &quot;USB2Shell,&quot; is ",
+    "created_at": "2026-12-01T08:31:12.659893+00:00"
   }
 ]
