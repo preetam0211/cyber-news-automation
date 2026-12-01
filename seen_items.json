@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=169957",
-    "title": "Hacktober – Cyberattack Wave Hits PHP, Node.js, Binance, LiteLLM, Pentagon, and a Few More",
-    "link": "https://cybersecuritynews.com/hacktober-cyberattack-wave/",
-    "published": "Sun, 01 Nov 2026 05:24:22 +0000",
-    "source": "CybersecurityNews",
-    "summary": "October brought a heavy run of cybersecurity disclosures involving cryptocurrency exchanges, web servers, AI tools, software packages, government records, and grocery chains. Binance investigated billions of dollars in unauthorized transactions, PHP ",
-    "created_at": "2026-11-01T06:01:11.629774+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=169960",
-    "title": "FBI Confirms North Korean Hackers Responsible for $6 Billion+ Binance Attack",
-    "link": "https://cybersecuritynews.com/fbi-confirms-north-korean-hackers/",
-    "published": "Sun, 01 Nov 2026 05:48:16 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Federal Bureau of Investigation has confirmed that North Korean hackers stole more than $6 billion in virtual assets from Binance on or about October 29, 2026. The agency tracks the activity as TraderTraitor, linking the cryptocurrency theft to a",
-    "created_at": "2026-11-01T06:01:23.047115+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
     "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist",
     "link": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
@@ -9349,5 +9331,14 @@
     "source": "The Hacker News",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe ",
     "created_at": "2026-12-01T05:31:16.861072+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "published": "Tue, 01 Dec 2026 10:57:31 +0530",
+    "source": "The Hacker News",
+    "summary": "Google on Monday said it&#x27;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.",
+    "created_at": "2026-12-01T06:31:12.680449+00:00"
   }
 ]
