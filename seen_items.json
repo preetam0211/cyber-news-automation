@@ -9610,5 +9610,14 @@
     "source": "BleepingComputer",
     "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
     "created_at": "2026-12-01T20:01:15.961392+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "published": "Tue, 01 Dec 2026 15:35:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+    "created_at": "2026-12-01T21:01:09.138090+00:00"
   }
 ]
