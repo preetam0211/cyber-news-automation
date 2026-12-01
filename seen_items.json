@@ -9475,5 +9475,41 @@
     "source": "CybersecurityNews",
     "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earl",
     "created_at": "2026-12-01T12:31:14.013500+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "published": "Tue, 01 Dec 2026 18:06:27 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftwar",
+    "created_at": "2026-12-01T13:31:12.046620+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177256",
+    "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
+    "link": "https://cybersecuritynews.com/hackers-target-water-and-energy-systems/",
+    "published": "Tue, 01 Dec 2026 12:42:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limit",
+    "created_at": "2026-12-01T13:31:23.482691+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177278",
+    "title": "Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data",
+    "link": "https://cybersecuritynews.com/hackers-trick-gta-vi-players/",
+    "published": "Tue, 01 Dec 2026 13:07:41 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console. Instead, it installs an inform",
+    "created_at": "2026-12-01T13:31:35.983709+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "published": "Tue, 01 Dec 2026 08:08:08 -0500",
+    "source": "BleepingComputer",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+    "created_at": "2026-12-01T13:31:42.127033+00:00"
   }
 ]
