@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/",
-    "title": "Alpine Linux rebuilds GitLab after attempted RCE attack",
-    "link": "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/",
-    "published": "Sun, 01 Nov 2026 10:11:21 -0500",
-    "source": "BleepingComputer",
-    "summary": "Hackers attempted to exploit a critical GitLab vulnerability in Alpine Linux&#x27;s development infrastructure on October 20-21, prompting the open-source project to rebuild its GitLab server and reset all passwords over concerns of a possible compro",
-    "created_at": "2026-11-01T15:31:05.204989+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
     "title": "FBI links $6.3 billion Binance crypto heist to North Korean hackers",
     "link": "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
@@ -9538,5 +9529,14 @@
     "source": "BleepingComputer",
     "summary": "JERA, Japan&#x27;s largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
     "created_at": "2026-12-01T14:31:28.542341+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "published": "Tue, 01 Dec 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help de",
+    "created_at": "2026-12-01T15:31:15.066362+00:00"
   }
 ]
