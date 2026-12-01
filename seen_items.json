@@ -9376,5 +9376,41 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has revamped its Azure and Identity bug bounty programs, moving Microsoft Entra ID into the Identity program and changing how it sets rewards for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards of up to $100,000 ",
     "created_at": "2026-12-01T09:01:25.632955+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177163",
+    "title": "Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline",
+    "link": "https://cybersecuritynews.com/canada-government-network-breach/",
+    "published": "Tue, 01 Dec 2026 09:04:26 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Canada says it detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline to install security patches. The Office of the Chief Information Officer sai",
+    "created_at": "2026-12-01T09:31:08.224464+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177172",
+    "title": "React2Keys Hackers Exploit React2Shell to Steal 50,000 Credentials From Over 19,000 Servers",
+    "link": "https://cybersecuritynews.com/react2keys-hackers-exploit-react2shell/",
+    "published": "Tue, 01 Dec 2026 09:14:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A credential theft campaign called React2Keys exploited the critical React2Shell vulnerability to steal more than 50,000 credentials across more than 19,000 reported victims. The stolen data included cloud access keys, database passwords, AI service ",
+    "created_at": "2026-12-01T09:31:12.726369+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177178",
+    "title": "New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB",
+    "link": "https://cybersecuritynews.com/new-usb2shell-attack/",
+    "published": "Tue, 01 Dec 2026 09:22:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A malicious USB device can make an unpatched Linux system run commands as root, the operating system’s highest level of access. The flaw, dubbed usb2shell and tracked as CVE-2026-98232, kicks in when the Linux kernel automatically checks a newly conn",
+    "created_at": "2026-12-01T09:31:17.382017+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177183",
+    "title": "easyDNS Data Breach Exposes Customer AWS Keys and Password Hashes for 28,941 Mailboxes",
+    "link": "https://cybersecuritynews.com/easydns-data-breach/",
+    "published": "Tue, 01 Dec 2026 09:23:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Canadian domain registrar easyDNS disclosed a data breach that exposed customer Amazon Web Services (AWS) access keys, contact information, and password hashes for 28,941 easyMail mailboxes across 14,780 domains. The AWS keys came from customers who ",
+    "created_at": "2026-12-01T09:31:21.832933+00:00"
   }
 ]
