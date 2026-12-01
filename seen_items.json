@@ -9574,5 +9574,23 @@
     "source": "CybersecurityNews",
     "summary": "Central banks warn that faster, more sophisticated cyberattacks could disrupt the systems that move money between banks, businesses, and consumers. More than 70% of central banks surveyed by OMFIF and Giesecke+Devrient said a complete, 24-hour failur",
     "created_at": "2026-12-01T17:01:41.701269+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "published": "Tue, 01 Dec 2026 22:20:26 +0530",
+    "source": "The Hacker News",
+    "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n&quot;A vulnerability",
+    "created_at": "2026-12-01T17:31:14.265106+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177348",
+    "title": "Microsoft to Add Extra Validation Step for Entra ID Users Using SMS or Voice MFA",
+    "link": "https://cybersecuritynews.com/entra-id-mfa-verification/",
+    "published": "Tue, 01 Dec 2026 17:13:28 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft began rolling out an extra verification step for Microsoft Entra ID users who rely on text messages or voice calls for multifactor authentication (MFA). The worldwide rollout began in mid-November 2026, according to Microsoft Message Center",
+    "created_at": "2026-12-01T17:31:20.177038+00:00"
   }
 ]
