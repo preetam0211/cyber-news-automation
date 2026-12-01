@@ -9340,5 +9340,14 @@
     "source": "CybersecurityNews",
     "summary": "A Google Authenticator update released on November 30, 2026, is crashing on some iPhones running iOS 27, leaving users unable to sign in to accounts that require a one-time code. People who installed version 5.2.2 say the app shows its logo and close",
     "created_at": "2026-12-01T04:31:15.909635+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe ",
+    "created_at": "2026-12-01T05:31:16.861072+00:00"
   }
 ]
