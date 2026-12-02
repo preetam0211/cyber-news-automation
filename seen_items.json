@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=169985",
-    "title": "VOLTA Malware Steals Gmail and Discord Sessions, Then Uses AI to Build Detailed Victim Profiles",
-    "link": "https://cybersecuritynews.com/volta-malware-steals-gmail/",
-    "published": "Mon, 02 Nov 2026 07:33:50 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new Windows infostealer called VOLTA does more than steal passwords. After it grabs Gmail, Discord and other logins, it asks an AI model to study the loot and write a report on how much the victim is worth. The idea is simple: steal everything, the",
-    "created_at": "2026-11-02T08:01:09.164632+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169981",
     "title": "Critical BeyondTrust Vulnerability Faces Fresh Exploitation Probes as Hackers Prepare for Mass Scanning",
     "link": "https://cybersecuritynews.com/critical-beyondtrust-vulnerability/",
