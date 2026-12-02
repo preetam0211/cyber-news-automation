@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170040",
-    "title": "Hackers Use CyberStrikeAI Agents to Automate Windows Domain Takeovers and Credential Theft",
-    "link": "https://cybersecuritynews.com/hackers-use-cyberstrikeai-agents-2/",
-    "published": "Mon, 02 Nov 2026 10:34:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are now using an AI-driven command framework called CyberStrikeAI to break into Windows networks and take over entire domains. Education organizations in Africa and Latin America were among the confirmed victims. The tool lets a language mode",
-    "created_at": "2026-11-02T11:01:21.872425+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html",
     "title": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts",
     "link": "https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html",
@@ -9583,5 +9574,14 @@
     "source": "BleepingComputer",
     "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
     "created_at": "2026-12-02T10:31:12.646561+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177602",
+    "title": "Hackers Use WhatsApp and Facebook to Target Victims With Powerful Windows Spyware",
+    "link": "https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/",
+    "published": "Wed, 02 Dec 2026 11:29:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used WhatsApp, Facebook Messenger, and email to target members of Azerbaijani civil society with custom Windows spyware. The operators sent links that appeared to lead to appeals about political prisoners or to project proposals. Known target",
+    "created_at": "2026-12-02T11:31:09.733808+00:00"
   }
 ]
