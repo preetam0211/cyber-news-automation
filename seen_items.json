@@ -9673,5 +9673,14 @@
     "source": "BleepingComputer",
     "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
     "created_at": "2026-12-02T09:01:13.904306+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that&#x27;s capable of taking control of infected devices and streaming the victim&#x27;s screen to a remote server.\n\nCampaigns distributing the malware hav",
+    "created_at": "2026-12-02T10:01:13.672753+00:00"
   }
 ]
