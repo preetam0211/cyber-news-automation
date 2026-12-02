@@ -9565,5 +9565,23 @@
     "source": "CybersecurityNews",
     "summary": "Zyxel Networks has released firmware updates to fix six vulnerabilities in five GS1200v3 series network switches. The most serious flaw, CVE-2026-109102, could let an attacker on the local network enable a debug function without knowing the switch’s ",
     "created_at": "2026-12-02T12:31:27.472232+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177721",
+    "title": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
+    "link": "https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/",
+    "published": "Wed, 02 Dec 2026 12:47:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash. Anothe",
+    "created_at": "2026-12-02T13:01:12.908840+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177678",
+    "title": "FlyLegit Malware Turns Compromised Devices Into Remote-Controlled Attack Machines",
+    "link": "https://cybersecuritynews.com/flylegit-malware/",
+    "published": "Wed, 02 Dec 2026 12:51:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "FlyLegit malware is turning Linux servers and internet-connected devices into a botnet that can flood online services with traffic and give attackers remote command access. The second capability makes an infection more serious than a simple denial-of",
+    "created_at": "2026-12-02T13:01:24.037548+00:00"
   }
 ]
