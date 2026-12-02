@@ -9619,5 +9619,14 @@
     "source": "BleepingComputer",
     "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
     "created_at": "2026-12-02T21:31:12.004475+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "published": "Wed, 02 Dec 2026 17:32:39 -0500",
+    "source": "BleepingComputer",
+    "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+    "created_at": "2026-12-02T23:01:13.478830+00:00"
   }
 ]
