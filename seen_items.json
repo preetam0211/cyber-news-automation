@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170063",
-    "title": "Hackers Exploit ChatGPT’s Popularity With Fake Billing Notices That Target Credit Cards and OTPs",
-    "link": "https://cybersecuritynews.com/fake-billing-notices/",
-    "published": "Mon, 02 Nov 2026 11:31:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are impersonating OpenAI in fake ChatGPT Plus billing emails that lead users to payment pages designed to steal credit card details and one-time passwords. The campaign combines convincing subscription warnings with a live operator who can de",
-    "created_at": "2026-11-02T12:01:58.387515+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170036",
-    "title": "Hackers Exploit Patched Synology NAS Vulnerabilities to Deploy C3RB3R Ransomware and Encrypt Files",
-    "link": "https://cybersecuritynews.com/synology-nas-vulnerabilities-c3rb3r-ransomware/",
-    "published": "Mon, 02 Nov 2026 11:49:58 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Synology NAS devices are facing C3RB3R ransomware attacks linked to 2024 security flaws, prompting the company to urge users to update outdated DiskStation Manager versions and packages. The warning followed reports from the 360 Security Team and Sol",
-    "created_at": "2026-11-02T12:02:50.550243+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170016",
-    "title": "POC Released for Windows WinSock Ancillary Privilege Escalation Vulnerability",
-    "link": "https://cybersecuritynews.com/poc-for-windows-winsock-ancillary-vulnerability/",
-    "published": "Mon, 02 Nov 2026 11:57:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A public proof-of-concept exploit for CVE-2023-21768 shows how attackers with local access can gain SYSTEM privileges through the Windows Ancillary Function Driver for WinSock. Researchers Valentina Palmiotti, known as chompie, and Ruben Boonen publi",
-    "created_at": "2026-11-02T12:03:42.581840+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170024",
-    "title": "Northflank Security Breach Leads to Unauthorized AI API Key Usage, Customers Urged to Rotate Secrets",
-    "link": "https://cybersecuritynews.com/northflank-security-breach/",
-    "published": "Mon, 02 Nov 2026 12:02:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Northflank urged customers to rotate all platform secrets after reports of unauthorized AI API key use, warning that environment variables across workloads, secret groups, and global settings may have been exposed. Northflank is investigating a secur",
-    "created_at": "2026-11-02T12:31:19.855511+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170075",
     "title": "Hackers Using Microsoft Teams Messages and Calls to Trick Users and Gain Remote Access to System",
     "link": "https://cybersecuritynews.com/microsoft-teams-messages/",
@@ -9574,5 +9538,32 @@
     "source": "CybersecurityNews",
     "summary": "A flaw in ARTEX, an open-source AI penetration testing platform, could let a malicious website turn a routine security scan against the firm running it. Endor Labs researcher Peyton Kennedy demonstrated how a malicious page could execute commands ins",
     "created_at": "2026-12-02T12:01:33.427365+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177631",
+    "title": "18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts",
+    "link": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/",
+    "published": "Wed, 02 Dec 2026 12:02:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware, could let a remote attacker take control of a vulnerable server before Windows or Linux starts. The flaw, dubbed PXECUTE and tracked as CVE-2026-97631, carries ",
+    "created_at": "2026-12-02T12:31:09.902069+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177277",
+    "title": "Windows Server LDAP Signing Bypass Flaw CVE-2026-70229 Could Enable Active Directory Takeover",
+    "link": "https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/",
+    "published": "Wed, 02 Dec 2026 12:05:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows Server flaw could let attackers make unauthorized changes in Active Directory even when domain controllers require LDAP signing. Microsoft patched CVE-2026-70229 on October 13, 2026, and rates it Critical with a CVSS base score of 8.1. Micr",
+    "created_at": "2026-12-02T12:31:19.992282+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177661",
+    "title": "Zyxel Warns of Vulnerability in Network Switches Allowing Password-Free Access for Hackers",
+    "link": "https://cybersecuritynews.com/zyxel-network-switches-vulnerability/",
+    "published": "Wed, 02 Dec 2026 12:12:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Zyxel Networks has released firmware updates to fix six vulnerabilities in five GS1200v3 series network switches. The most serious flaw, CVE-2026-109102, could let an attacker on the local network enable a debug function without knowing the switch’s ",
+    "created_at": "2026-12-02T12:31:27.472232+00:00"
   }
 ]
