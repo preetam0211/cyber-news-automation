@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170075",
-    "title": "Hackers Using Microsoft Teams Messages and Calls to Trick Users and Gain Remote Access to System",
-    "link": "https://cybersecuritynews.com/microsoft-teams-messages/",
-    "published": "Mon, 02 Nov 2026 12:33:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are using Microsoft Teams messages and voice calls to impersonate IT support staff, persuade employees to approve remote access, and move deeper into corporate networks. Two intrusions investigated by Microsoft show how a seemingly routine he",
-    "created_at": "2026-11-02T13:01:53.890125+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/",
-    "title": "Over 1,000 GitLab servers vulnerable to ongoing RCE attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/",
-    "published": "Mon, 02 Nov 2026 07:47:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Over 1,000 Internet-exposed GitLab servers are still unpatched against a maximum-severity flaw actively exploited in remote code execution attacks. [...]",
-    "created_at": "2026-11-02T13:02:45.822092+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html",
-    "title": "Is Your SOC Ready for AI Agents? A Maturity Check Before You Deploy",
-    "link": "https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html",
-    "published": "Mon, 02 Nov 2026 17:00:00 +0530",
-    "source": "The Hacker News",
-    "summary": "Forty percent of security teams now use AI every day, and another 56% are testing it. Only 4% have no plans to adopt it, according to Prophet Security&#x27;s State of AI in Security Operations 2026 survey of more than 250 CISOs, SOC leaders and pract",
-    "created_at": "2026-11-02T13:31:11.784945+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
     "title": "Critical Langflow Flaws Could Let Unauthenticated Attackers Run Code on Servers",
     "link": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
@@ -9583,5 +9556,23 @@
     "source": "CybersecurityNews",
     "summary": "FlyLegit malware is turning Linux servers and internet-connected devices into a botnet that can flood online services with traffic and give attackers remote command access. The second capability makes an infection more serious than a simple denial-of",
     "created_at": "2026-12-02T13:01:24.037548+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "published": "Wed, 02 Dec 2026 08:05:42 -0500",
+    "source": "BleepingComputer",
+    "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+    "created_at": "2026-12-02T13:31:08.370803+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177808",
+    "title": "PavokwiLoader Malware Hijacks Windows Browsers to Steal Passwords and Crypto Wallet Data",
+    "link": "https://cybersecuritynews.com/pavokwiloader-malware/",
+    "published": "Wed, 02 Dec 2026 13:16:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "PavokwiLoader, a Windows malware loader that lets attackers control browsers on a hidden desktop, can also deliver a separate infostealer that targets saved passwords, session cookies, and cryptocurrency wallet data. The two payloads put the same inf",
+    "created_at": "2026-12-02T13:31:18.479005+00:00"
   }
 ]
