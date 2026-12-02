@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html",
-    "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value",
-    "link": "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html",
-    "published": "Mon, 02 Nov 2026 11:21:07 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have discovered a new Windows infostealer malware called VOLTA-AUTODOXER (aka VOLTA) that makes use of a large language model (LLM) to rank a victim&#x27;s stolen data by their monetization value.\n\nLike other typical stealer",
-    "created_at": "2026-11-02T06:31:10.926141+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=169985",
     "title": "VOLTA Malware Steals Gmail and Discord Sessions, Then Uses AI to Build Detailed Victim Profiles",
     "link": "https://cybersecuritynews.com/volta-malware-steals-gmail/",
@@ -9655,5 +9646,23 @@
     "source": "CybersecurityNews",
     "summary": "What’s driving post-quantum cryptography isn’t a machine that’s here yet it’s “harvest now, decrypt later”: attackers hoovering up encrypted data today to crack open the moment a cryptographically useful quantum computer shows up. Now that NIST’s sta",
     "created_at": "2026-12-02T06:01:16.462839+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "published": "Wed, 02 Dec 2026 11:52:12 +0530",
+    "source": "The Hacker News",
+    "summary": "Microsoft has disclosed details of a &quot;rapid, adaptive intrusion&quot; at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n&quot;The te",
+    "created_at": "2026-12-02T07:01:10.710243+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177575",
+    "title": "Hackers Turn 450,000 Android TV Boxes Into Money-Making Machines Using Owners’ Internet",
+    "link": "https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/",
+    "published": "Wed, 02 Dec 2026 06:47:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections. Paying customers can route tr",
+    "created_at": "2026-12-02T07:01:21.781345+00:00"
   }
 ]
