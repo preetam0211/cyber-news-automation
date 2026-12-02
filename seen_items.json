@@ -9601,5 +9601,14 @@
     "source": "BleepingComputer",
     "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
     "created_at": "2026-12-02T19:31:15.992218+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "published": "Wed, 02 Dec 2026 14:30:57 -0500",
+    "source": "BleepingComputer",
+    "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+    "created_at": "2026-12-02T20:01:11.000688+00:00"
   }
 ]
