@@ -9601,5 +9601,32 @@
     "source": "CybersecurityNews",
     "summary": "WhatsApp has warned that hackers are infecting iPhones running vulnerable versions of iOS. In an advisory, the company said simply visiting a malicious website can be enough to compromise a phone. Visitors don’t need to download an app, install a fil",
     "created_at": "2026-12-02T03:31:09.304535+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177549",
+    "title": "FAA Reveals Network Flaw That Grounded Thousands of Flights Across the US",
+    "link": "https://cybersecuritynews.com/faa-reveals-network-flaw/",
+    "published": "Wed, 02 Dec 2026 04:23:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A router installation at a remote site in El Dorado, Arkansas, set off a network failure that halted nearly all US flight departures on November 13, Federal Aviation Administration chief Bryan Bedford told a House aviation subcommittee on December 1.",
+    "created_at": "2026-12-02T05:31:12.784912+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175700",
+    "title": "Top 10 Best OT / ICS Security Companies in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-ot-ics-security/",
+    "published": "Wed, 02 Dec 2026 05:18:00 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OT security differs from IT security in a way that shapes every product choice: you can’t patch at will, you can’t scan hard, and a shutdown triggered by a false positive can hurt as much as an actual attack. These platforms earn their rank on passiv",
+    "created_at": "2026-12-02T05:31:23.801102+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175849",
+    "title": "Top 10 Best IoT Security Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-iot-security/",
+    "published": "Wed, 02 Dec 2026 05:29:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "IoT security starts from a question few organisations can answer on demand: how many connected devices are live on the network this minute? Cameras, badge readers, printers, building controls, and sensors show up agentless, go unpatched for years, an",
+    "created_at": "2026-12-02T05:31:29.604344+00:00"
   }
 ]
