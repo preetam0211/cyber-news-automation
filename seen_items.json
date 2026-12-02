@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/",
-    "title": "Hackers disrupt refrigeration systems at European supermarkets",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/",
-    "published": "Mon, 02 Nov 2026 09:28:39 -0500",
-    "source": "BleepingComputer",
-    "summary": "A cyberattack on refrigeration systems has disrupted stores run by multiple supermarket chains across several European countries after hackers remotely changed temperature settings on freezers and cooling systems. [...]",
-    "created_at": "2026-11-02T14:31:24.723582+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html",
-    "title": "DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment",
-    "link": "https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html",
-    "published": "Mon, 02 Nov 2026 20:16:05 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting Israel and the Kurdistan Region of Iraq by an Iran state-aligned threat actor between August and October 2026.\n\nAccording to a report published by Dream Research",
-    "created_at": "2026-11-02T15:01:15.519544+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/your-mobile-carrier-stores-your-call-logs-for-years/",
     "title": "Your Mobile Carrier Stores Your Call Logs for Years",
     "link": "https://www.bleepingcomputer.com/news/security/your-mobile-carrier-stores-your-call-logs-for-years/",
@@ -9574,5 +9556,14 @@
     "source": "CybersecurityNews",
     "summary": "The FBI is warning U.S. technology startups about scammers posing as European venture capitalists to steal cryptocurrency. In a December 1 public advisory, the bureau said the impostors find targets through public information on investment websites o",
     "created_at": "2026-12-02T14:31:21.948431+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "published": "Wed, 02 Dec 2026 19:00:23 +0530",
+    "source": "The Hacker News",
+    "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-1248",
+    "created_at": "2026-12-02T15:01:21.684111+00:00"
   }
 ]
