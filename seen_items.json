@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html",
-    "title": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts",
-    "link": "https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html",
-    "published": "Mon, 02 Nov 2026 16:19:59 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign specifically targeting Linux infrastructure associated with government entities and state-affiliated infrastructure.\n\nThe activity, observed by Palo Alto Networks Unit 42 ",
-    "created_at": "2026-11-02T11:31:21.705719+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170035",
-    "title": "Hackers Impersonate ChatGPT, Claude, and Perplexity AI Bots to Hunt for Passwords and API Keys",
-    "link": "https://cybersecuritynews.com/hackers-impersonate-ai-bots/",
-    "published": "Mon, 02 Nov 2026 11:01:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are posing as trusted artificial intelligence bots to search websites for passwords, API keys, and cloud credentials. The campaign uses the names of ChatGPT, Claude, Perplexity, and other AI services to disguise automated scanning, testing wh",
-    "created_at": "2026-11-02T11:31:32.994081+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/attackers-pose-as-it-support-on.html",
-    "title": "Attackers Pose as IT Support on Microsoft Teams, Abuse AD CS to Steal Company Data",
-    "link": "https://thehackernews.com/2026/11/attackers-pose-as-it-support-on.html",
-    "published": "Mon, 02 Nov 2026 16:38:45 +0530",
-    "source": "The Hacker News",
-    "summary": "Attackers posing as IT support on Microsoft Teams talked employees into giving them remote control of their PCs. They then used insecure Active Directory Certificate Services (AD CS) settings to obtain login certificates for privileged accounts, incl",
-    "created_at": "2026-11-02T11:31:44.189073+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/",
-    "title": "Synology warns of C3RB3R ransomware attacks targeting NAS devices",
-    "link": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/",
-    "published": "Mon, 02 Nov 2026 06:28:42 -0500",
-    "source": "BleepingComputer",
-    "summary": "Taiwanese network-attached storage (NAS) appliance maker Synology warned customers to update their devices immediately due to a surge in C3RB3r ransomware attacks. [...]",
-    "created_at": "2026-11-02T11:31:55.611512+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170063",
     "title": "Hackers Exploit ChatGPT’s Popularity With Fake Billing Notices That Target Credit Cards and OTPs",
     "link": "https://cybersecuritynews.com/fake-billing-notices/",
@@ -9583,5 +9547,32 @@
     "source": "CybersecurityNews",
     "summary": "Hackers used WhatsApp, Facebook Messenger, and email to target members of Azerbaijani civil society with custom Windows spyware. The operators sent links that appeared to lead to appeals about political prisoners or to project proposals. Known target",
     "created_at": "2026-12-02T11:31:09.733808+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Almost every time I talk with people about AI, it&#x27;s being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from ",
+    "created_at": "2026-12-02T12:01:14.434961+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "title": "HPE warns of hardcoded credentials in Networking COP platform",
+    "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+    "source": "BleepingComputer",
+    "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+    "created_at": "2026-12-02T12:01:27.469219+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177620",
+    "title": "Hackers Could Hijack AI Penetration Testing Agents and Steal Sensitive Client Credentials",
+    "link": "https://cybersecuritynews.com/hackers-hijack-ai-pentesting-agents/",
+    "published": "Wed, 02 Dec 2026 11:46:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A flaw in ARTEX, an open-source AI penetration testing platform, could let a malicious website turn a routine security scan against the firm running it. Endor Labs researcher Peyton Kennedy demonstrated how a malicious page could execute commands ins",
+    "created_at": "2026-12-02T12:01:33.427365+00:00"
   }
 ]
