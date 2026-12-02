@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
-    "title": "Google Disrupts 1.3 Million-Device Android Botnet, Says TV Box Maker Sold Criminal Access",
-    "link": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
-    "published": "Mon, 02 Nov 2026 21:20:26 +0530",
-    "source": "The Hacker News",
-    "summary": "A botnet of more than 1.3 million Android devices, mostly TV set-top boxes, lost control of its servers in late October in a takedown led by Google.\n\nGoogle says it is highly confident that device maker Videostrong intentionally put a backdoor in the",
-    "created_at": "2026-11-02T17:01:16.443899+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170112",
     "title": "Mercado Bitcoin Suffers Cyberattack as Researchers Flag $40 Million in Suspicious Crypto Transfers",
     "link": "https://cybersecuritynews.com/mercado-bitcoin-suffers-cyberattack/",
@@ -9592,5 +9583,23 @@
     "source": "BleepingComputer",
     "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
     "created_at": "2026-12-02T16:32:00.943396+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "published": "Wed, 02 Dec 2026 21:00:43 +0530",
+    "source": "The Hacker News",
+    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 flaws the company disclosed yesterday in the quarte",
+    "created_at": "2026-12-02T17:01:31.720842+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178125",
+    "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
+    "link": "https://cybersecuritynews.com/django4shell-vulnerability/",
+    "published": "Wed, 02 Dec 2026 16:52:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects ",
+    "created_at": "2026-12-02T17:01:43.870598+00:00"
   }
 ]
