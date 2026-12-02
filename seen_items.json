@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170088",
-    "title": "Guardz Brings Palo Alto Networks Prisma Browser Protection to Small Businesses",
-    "link": "https://cybersecuritynews.com/guardz-brings-palo-alto-networks-prisma-browser-protection-to-small-businesses/",
-    "published": "Mon, 02 Nov 2026 15:53:23 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Miami, United States, November 2nd, 2026, CyberNewswire Prisma Browser for Business joins Guardz to connect browser protection with email, identity and endpoint security, helping security teams investigate and respond to threats across the workspace ",
-    "created_at": "2026-11-02T16:01:22.421881+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
     "title": "Google Disrupts 1.3 Million-Device Android Botnet, Says TV Box Maker Sold Criminal Access",
     "link": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
@@ -9574,5 +9565,14 @@
     "source": "The Hacker News",
     "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sen",
     "created_at": "2026-12-02T15:31:31.803004+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178062",
+    "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
+    "link": "https://cybersecuritynews.com/node-js-issues-security-alert/",
+    "published": "Wed, 02 Dec 2026 15:56:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severit",
+    "created_at": "2026-12-02T16:01:27.214976+00:00"
   }
 ]
