@@ -9628,5 +9628,32 @@
     "source": "CybersecurityNews",
     "summary": "IoT security starts from a question few organisations can answer on demand: how many connected devices are live on the network this minute? Cameras, badge readers, printers, building controls, and sensors show up agentless, go unpatched for years, an",
     "created_at": "2026-12-02T05:31:29.604344+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175888",
+    "title": "Top 10 Best Medical Device (IoMT) Security Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-iomt-security/",
+    "published": "Wed, 02 Dec 2026 05:33:09 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Medical-device security comes with a limit no other IoT domain shares: the device might be keeping someone alive, it often runs a legacy OS that can’t be patched, and you can’t pull it offline to lock it down. The clinical workflow always wins. These",
+    "created_at": "2026-12-02T06:01:07.209021+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176009",
+    "title": "Top 10 Best Automotive Cybersecurity Companies in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-automotive-cybersecurity/",
+    "published": "Wed, 02 Dec 2026 05:35:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Today’s vehicle is a network on wheels a hundred-plus ECUs, cellular and Bluetooth links, and over-the-air update pipelines and under UNECE WP.29 R155 and ISO/SAE 21434, cybersecurity is now a prerequisite for type approval. These companies secure di",
+    "created_at": "2026-12-02T06:01:11.741750+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=175936",
+    "title": "Top 10 Best Post-Quantum / Quantum-Safe Cryptography Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-post-quantum-cryptography/",
+    "published": "Wed, 02 Dec 2026 05:39:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "What’s driving post-quantum cryptography isn’t a machine that’s here yet it’s “harvest now, decrypt later”: attackers hoovering up encrypted data today to crack open the moment a cryptographically useful quantum computer shows up. Now that NIST’s sta",
+    "created_at": "2026-12-02T06:01:16.462839+00:00"
   }
 ]
