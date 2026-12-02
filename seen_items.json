@@ -9664,5 +9664,41 @@
     "source": "CybersecurityNews",
     "summary": "A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections. Paying customers can route tr",
     "created_at": "2026-12-02T07:01:21.781345+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177599",
+    "title": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
+    "link": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
+    "published": "Wed, 02 Dec 2026 07:03:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has linked an intrusion at an internet service provider (ISP) to CyberStrikeAI, an AI-assisted security testing framework. The attackers queried customer records about seven minutes after the first command investigators recovered from a com",
+    "created_at": "2026-12-02T07:31:10.865918+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177565",
+    "title": "CISA Flags Rejetto HFS Flaw Used by Hackers Targeting Check Point Servers",
+    "link": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/",
+    "published": "Wed, 02 Dec 2026 07:14:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-61500, a critical flaw in Rejetto HTTP File Server (HFS), to its Known Exploited Vulnerabilities catalog on November 30, 2026. Hackers used a compromised HFS server to re",
+    "created_at": "2026-12-02T07:31:15.549320+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177553",
+    "title": "Node.js 24.23.0 Strengthens Server Security Against Network Access-Control Bypass",
+    "link": "https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/",
+    "published": "Wed, 02 Dec 2026 07:19:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Node.js project released version 24.23.0 on November 30, 2026, bringing a stricter network access check to its Krypton long-term support branch. The update changes how servers using net.BlockList handle incoming connections when Node.js cannot de",
+    "created_at": "2026-12-02T07:31:26.130611+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=177597",
+    "title": "OpenAI Releases GPT-6.2 Cyber With Advanced Cybersecurity Capabilities",
+    "link": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+    "published": "Wed, 02 Dec 2026 07:24:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenAI announced GPT-6.2 Cyber on December 1, 2026, as part of an expanded partnership with Amazon Web Services. The company says the model performs better on cybersecurity tasks and uses tokens more efficiently. However, it did not provide a release",
+    "created_at": "2026-12-02T07:31:37.147565+00:00"
   }
 ]
