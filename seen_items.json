@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html",
-    "title": "⚡ Weekly Recap: Critical CVEs, Linux DDoS Botnet, Device-Code Phishing, Android Spyware and More",
-    "link": "https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html",
-    "published": "Mon, 02 Nov 2026 22:27:56 +0530",
-    "source": "The Hacker News",
-    "summary": "Some attacks this week didn&#x27;t need much of a trick. A fake support call, a trusted extension, a shared link, or a device with no password. Small things that people barely think about. Yet each was enough to cause serious trouble.\n\nThen there wer",
-    "created_at": "2026-11-02T19:01:12.227720+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/",
-    "title": "Fintech platform Sageworks taken offline after suspected cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/",
-    "published": "Mon, 02 Nov 2026 14:00:45 -0500",
-    "source": "BleepingComputer",
-    "summary": "Financial technology company Abrigo has restored its Sageworks risk management application, except for borrower-facing capabilities, following an outage triggered by &quot;irregular activity&quot; in its environment. [...]",
-    "created_at": "2026-11-02T19:01:25.937112+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
     "title": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
     "link": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
@@ -9610,5 +9592,14 @@
     "source": "CybersecurityNews",
     "summary": "The U.S. National Security Agency is urging owners, operators, and vendors of National Security Systems (NSS) to speed up their move to post-quantum cryptography (PQC). In a December 1 cybersecurity advisory, the agency said teams can reduce risk now",
     "created_at": "2026-12-02T18:31:26.442981+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "published": "Wed, 02 Dec 2026 14:28:48 -0500",
+    "source": "BleepingComputer",
+    "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+    "created_at": "2026-12-02T19:31:15.992218+00:00"
   }
 ]
