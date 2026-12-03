@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/second-wave-of-cyberattacks-hits.html",
-    "title": "New Wave of Refrigeration Cyberattacks Hits Supermarkets Across Europe, Forcing Stores to Pull Food",
-    "link": "https://thehackernews.com/2026/11/second-wave-of-cyberattacks-hits.html",
-    "published": "Tue, 03 Nov 2026 12:57:07 +0530",
-    "source": "The Hacker News",
-    "summary": "Attackers remotely changed the settings on refrigeration controls at supermarkets in Belgium, Sweden, Estonia and other European countries overnight into Monday, November 2, warming fridges and freezers.\n\nNo chain reported more than several dozen aff",
-    "created_at": "2026-11-03T08:01:06.847386+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-    "title": "Synology NAS Devices Targeted in Ransomware Attacks Exploiting Patched DSM Flaw",
-    "link": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-    "published": "Tue, 03 Nov 2026 13:13:07 +0530",
-    "source": "The Hacker News",
-    "summary": "Synology is urging customers to update the DiskStation Manager (DSM) software powering its Network Attached Storage (NAS) devices following ransomware attacks.\n\nThe Taiwanese vendor said it observed threat actors exploiting a vulnerability patched in",
-    "created_at": "2026-11-03T08:01:11.800806+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170155",
     "title": "Attackers Started Scanning in the Wild for Linux Kernel RCE Flaw, Ubuntu Releases Fixes",
     "link": "https://cybersecuritynews.com/linux-kernel-rce-flaw-ubuntu-fixes/",
@@ -9646,5 +9628,41 @@
     "source": "BleepingComputer",
     "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
     "created_at": "2026-12-03T07:31:26.567581+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "published": "Thu, 03 Dec 2026 12:14:42 +0530",
+    "source": "The Hacker News",
+    "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVS",
+    "created_at": "2026-12-03T08:01:27.658143+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "published": "Thu, 03 Dec 2026 12:33:36 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoverie",
+    "created_at": "2026-12-03T08:01:35.640563+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178293",
+    "title": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials",
+    "link": "https://cybersecuritynews.com/perplexity-reveals-ai-hacker/",
+    "published": "Thu, 03 Dec 2026 07:33:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An autonomous AI agent sent roughly 48,000 requests to Perplexity in 13 minutes as part of a campaign to steal cloud credentials. The November 2 burst covered about 28,000 guessed API routes and peaked at more than 200 requests per second. Perplexity",
+    "created_at": "2026-12-03T08:01:41.546448+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178252",
+    "title": "Google, Microsoft, OpenAI and Anthropic Back CISA Call for Post-Quantum Encryption",
+    "link": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/",
+    "published": "Thu, 03 Dec 2026 08:00:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle have backed a U.S. government push for post-quantum cryptography, urging organizations to adopt NIST standards and helping businesses and governments secure internet systems ",
+    "created_at": "2026-12-03T08:01:51.742124+00:00"
   }
 ]
