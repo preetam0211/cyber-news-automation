@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170184",
-    "title": "Microsoft Reveals 78% of Exploited Vulnerabilities Enable System Takeover and Privilege Escalation",
-    "link": "https://cybersecuritynews.com/microsoft-reveals-78-of-exploited-vulnerabilities/",
-    "published": "Tue, 03 Nov 2026 12:31:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft’s new research shows that attackers pick flaws that give them control of a system. About 78% of vulnerabilities exploited in real attacks let an attacker take over a system or raise their privileges. The finding comes from a data study publ",
-    "created_at": "2026-11-03T13:31:21.926804+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170191",
-    "title": "Renault Car’s 15-Year-Old Linux Navigation Software Hacked to Execute Arbitrary Root Commands",
-    "link": "https://cybersecuritynews.com/renault-cars/",
-    "published": "Tue, 03 Nov 2026 13:10:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A security researcher has found a way to run any command with root rights on the navigation unit in a 2014 Renault Latitude. The unit is a TomTom Carminat LIVE head unit that runs a custom system built on Linux 2.6.28.10. The research was published o",
-    "created_at": "2026-11-03T13:31:33.446127+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/police-seizes-over-100-servers-in-investment-scam-crackdown/",
-    "title": "Police seizes over 100 servers in investment scam crackdown",
-    "link": "https://www.bleepingcomputer.com/news/security/police-seizes-over-100-servers-in-investment-scam-crackdown/",
-    "published": "Tue, 03 Nov 2026 08:33:49 -0500",
-    "source": "BleepingComputer",
-    "summary": "European law enforcement authorities arrested seven suspects and seized more than 100 servers in a joint action targeting an unnamed company suspected of providing fraudulent trading websites to criminal gangs. [...]",
-    "created_at": "2026-11-03T14:01:46.994921+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170135",
     "title": "Hackers Use ARTEX AI to Automate Enterprise Attacks at Machine Speed – Insights for Defenders",
     "link": "https://cybersecuritynews.com/artex-ai-automate-enterprise-attacks/",
@@ -9655,5 +9628,23 @@
     "source": "The Hacker News",
     "summary": "Having multi-factor authentication (MFA) in place doesn&#x27;t mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their acc",
     "created_at": "2026-12-03T13:31:13.035680+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "published": "Thu, 03 Dec 2026 08:30:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+    "created_at": "2026-12-03T14:01:32.236504+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178560",
+    "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
+    "link": "https://cybersecuritynews.com/fake-captcha-checks/",
+    "published": "Thu, 03 Dec 2026 13:34:37 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a malicious command look like part of a routine secur",
+    "created_at": "2026-12-03T14:01:57.546882+00:00"
   }
 ]
