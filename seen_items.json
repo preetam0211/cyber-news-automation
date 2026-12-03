@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170164",
-    "title": "Hackers Hijacked Linux Hosting Server Security Tool cPGuard and Used it as a Backdoor",
-    "link": "https://cybersecuritynews.com/cpguard-supply-chain-attack/",
-    "published": "Tue, 03 Nov 2026 09:53:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An unidentified attacker compromised the update channel for cPGuard, a security tool used on Linux hosting servers, to distribute a malicious script that installed a backdoor and collected sensitive files. OPSSHIELD confirmed that the attacker retrie",
-    "created_at": "2026-11-03T10:02:34.680010+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170130",
-    "title": "Cogent Security Makes the Fortune Cyber 60 for a Second Year, With a Plan to Run Cyber Defense Like a Factory",
-    "link": "https://cybersecuritynews.com/cogent-security-makes-the-fortune-cyber-60-for-a-second-year-with-a-plan-to-run-cyber-defense-like-a-factory/",
-    "published": "Tue, 03 Nov 2026 09:59:11 +0000",
-    "source": "CybersecurityNews",
-    "summary": "San Francisco, CA, November 3rd, 2026, CyberNewswire Cogent Security, an applied AI cybersecurity company, reported that the PHP2Shell vulnerability exposed significant gaps in enterprise vulnerability response. Disclosed on October 21, PHP2Shell inv",
-    "created_at": "2026-11-03T10:03:26.564185+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170153",
-    "title": "Hackers Exploit Adobe Commerce Zero-Day to Deploy PSK Agent RAT and Remotely Control Servers",
-    "link": "https://cybersecuritynews.com/adobe-commerce-zero-day/",
-    "published": "Tue, 03 Nov 2026 10:03:57 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers are abusing a serious flaw in Adobe Commerce and Magento to install a hidden remote access tool called PSK Agent on online store servers. Once it is running, they can run commands, route traffic through the server, and keep access even afte",
-    "created_at": "2026-11-03T10:31:15.762268+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170175",
     "title": "ARES AI Red Team Platform Automates 66 Attack Modules for Active Directory and Cloud Security Testing",
     "link": "https://cybersecuritynews.com/ares-ai-red-team-platform/",
@@ -9691,5 +9664,14 @@
     "source": "CybersecurityNews",
     "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encr",
     "created_at": "2026-12-03T10:01:46.405319+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "published": "Thu, 03 Dec 2026 05:20:08 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+    "created_at": "2026-12-03T10:31:16.655754+00:00"
   }
 ]
