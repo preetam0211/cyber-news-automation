@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html",
-    "title": "Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access",
-    "link": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html",
-    "published": "Tue, 03 Nov 2026 21:29:19 +0530",
-    "source": "The Hacker News",
-    "summary": "Barracuda has disclosed details of two vulnerabilities affecting its products that, if chained together, could allow an attacker to bypass authorization controls and gain root access to a susceptible device.\n\nThe vulnerabilities, a pre-authentication",
-    "created_at": "2026-11-03T17:31:57.702976+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html",
-    "title": "Binance Reveals How Fake Job Interviews and AI Tool Abuse Led to $6.43 Billion Theft",
-    "link": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html",
-    "published": "Tue, 03 Nov 2026 22:25:58 +0530",
-    "source": "The Hacker News",
-    "summary": "Binance on Tuesday said the record-setting theft of $6.43 billion in assets from the world&#x27;s largest cryptocurrency exchange was the culmination of a &quot;sophisticated, multi-stage campaign&quot; that involved the use of a tampered Homebrew in",
-    "created_at": "2026-11-03T17:32:23.975161+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170246",
-    "title": "OpenAI Builds Pando Git Infrastructure Using AI Agents and Deploys Continuous Security Testing",
-    "link": "https://cybersecuritynews.com/openai-builds-pando-git-infrastructure/",
-    "published": "Tue, 03 Nov 2026 17:15:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenAI has built Pando, a new Git backend, with Codex agents in just 10 weeks, replacing the system behind its main shared code repository without stopping engineering work. The company says agents now run around the clock to red-team both Git and Pa",
-    "created_at": "2026-11-03T17:33:12.829662+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
     "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
     "link": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
@@ -9628,5 +9601,32 @@
     "source": "CybersecurityNews",
     "summary": "An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more than $600,000 in damages over his use of an alleged Claude AI flaw. The founder, who goes by Orkan, said on Discord that the flaw gave him",
     "created_at": "2026-12-03T17:31:16.084061+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "published": "Thu, 03 Dec 2026 22:34:49 +0530",
+    "source": "The Hacker News",
+    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchange",
+    "created_at": "2026-12-03T18:01:21.254130+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "published": "Thu, 03 Dec 2026 22:54:41 +0530",
+    "source": "The Hacker News",
+    "summary": "An &quot;active and evolving&quot; campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim&#x27;s Python dependencies as a key to unlock the payload.\n\nThe campaign",
+    "created_at": "2026-12-03T18:01:37.788801+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "published": "Thu, 03 Dec 2026 23:13:10 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network",
+    "created_at": "2026-12-03T18:01:53.642331+00:00"
   }
 ]
