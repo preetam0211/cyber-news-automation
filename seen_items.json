@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170122",
-    "title": "Hackers Use ARTEX AI to Breach WorkOS and Access Customer Slack Conversations",
-    "link": "https://cybersecuritynews.com/workos-data-breach/",
-    "published": "Tue, 03 Nov 2026 03:43:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "WorkOS has confirmed unauthorized access to an internal sales application, exposing customer contact information and records of business conversations. The company detected the incident on October 30, 2026, and published a security bulletin on Novemb",
-    "created_at": "2026-11-03T04:01:12.477057+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170129",
-    "title": "Anthropic Enables EDR Monitoring in Claude Cowork to Detect Hidden AI Agent Activity",
-    "link": "https://cybersecuritynews.com/anthropic-enables-edr-monitoring/",
-    "published": "Tue, 03 Nov 2026 04:18:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic has introduced a beta integration that lets businesses run endpoint detection and response sensors inside Claude Cowork’s local virtual machine. The feature addresses a monitoring gap: security software installed on a computer cannot see th",
-    "created_at": "2026-11-03T04:31:14.872872+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170136",
     "title": "OpenAI Launches New Security Sprint to Hunt Vulnerabilities and Strengthen Defenses",
     "link": "https://cybersecuritynews.com/openai-security-sprint/",
@@ -9628,5 +9610,23 @@
     "source": "CybersecurityNews",
     "summary": "OpenSSH warns that attackers could record encrypted SSH traffic today and read it later if quantum computers become powerful enough to break the older methods used to set up those connections. The OpenSSH 10.1 release, issued on October 6, 2025, made",
     "created_at": "2026-12-03T03:01:16.069763+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178235",
+    "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
+    "link": "https://cybersecuritynews.com/netkit-telnet-vulnerability/",
+    "published": "Thu, 03 Dec 2026 04:04:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical flaw in the Netkit Telnet server can give remote attackers root access to vulnerable Ubuntu, Kali Linux, and Debian systems without a password. Security researcher Liad Levy disclosed the flaw, tracked as CVE-2026-141380, on OSS-Security o",
+    "created_at": "2026-12-03T04:31:12.516121+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178239",
+    "title": "Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak",
+    "link": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
+    "published": "Thu, 03 Dec 2026 04:26:35 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Foxconn has confirmed that hackers gained unauthorized access to some of its servers after a group calling itself WhiteArmor claimed it stole 30,120 files. The group is demanding $15 million in Bitcoin, or about ₹139 crore, and has threatened to publ",
+    "created_at": "2026-12-03T04:31:18.282827+00:00"
   }
 ]
