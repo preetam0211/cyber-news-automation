@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-    "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-    "link": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-    "published": "Tue, 03 Nov 2026 23:46:19 +0530",
-    "source": "The Hacker News",
-    "summary": "Blockchain infrastructure provider Chainstack on Tuesday disclosed that it was targeted in a cyber attack that allowed an unauthorized party to gain access to some parts of its infrastructure.\n\nThe incident is assessed to be part of a large-scale, ar",
-    "created_at": "2026-11-03T19:01:27.276191+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/msecure-warns-users-to-change-passwords.html",
-    "title": "mSecure Warns Users to Change Passwords, Reset 2FA and Passkeys After Suspicious Activity",
-    "link": "https://thehackernews.com/2026/11/msecure-warns-users-to-change-passwords.html",
-    "published": "Wed, 04 Nov 2026 00:16:38 +0530",
-    "source": "The Hacker News",
-    "summary": "Customers of the mSecure password manager are being urged to act now to protect the confidential information they store in it, possibly by changing passwords, resetting two-factor authentication (2FA), and removing passkeys.\n\nThe warning came in an e",
-    "created_at": "2026-11-03T19:01:33.326385+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/google-llmjacking-attacks-rack-up-1-million-in-cloud-ai-charges/",
-    "title": "Google: LLMjacking attacks rack up $1 million in cloud AI charges",
-    "link": "https://www.bleepingcomputer.com/news/security/google-llmjacking-attacks-rack-up-1-million-in-cloud-ai-charges/",
-    "published": "Tue, 03 Nov 2026 13:51:04 -0500",
-    "source": "BleepingComputer",
-    "summary": "Large language model hijacking attacks, also known as LLMjacking, are generating large fraudulent cloud charges, with some organizations losing more than $100,000 per day. [...]",
-    "created_at": "2026-11-03T19:01:38.235332+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/binance-says-fake-job-interview-led-to-63-billion-crypto-heist/",
     "title": "Binance says fake job interview led to $6.3 billion crypto heist",
     "link": "https://www.bleepingcomputer.com/news/security/binance-says-fake-job-interview-led-to-63-billion-crypto-heist/",
@@ -9628,5 +9601,14 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network",
     "created_at": "2026-12-03T18:01:53.642331+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "published": "Thu, 03 Dec 2026 14:21:39 -0500",
+    "source": "BleepingComputer",
+    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "created_at": "2026-12-03T19:31:27.115152+00:00"
   }
 ]
