@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/",
-    "title": "Google adds new $250,000 Cloud VRP reward for Root-in-Cloud bugs",
-    "link": "https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/",
-    "published": "Tue, 03 Nov 2026 07:05:52 -0500",
-    "source": "BleepingComputer",
-    "summary": "Google has expanded its Cloud Vulnerability Reward Program (VRP) with a new top-tier reward for high-impact architectural security flaws. [...]",
-    "created_at": "2026-11-03T12:31:26.379008+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html",
     "title": "Russia-Aligned Gorbag Hackers Exploit WinRAR Flaw to Deploy Data-Stealing Malware",
     "link": "https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html",
@@ -9646,5 +9637,32 @@
     "source": "BleepingComputer",
     "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
     "created_at": "2026-12-03T12:01:24.353476+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178460",
+    "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
+    "link": "https://cybersecuritynews.com/european-commission-it-outage/",
+    "published": "Thu, 03 Dec 2026 11:05:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The European Commission’s core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work. Four EU officials told Euronews that key services were unavailable, including the Commission’s corporate virt",
+    "created_at": "2026-12-03T12:31:14.782198+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178352",
+    "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
+    "link": "https://cybersecuritynews.com/chinese-speaking-hackers/",
+    "published": "Thu, 03 Dec 2026 11:38:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromi",
+    "created_at": "2026-12-03T12:31:36.608588+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178483",
+    "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
+    "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
+    "published": "Thu, 03 Dec 2026 12:04:00 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they co",
+    "created_at": "2026-12-03T12:31:53.825574+00:00"
   }
 ]
