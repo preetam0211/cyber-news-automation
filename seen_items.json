@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
-    "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
-    "link": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
-    "published": "Tue, 03 Nov 2026 16:28:44 -0500",
-    "source": "BleepingComputer",
-    "summary": "Developer platform WorkOS suffered a data breach after a threat actor accessed business contact records and summaries of customer communications. [...]",
-    "created_at": "2026-11-03T21:31:25.825832+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/",
     "title": "Hackers hijack cPGuard autoupdate to deploy backdoor, steal data",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/",
@@ -9610,5 +9601,32 @@
     "source": "BleepingComputer",
     "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
     "created_at": "2026-12-03T21:31:08.712581+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "published": "Thu, 03 Dec 2026 23:15:35 +0530",
+    "source": "The Hacker News",
+    "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week&#x27;s stories show just how differently they go about it.\n\nSome are using AI to co",
+    "created_at": "2026-12-03T22:01:13.035165+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "published": "Thu, 03 Dec 2026 23:53:43 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Linux kernel&#x27;s Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 o",
+    "created_at": "2026-12-03T22:01:22.043905+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "published": "Thu, 03 Dec 2026 16:39:06 -0500",
+    "source": "BleepingComputer",
+    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "created_at": "2026-12-03T22:01:38.480518+00:00"
   }
 ]
