@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/gartner-predicts-socs-will-have-50-percent-more-engineers-than-analysts-by-2028/",
-    "title": "Gartner Predicts SOCs Will Have 50% More Engineers Than Analysts by 2028",
-    "link": "https://www.bleepingcomputer.com/news/security/gartner-predicts-socs-will-have-50-percent-more-engineers-than-analysts-by-2028/",
-    "published": "Tue, 03 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Gartner predicts that security operations centers will have 50% more engineers than analysts by 2028 as AI agents take over routine alert handling. Prophet Security examines how AI is reshaping SOC roles, from analyst responsibilities and detection e",
-    "created_at": "2026-11-03T15:31:45.028026+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/",
-    "title": "Barracuda warns of critical flaws allowing root access to devices",
-    "link": "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/",
-    "published": "Tue, 03 Nov 2026 10:06:16 -0500",
-    "source": "BleepingComputer",
-    "summary": "Cybersecurity company Barracuda Networks warned customers to patch two vulnerabilities that can let attackers run commands with root privileges. [...]",
-    "created_at": "2026-11-03T15:32:30.952855+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html",
     "title": "cPGuard Update Channel Hijacked to Backdoor Linux Servers and Collect Password Hashes",
     "link": "https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html",
@@ -9682,5 +9664,14 @@
     "source": "CybersecurityNews",
     "summary": "On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads. Investigators found that millions of deceptive ads generated billions of impress",
     "created_at": "2026-12-03T15:31:32.495732+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178732",
+    "title": "Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails",
+    "link": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
+    "published": "Thu, 03 Dec 2026 15:32:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has patched three zero-click flaws in Microsoft 365 Copilot that could let an outside attacker steal confidential company data without the recipient opening a malicious email. Cato AI Labs, which calls the findings ReLeak, showed that Copil",
+    "created_at": "2026-12-03T16:01:10.088856+00:00"
   }
 ]
