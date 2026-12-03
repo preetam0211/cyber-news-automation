@@ -9655,5 +9655,14 @@
     "source": "CybersecurityNews",
     "summary": "China-linked hackers are using hijacked routers and proxy servers to hide where their cyberattacks begin. A case study called ConfettiMagic traced six additional systems associated with LapDogs, a relay network that routes traffic through other devic",
     "created_at": "2026-12-03T14:32:04.853479+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "published": "Thu, 03 Dec 2026 19:43:09 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n&quot;Instea",
+    "created_at": "2026-12-03T15:01:19.361526+00:00"
   }
 ]
