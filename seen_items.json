@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170135",
-    "title": "Hackers Use ARTEX AI to Automate Enterprise Attacks at Machine Speed – Insights for Defenders",
-    "link": "https://cybersecuritynews.com/artex-ai-automate-enterprise-attacks/",
-    "published": "Tue, 03 Nov 2026 13:58:16 +0000",
-    "source": "CybersecurityNews",
-    "summary": "AI-powered offensive frameworks are helping attackers move from stolen credentials to cloud privilege escalation, lateral movement, and data theft in minutes. Recent ARTEX campaigns show why organizations must rethink how they detect and stop automat",
-    "created_at": "2026-11-03T14:02:11.528342+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-    "title": "UK school estate hit by 3AM ransomware in suspected AI-assisted attack",
-    "link": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-    "published": "Tue, 03 Nov 2026 09:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "A 3AM ransomware affiliate targeted a school estate in the UK and successfully encrypted around 37 of nearly 50 machines reached from an unmanaged host. [...]",
-    "created_at": "2026-11-03T14:31:59.410586+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/gartner-predicts-socs-will-have-50-percent-more-engineers-than-analysts-by-2028/",
     "title": "Gartner Predicts SOCs Will Have 50% More Engineers Than Analysts by 2028",
     "link": "https://www.bleepingcomputer.com/news/security/gartner-predicts-socs-will-have-50-percent-more-engineers-than-analysts-by-2028/",
@@ -9646,5 +9628,32 @@
     "source": "CybersecurityNews",
     "summary": "A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a malicious command look like part of a routine secur",
     "created_at": "2026-12-03T14:01:57.546882+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "published": "Thu, 03 Dec 2026 09:14:17 -0500",
+    "source": "BleepingComputer",
+    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+    "created_at": "2026-12-03T14:31:30.680731+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178579",
+    "title": "Hackers Use Fake GTA VI Launchers to Steal Passwords and Evade Antivirus Detection",
+    "link": "https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/",
+    "published": "Thu, 03 Dec 2026 14:26:33 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake Grand Theft Auto VI streaming client promised to let players stream the game from a console to a Windows PC. Instead, the app, marketed as GTA6Cloud, delivered malware that could steal saved passwords, browser sessions and cryptocurrency walle",
+    "created_at": "2026-12-03T14:31:51.869678+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178606",
+    "title": "China-Linked Hackers Use Hijacked Routers and Proxy Servers to Hide Cyberattacks",
+    "link": "https://cybersecuritynews.com/china-linked-hackers-routers/",
+    "published": "Thu, 03 Dec 2026 14:28:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "China-linked hackers are using hijacked routers and proxy servers to hide where their cyberattacks begin. A case study called ConfettiMagic traced six additional systems associated with LapDogs, a relay network that routes traffic through other devic",
+    "created_at": "2026-12-03T14:32:04.853479+00:00"
   }
 ]
