@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170170",
-    "title": "Hackers Abuse Signed ChatGPT and Claude Applications to Deploy Yoba Malware and Evade Detection",
-    "link": "https://cybersecuritynews.com/hackers-abuse-signed-chatgpt/",
-    "published": "Tue, 03 Nov 2026 11:04:59 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are distributing Yoba malware through fake ChatGPT and Claude downloads, pairing legitimate, digitally signed applications with malicious libraries. The campaign uses trusted software and GitHub hosting to make dangerous installers appear cre",
-    "created_at": "2026-11-03T11:31:17.010612+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/",
     "title": "Google adds new $250,000 Cloud VRP reward for Root-in-Cloud bugs",
     "link": "https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/",
@@ -9646,5 +9637,14 @@
     "source": "BleepingComputer",
     "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
     "created_at": "2026-12-03T10:31:16.655754+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "published": "Thu, 03 Dec 2026 06:33:14 -0500",
+    "source": "BleepingComputer",
+    "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+    "created_at": "2026-12-03T12:01:24.353476+00:00"
   }
 ]
