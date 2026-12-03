@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170136",
-    "title": "OpenAI Launches New Security Sprint to Hunt Vulnerabilities and Strengthen Defenses",
-    "link": "https://cybersecuritynews.com/openai-security-sprint/",
-    "published": "Tue, 03 Nov 2026 05:17:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenAI is preparing a new internal security sprint that will bring outside researchers together with its own teams to find vulnerabilities, test fixes, and strengthen its platforms using AI. Announced on November 2, the effort includes a partnership ",
-    "created_at": "2026-11-03T05:31:16.253603+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-    "title": "Attackers Target Unpatched CryptoPayment Gateway Flaw That Can Expose Wallet Credentials",
-    "link": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-    "published": "Tue, 03 Nov 2026 11:04:37 +0530",
-    "source": "The Hacker News",
-    "summary": "Threat actors are attempting to exploit an unpatched maximum-severity security vulnerability in the CryptoPayment Gateway WordPress plugin, according to findings from Defused Cyber.\n\nThe vulnerability in question is CVE-2026-81648, which carries a CV",
-    "created_at": "2026-11-03T06:01:12.800246+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-    "title": "Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors",
-    "link": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-    "published": "Tue, 03 Nov 2026 11:04:41 +0530",
-    "source": "The Hacker News",
-    "summary": "A maximum-severity security flaw impacting Siemens SIMATIC IoT2050 Advanced devices has come under active exploitation, VulnCheck has revealed.\n\nThe vulnerability, tracked as CVE-2026-58115 (CVSS score: 10.0), is a case of missing authentication for ",
-    "created_at": "2026-11-03T06:01:26.442722+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170139",
     "title": "BYDFi’s Up to 8,100 USDT Welcome Rewards: A Security-First Guide for New Users",
     "link": "https://cybersecuritynews.com/bydfis-up-to-8100-usdt-welcome-rewards-a-security-first-guide-for-new-users/",
@@ -9637,5 +9610,50 @@
     "source": "CybersecurityNews",
     "summary": "Two things decide whether dark web monitoring is worth anything: how far its collection actually reaches into invitation-only forums, Telegram channels, and criminal marketplaces, and whether the alerts it raises are usable intelligence or just noise",
     "created_at": "2026-12-03T05:31:12.659016+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176075",
+    "title": "Top 10 Best Digital Risk Protection (DRP) Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-digital-risk-protection/",
+    "published": "Thu, 03 Dec 2026 05:34:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Digital risk protection keeps watch over everything about your organisation beyond the perimeter look-alike domains, leaked data, spoofed social accounts, exposed assets, brand abuse and, crucially, acts on it. The defining question isn’t monitoring ",
+    "created_at": "2026-12-03T06:01:14.926792+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "published": "Thu, 03 Dec 2026 11:14:47 +0530",
+    "source": "The Hacker News",
+    "summary": "A pro-Iranian group has been linked to a &quot;sustained campaign&quot; targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.\n\nThe activity has been attributed to a t",
+    "created_at": "2026-12-03T06:01:24.897178+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176212",
+    "title": "Top 10 Best Brand Protection & Anti-Impersonation Tools in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-brand-protection/",
+    "published": "Thu, 03 Dec 2026 05:48:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "“Brand protection” splits into two very different jobs depending on who’s at the table. For a security team it’s spoofed domains, credential-harvesting pages, and impersonated executives that burn customers and staff. For a legal or ecommerce team it",
+    "created_at": "2026-12-03T06:01:36.682280+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176251",
+    "title": "Top 10 Best Fraud Detection Software in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-fraud-detection/",
+    "published": "Thu, 03 Dec 2026 05:51:37 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Fraud detection is a tightrope with a knife’s edge: too slack and the losses pile up, too strict and you turn away good customers and choke your revenue. Each platform below is tuned to a particular kind of fraud ecommerce chargebacks, payments and f",
+    "created_at": "2026-12-03T06:01:44.197349+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176361",
+    "title": "Top 10 Best Account Takeover (ATO) Protection Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-account-takeover-protection/",
+    "published": "Thu, 03 Dec 2026 05:54:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Account takeover is the exit point for the entire stolen-credential economy every breach dump, phishing haul, and info-stealer log winds up as someone pounding your login page. Defending it means killing credential stuffing at the edge, spotting the ",
+    "created_at": "2026-12-03T06:01:50.099240+00:00"
   }
 ]
