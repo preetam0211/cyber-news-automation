@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170139",
-    "title": "BYDFi’s Up to 8,100 USDT Welcome Rewards: A Security-First Guide for New Users",
-    "link": "https://cybersecuritynews.com/bydfis-up-to-8100-usdt-welcome-rewards-a-security-first-guide-for-new-users/",
-    "published": "Tue, 03 Nov 2026 06:03:30 +0000",
-    "source": "CybersecurityNews",
-    "summary": "BYDFi’s September 2026 platform upgrade, BYDFi Revamp, brings campaigns, tasks, and reward claims together in a single Rewards Hub, where new users can explore crypto welcome rewards for new users of up to 8,100 USDT. From a security perspective, a w",
-    "created_at": "2026-11-03T06:31:17.621494+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170145",
-    "title": "Hackers Use Malicious VHDX Files and WebDAV Links to Infect Windows Devices With PapRAT Malware",
-    "link": "https://cybersecuritynews.com/hackers-use-malicious-vhdx-files/",
-    "published": "Tue, 03 Nov 2026 06:44:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A suspected espionage group is sending fake meeting letters and event invitations to organizations in South Asia. The files look harmless, but they quietly install a custom remote access trojan called PapRAT on Windows computers. The campaign uses Wi",
-    "created_at": "2026-11-03T07:01:15.153132+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170148",
     "title": "Iran-Linked DarkBlinders Hackers Breach Government Cloud Systems and Steal Over 1GB of Data",
     "link": "https://cybersecuritynews.com/iran-linked-darkblinders-hackers/",
@@ -9655,5 +9637,14 @@
     "source": "CybersecurityNews",
     "summary": "Account takeover is the exit point for the entire stolen-credential economy every breach dump, phishing haul, and info-stealer log winds up as someone pounding your login page. Defending it means killing credential stuffing at the edge, spotting the ",
     "created_at": "2026-12-03T06:01:50.099240+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178261",
+    "title": "Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs",
+    "link": "https://cybersecuritynews.com/microsoft-warns-softwareok-malware/",
+    "published": "Thu, 03 Dec 2026 06:48:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s",
+    "created_at": "2026-12-03T07:01:17.121089+00:00"
   }
 ]
