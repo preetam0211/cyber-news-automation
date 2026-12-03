@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170161",
-    "title": "CrowdStrike and Deloitte Expand AI Security Partnership to Transform How Enterprises Detect Cyber Threats",
-    "link": "https://cybersecuritynews.com/crowdstrike-and-deloitte-expand-ai-security/",
-    "published": "Tue, 03 Nov 2026 09:34:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CrowdStrike and Deloitte have expanded their cybersecurity partnership to connect business risk decisions with threat detection and response. Announced on November 2, 2026, at Fal.Con Europe in Barcelona, the agreement brings Falcon IQ into Deloitte ",
-    "created_at": "2026-11-03T10:01:42.823594+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170164",
     "title": "Hackers Hijacked Linux Hosting Server Security Tool cPGuard and Used it as a Backdoor",
     "link": "https://cybersecuritynews.com/cpguard-supply-chain-attack/",
@@ -9664,5 +9655,41 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting. The company traced the issue to an older driver installed by Adobe Photoshop Elements 9 and some Roxio, Corel, and Sonic disc-burn",
     "created_at": "2026-12-03T09:31:15.178264+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "published": "Thu, 03 Dec 2026 14:26:46 +0530",
+    "source": "The Hacker News",
+    "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to h",
+    "created_at": "2026-12-03T10:01:17.374411+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "published": "Thu, 03 Dec 2026 15:03:45 +0530",
+    "source": "The Hacker News",
+    "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed",
+    "created_at": "2026-12-03T10:01:23.448645+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178303",
+    "title": "New Wireshark 5.0 Shows You Which App Sent Every Packet",
+    "link": "https://cybersecuritynews.com/wireshark-5-0-released/",
+    "published": "Thu, 03 Dec 2026 09:42:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Wireshark 5.0.0 can now show which local app or background service sent or received a packet, as long as that information was recorded during capture. The first stable release in the 5.0 branch brings process tracking to Windows, Linux, and macOS. Fo",
+    "created_at": "2026-12-03T10:01:34.529273+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178306",
+    "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
+    "link": "https://cybersecuritynews.com/ai-powered-malware-attack/",
+    "published": "Thu, 03 Dec 2026 09:43:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encr",
+    "created_at": "2026-12-03T10:01:46.405319+00:00"
   }
 ]
