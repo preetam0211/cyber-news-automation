@@ -9664,5 +9664,23 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n&quot;Instea",
     "created_at": "2026-12-03T15:01:19.361526+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "published": "Thu, 03 Dec 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+    "created_at": "2026-12-03T15:31:09.348767+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178709",
+    "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
+    "link": "https://cybersecuritynews.com/facebook-instagram-scam-ads/",
+    "published": "Thu, 03 Dec 2026 15:16:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads. Investigators found that millions of deceptive ads generated billions of impress",
+    "created_at": "2026-12-03T15:31:32.495732+00:00"
   }
 ]
