@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170155",
-    "title": "Attackers Started Scanning in the Wild for Linux Kernel RCE Flaw, Ubuntu Releases Fixes",
-    "link": "https://cybersecuritynews.com/linux-kernel-rce-flaw-ubuntu-fixes/",
-    "published": "Tue, 03 Nov 2026 08:58:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Ubuntu has put early kernel fixes for CVE-2026-98432 in its -proposed pocket for 22.04 LTS and newer releases. The bug is a serious Linux kernel flaw that can let a remote user run commands as root without a login or any user action. The patches are ",
-    "created_at": "2026-11-03T09:01:13.088666+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html",
-    "title": "Hackers Exploit BTCPay Server Flaw to Steal Bitcoin and Litecoin From Hot Wallets",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html",
-    "published": "Tue, 03 Nov 2026 14:01:48 +0530",
-    "source": "The Hacker News",
-    "summary": "BTCPay Server, a self-hosted, open-source cryptocurrency payment processor, has urged users to install the latest version of its software in response to reports of Bitcoin and Litecoin being stolen from hot wallets on instances running older versions",
-    "created_at": "2026-11-03T09:31:07.344694+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170161",
     "title": "CrowdStrike and Deloitte Expand AI Security Partnership to Transform How Enterprises Detect Cyber Threats",
     "link": "https://cybersecuritynews.com/crowdstrike-and-deloitte-expand-ai-security/",
@@ -9664,5 +9646,23 @@
     "source": "CybersecurityNews",
     "summary": "Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle have backed a U.S. government push for post-quantum cryptography, urging organizations to adopt NIST standards and helping businesses and governments secure internet systems ",
     "created_at": "2026-12-03T08:01:51.742124+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "published": "Thu, 03 Dec 2026 04:08:34 -0500",
+    "source": "BleepingComputer",
+    "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees&#x27; personal information in a recent cyberattack. [...]",
+    "created_at": "2026-12-03T09:31:09.212771+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178345",
+    "title": "Microsoft Confirms Windows 11 Updates Can Trigger Endless Boot Loops",
+    "link": "https://cybersecuritynews.com/windows-11-pcs-keep-restarting/",
+    "published": "Thu, 03 Dec 2026 09:16:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting. The company traced the issue to an older driver installed by Adobe Photoshop Elements 9 and some Roxio, Corel, and Sonic disc-burn",
+    "created_at": "2026-12-03T09:31:15.178264+00:00"
   }
 ]
