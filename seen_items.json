@@ -9664,5 +9664,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they co",
     "created_at": "2026-12-03T12:31:53.825574+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "published": "Thu, 03 Dec 2026 17:33:32 +0530",
+    "source": "The Hacker News",
+    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in t",
+    "created_at": "2026-12-03T13:01:41.986227+00:00"
   }
 ]
