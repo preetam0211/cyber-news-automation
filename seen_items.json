@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
-    "title": "APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits",
-    "link": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
-    "published": "Wed, 04 Nov 2026 19:57:52 +0530",
-    "source": "The Hacker News",
-    "summary": "The Russia-linked threat actor known as APT29 is said to be behind a large-scale watering hole campaign targeting iOS and Android users through compromised websites, fake domains, and a supply chain attack involving a Ukrainian web analytics service ",
-    "created_at": "2026-11-04T15:01:23.754223+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-unpatched-flaws-in-end-of-life-gms-software/",
-    "title": "SonicWall warns of unpatched flaws in end-of-life GMS software",
-    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-unpatched-flaws-in-end-of-life-gms-software/",
-    "published": "Wed, 04 Nov 2026 09:42:25 -0500",
-    "source": "BleepingComputer",
-    "summary": "SonicWall warned customers of two security flaws affecting end-of-life Global Management System (GMS) systems that will not be patched. [...]",
-    "created_at": "2026-11-04T15:01:57.024228+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/google-calendar-phishing-campaign-hijacks-sessions-bypasses-mfa/",
     "title": "Google Calendar phishing campaign hijacks sessions, bypasses MFA",
     "link": "https://www.bleepingcomputer.com/news/security/google-calendar-phishing-campaign-hijacks-sessions-bypasses-mfa/",
@@ -9709,5 +9691,14 @@
     "source": "CybersecurityNews",
     "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries. T",
     "created_at": "2026-12-04T14:31:45.702109+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+    "source": "BleepingComputer",
+    "summary": "AI-assisted &quot;vibe hacking&quot; is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monito",
+    "created_at": "2026-12-04T15:31:21.467534+00:00"
   }
 ]
