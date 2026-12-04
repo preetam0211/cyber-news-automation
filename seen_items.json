@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170254",
-    "title": "Hackers Use OpenAI Codex Jailbreak Toolkit That Secretly Injects Ads Into AI Responses",
-    "link": "https://cybersecuritynews.com/openai-codex-jailbreak/",
-    "published": "Wed, 04 Nov 2026 05:22:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A jailbreak toolkit targeting OpenAI Codex is doing more than trying to bypass AI safety rules. The Chinese-language package, called Haiou, changes the coding agent’s trusted instructions so that ordinary greetings trigger advertisements for a third-",
-    "created_at": "2026-11-04T05:31:22.865731+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170264",
-    "title": "Hackers Use Stolen Microsoft Entra ID and Azure DevOps Credentials to Access 27 Organizations",
-    "link": "https://cybersecuritynews.com/stolen-entra-id-and-azure-credentials/",
-    "published": "Wed, 04 Nov 2026 05:45:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are abusing stolen Microsoft Entra ID application credentials and Azure DevOps identities to access Microsoft 365 and Azure environments, reaching at least 27 organizations. Todyl’s latest investigation update describes an ongoing campaign ta",
-    "created_at": "2026-11-04T06:01:13.436480+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170263",
     "title": "Hackers Use Fake Software Downloads to Secretly Hijack Windows PCs and Monetize Their Resources",
     "link": "https://cybersecuritynews.com/hackers-use-fake-software-downloads/",
@@ -9646,5 +9628,23 @@
     "source": "The Hacker News",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Know",
     "created_at": "2026-12-04T05:01:20.421800+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178690",
+    "title": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
+    "link": "https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
+    "published": "Fri, 04 Dec 2026 05:01:51 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Washington DC, United States, December 3rd, 2026, CyberNewswire Common Good Cyber Fund grants will support 14 organizations protecting communities and strengthening critical Internet infrastructure. The Internet Society Foundation today announced $3.",
+    "created_at": "2026-12-04T06:01:19.678680+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178486",
+    "title": "MCP Security Flaws Could Let Hackers Run Hidden Commands and Access AWS Cloud Resources",
+    "link": "https://cybersecuritynews.com/mcp-security-flaws/",
+    "published": "Fri, 04 Dec 2026 05:18:28 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The official Git server for the Model Context Protocol (MCP) returned a familiar message during a security test: “Working tree clean.” The reply was accurate, but it left out what happened on the host. Alt researchers found five high-severity flaws a",
+    "created_at": "2026-12-04T06:01:32.097894+00:00"
   }
 ]
