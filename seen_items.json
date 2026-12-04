@@ -9682,5 +9682,14 @@
     "source": "BleepingComputer",
     "summary": "AI-assisted &quot;vibe hacking&quot; is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monito",
     "created_at": "2026-12-04T15:31:21.467534+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports mor",
+    "created_at": "2026-12-04T17:01:36.745780+00:00"
   }
 ]
