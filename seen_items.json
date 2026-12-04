@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170333",
-    "title": "Microsoft Edge Now Automatically Blocks Malicious Websites Sending Fake Virus Alert Notifications",
-    "link": "https://cybersecuritynews.com/microsoft-edge/",
-    "published": "Wed, 04 Nov 2026 11:38:00 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft Edge now automatically disables notifications from websites that send users to detected scam pages, cutting off a route used to deliver fake virus warnings. The protection connects Microsoft Defender SmartScreen and Scareware blocker detect",
-    "created_at": "2026-11-04T12:01:55.230303+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170355",
-    "title": "Hackers Exploit Zyxel GS1900 Zero-Day in the Wild to Hijack Network Switches",
-    "link": "https://cybersecuritynews.com/zyxel-gs1900-zero-day-exploited/",
-    "published": "Wed, 04 Nov 2026 11:57:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A flaw in Zyxel GS1900 switches was already being used by hackers, and the patch meant to fix it did not work. Researchers at Binarly found that a public exploit hit a different bug than the one Zyxel had patched. Zyxel has now confirmed it as a new ",
-    "created_at": "2026-11-04T12:02:38.498679+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/china-aligned-hackers-hijack-sogou.html",
-    "title": "China-Aligned Hackers Hijack Sogou Input Method DNS Requests to Deploy DarkVigil Backdoor",
-    "link": "https://thehackernews.com/2026/11/china-aligned-hackers-hijack-sogou.html",
-    "published": "Wed, 04 Nov 2026 16:54:31 +0530",
-    "source": "The Hacker News",
-    "summary": "A China-aligned threat actor known as SlippyNunchucks has been attributed to a Domain Name System (DNS) hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method as part of a surveillance campaign designed to ",
-    "created_at": "2026-11-04T12:31:17.464100+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/radio-with-no-radar-why-agent-runtime.html",
     "title": "Radio With No Radar: Why Agent Runtime Security Fails Without the Layers Beneath It",
     "link": "https://thehackernews.com/2026/11/radio-with-no-radar-why-agent-runtime.html",
@@ -9763,5 +9736,23 @@
     "source": "CybersecurityNews",
     "summary": "Patchwork hackers used compromised enterprise mailboxes and stolen documents to spread Windows malware capable of stealing files, taking screenshots and recording keystrokes. The cyberespionage campaigns focused on government agencies, telecommunicat",
     "created_at": "2026-12-04T12:01:45.989244+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+    "source": "The Hacker News",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.",
+    "created_at": "2026-12-04T12:31:14.965128+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179089",
+    "title": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack",
+    "link": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/",
+    "published": "Fri, 04 Dec 2026 12:09:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the skills in records on a Hong Kong staging server link",
+    "created_at": "2026-12-04T12:31:26.909920+00:00"
   }
 ]
