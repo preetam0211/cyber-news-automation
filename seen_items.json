@@ -9628,5 +9628,14 @@
     "source": "BleepingComputer",
     "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&#x27;s systems and steal customer information. [...]",
     "created_at": "2026-12-04T01:31:14.912004+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178841",
+    "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls Without Login",
+    "link": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/",
+    "published": "Fri, 04 Dec 2026 03:39:46 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical Linux kernel vulnerability can let remote attackers bypass some stateful firewall rules and send traffic to services that should be unreachable. Red Hat rated the issue, tracked as CVE-2026-139281, Critical and assigned it a severity score",
+    "created_at": "2026-12-04T04:01:22.836592+00:00"
   }
 ]
