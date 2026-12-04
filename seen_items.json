@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170313",
-    "title": "Cloudflare Launches Zero Wire to Track Critical CVEs, Active Exploits, and Security Fixes",
-    "link": "https://cybersecuritynews.com/cloudflare-launches-zero-wire/",
-    "published": "Wed, 04 Nov 2026 11:10:14 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Cloudflare has launched Zero Wire, a public vulnerability intelligence feed designed to help security teams track critical CVEs, understand exploitation activity, and find security fixes. Announced on November 3, 2026, the service sits within Cloudfl",
-    "created_at": "2026-11-04T12:01:13.410646+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170322",
-    "title": "Russian APT29 Hackers Turn Trusted Websites Into Traps to Compromise iPhone and Android Users",
-    "link": "https://cybersecuritynews.com/russian-apt29-hackers/",
-    "published": "Wed, 04 Nov 2026 11:23:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Russian state-linked hacking group is using trusted websites to quietly break into phones. Researchers say APT29, also known as Midnight Blizzard or Cozy Bear, planted hidden code on real and cloned sites in the US, Ukraine, the Czech Republic and ",
-    "created_at": "2026-11-04T12:01:19.673179+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170335",
-    "title": "Google Releases Major Chrome Security Update Fixing 213 Bugs, Including 7 Critical Vulnerabilities",
-    "link": "https://cybersecuritynews.com/google-releases-major-chrome-security-update/",
-    "published": "Wed, 04 Nov 2026 11:27:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Google has released Chrome 157 for Windows, macOS, and Linux, fixing 213 security bugs, including seven rated critical. Announced on November 3, 2026, the update addresses flaws across graphics, memory handling, browser features, and access controls.",
-    "created_at": "2026-11-04T12:01:29.945735+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170333",
     "title": "Microsoft Edge Now Automatically Blocks Malicious Websites Sending Fake Virus Alert Notifications",
     "link": "https://cybersecuritynews.com/microsoft-edge/",
@@ -9754,5 +9727,41 @@
     "source": "CybersecurityNews",
     "summary": "Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target lists and scanning activity associated with 656,85",
     "created_at": "2026-12-04T11:31:16.214286+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "published": "Fri, 04 Dec 2026 16:31:47 +0530",
+    "source": "The Hacker News",
+    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code wa",
+    "created_at": "2026-12-04T12:01:14.465043+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178584",
+    "title": "Critical vBulletin2Shell Flaw Lets Hackers Execute Server Commands Without Login",
+    "link": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/",
+    "published": "Fri, 04 Dec 2026 11:30:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical flaw in vBulletin forum software lets attackers run operating system commands on unpatched, self-hosted servers without signing in. The vulnerability, named vBulletin2Shell and tracked as CVE-2026-137330, can be triggered with a single web",
+    "created_at": "2026-12-04T12:01:16.188652+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "published": "Fri, 04 Dec 2026 17:06:14 +0530",
+    "source": "The Hacker News",
+    "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user&#x27;s computer and the agents&#x27; own operating instructions.\n\nThe company say",
+    "created_at": "2026-12-04T12:01:31.117767+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178997",
+    "title": "Patchwork Hackers Hijack Trusted Emails to Spread Malware That Steals Files and Spies on Computers",
+    "link": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
+    "published": "Fri, 04 Dec 2026 11:51:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Patchwork hackers used compromised enterprise mailboxes and stolen documents to spread Windows malware capable of stealing files, taking screenshots and recording keystrokes. The cyberespionage campaigns focused on government agencies, telecommunicat",
+    "created_at": "2026-12-04T12:01:45.989244+00:00"
   }
 ]
