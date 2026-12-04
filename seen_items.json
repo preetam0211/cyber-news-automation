@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170258",
-    "title": "Hackers Launch LLMHijacking Attacks, Leaving Companies With $1 Million in Cloud Bills",
-    "link": "https://cybersecuritynews.com/llmhijacking-attacks/",
-    "published": "Wed, 04 Nov 2026 04:44:53 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are stealing access to corporate large language models and reselling it, leaving victims with cloud bills reaching $1 million. Mandiant investigated multiple incidents during 2026 where unauthorized AI use generated more than $100,000 in char",
-    "created_at": "2026-11-04T05:01:11.148462+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170254",
     "title": "Hackers Use OpenAI Codex Jailbreak Toolkit That Secretly Injects Ads Into AI Responses",
     "link": "https://cybersecuritynews.com/openai-codex-jailbreak/",
@@ -9646,5 +9637,14 @@
     "source": "CybersecurityNews",
     "summary": "The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configura",
     "created_at": "2026-12-04T04:31:13.961116+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Know",
+    "created_at": "2026-12-04T05:01:20.421800+00:00"
   }
 ]
