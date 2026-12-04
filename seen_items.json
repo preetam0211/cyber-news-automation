@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-    "title": "Google Issues Patches for Critical Android Flaw That Could Allow RCE Without User Interaction",
-    "link": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-    "published": "Wed, 04 Nov 2026 13:16:15 +0530",
-    "source": "The Hacker News",
-    "summary": "A critical Android flaw could allow an attacker to run code on a phone without any user action remotely, Google said in its November security bulletin.\n\nThe flaw, CVE-2026-58868, affects Android 14 through 17. Phones get the fix with security patch l",
-    "created_at": "2026-11-04T09:31:16.204465+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/russian-police-arrest-3-suspected.html",
-    "title": "Russian Police Arrest 3 Suspected VasyGrek Hackers, Dismantle Criminal Infrastructure",
-    "link": "https://thehackernews.com/2026/11/russian-police-arrest-3-suspected.html",
-    "published": "Wed, 04 Nov 2026 13:47:11 +0530",
-    "source": "The Hacker News",
-    "summary": "Russian authorities have arrested three suspected members of a threat group known as VasyGrek and dismantled its criminal infrastructure.\n\nAlso known as Fluffy Wolf, the threat actor has a history of targeting Russian and international companies sinc",
-    "created_at": "2026-11-04T09:31:28.672274+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170282",
     "title": "CISA Warns of WordPress Core Vulnerability Exploited in Attacks to Execute Malicious Code",
     "link": "https://cybersecuritynews.com/wordpress-core-vulnerability-exploited/",
@@ -9754,5 +9736,14 @@
     "source": "CybersecurityNews",
     "summary": "A critical flaw in CODESYS Control could let an attacker run code on a vulnerable industrial controller over the network without logging in. Tracked as CVE-2026-127148, the flaw has a severity score of 9.8 out of 10. CODESYS has released fixes for af",
     "created_at": "2026-12-04T09:31:14.776509+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "published": "Fri, 04 Dec 2026 04:44:22 -0500",
+    "source": "BleepingComputer",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "created_at": "2026-12-04T10:01:04.461147+00:00"
   }
 ]
