@@ -9709,5 +9709,23 @@
     "source": "CybersecurityNews",
     "summary": "A fake UnoPlay installer for Windows hides IRAHook, a Java-based remote access trojan designed to steal browser passwords and let attackers spy on an infected computer. The installer borrows the name of the familiar UNO card game, but the threat reac",
     "created_at": "2026-12-04T08:01:34.634932+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178939",
+    "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+    "link": "https://cybersecuritynews.com/woolworths-data-breach/",
+    "published": "Fri, 04 Dec 2026 08:27:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still asse",
+    "created_at": "2026-12-04T08:31:22.596299+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178911",
+    "title": "AWS Detects AI Agent Attempting 94 Cyberattack Actions in Just 13 Minutes",
+    "link": "https://cybersecuritynews.com/aws-detects-ai-agent/",
+    "published": "Fri, 04 Dec 2026 08:30:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Amazon Web Services (AWS) recorded 94 actions in 12.7 minutes during an intrusion attempt against a decoy server. AWS assessed with moderate confidence that an autonomous AI agent was behind the activity. The server was part of MadPot, Amazon’s globa",
+    "created_at": "2026-12-04T08:31:37.988647+00:00"
   }
 ]
