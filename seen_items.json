@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170263",
-    "title": "Hackers Use Fake Software Downloads to Secretly Hijack Windows PCs and Monetize Their Resources",
-    "link": "https://cybersecuritynews.com/hackers-use-fake-software-downloads/",
-    "published": "Wed, 04 Nov 2026 06:44:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are using fake software downloads to quietly turn Windows computers into revenue sources, installing programs that share internet bandwidth, run computing workloads, or deliver unwanted utilities. The campaign targets people searching for cra",
-    "created_at": "2026-11-04T07:01:19.579299+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/cisa-confirms-hackers-exploiting.html",
     "title": "CISA Confirms Hackers Exploiting WordPress Core Flaw During Software Upgrades",
     "link": "https://thehackernews.com/2026/11/cisa-confirms-hackers-exploiting.html",
@@ -9646,5 +9637,23 @@
     "source": "CybersecurityNews",
     "summary": "The official Git server for the Model Context Protocol (MCP) returned a familiar message during a security test: “Working tree clean.” The reply was accurate, but it left out what happened on the host. Alt researchers found five high-severity flaws a",
     "created_at": "2026-12-04T06:01:32.097894+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176380",
+    "title": "Top 10 Best Bot Management Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-bot-management/",
+    "published": "Fri, 04 Dec 2026 06:53:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Automated clients make up a hefty chunk of web traffic, and much of it is harmless but the hostile fraction hammers login pages, scrapes content, hoards inventory, spins up fake accounts, and runs fraud at machine speed. The genuine challenge isn’t s",
+    "created_at": "2026-12-04T07:01:08.890024+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176452",
+    "title": "Top 10 Best Cyber Insurance Providers in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-cyber-insurance-providers/",
+    "published": "Fri, 04 Dec 2026 06:59:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A cyber insurance policy is only worth what it pays when you file a claim and in 2026 the best carriers do more than write a check, they actively reduce the loss by scanning your attack surface, flagging exposures before they’re exploited, and bringi",
+    "created_at": "2026-12-04T07:01:21.007707+00:00"
   }
 ]
