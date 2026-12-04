@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/cisa-confirms-hackers-exploiting.html",
-    "title": "CISA Confirms Hackers Exploiting WordPress Core Flaw During Software Upgrades",
-    "link": "https://thehackernews.com/2026/11/cisa-confirms-hackers-exploiting.html",
-    "published": "Wed, 04 Nov 2026 11:13:11 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added a security flaw in WordPress Core to the Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe high-severity vulnerability, tracked as CV",
-    "created_at": "2026-11-04T07:31:12.853827+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170269",
     "title": "Hackers Use New Infostealer Malware to Steal ChatGPT, Claude, and Codex Tokens That Survive Password Resets",
     "link": "https://cybersecuritynews.com/hackers-use-new-infostealer-malware/",
@@ -9655,5 +9646,41 @@
     "source": "CybersecurityNews",
     "summary": "A cyber insurance policy is only worth what it pays when you file a claim and in 2026 the best carriers do more than write a check, they actively reduce the loss by scanning your attack surface, flagging exposures before they’re exploited, and bringi",
     "created_at": "2026-12-04T07:01:21.007707+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176471",
+    "title": "Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-web3-smart-contract-security/",
+    "published": "Fri, 04 Dec 2026 07:07:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through",
+    "created_at": "2026-12-04T07:31:12.343066+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs par",
+    "created_at": "2026-12-04T07:31:13.790074+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176571",
+    "title": "Top 10 Best vCISO & Cybersecurity Consulting Firms in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-vciso-consulting/",
+    "published": "Fri, 04 Dec 2026 07:10:46 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Most organizations need CISO-level strategy long before they can justify a full-time CISO salary and even large enterprises rent specialist advisory for transformation, M&amp;A, and incident-driven work. These firms span the range from Big Four trans",
+    "created_at": "2026-12-04T07:31:26.576427+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176566",
+    "title": "Top 10 Best Cybersecurity Training & Certification Platforms in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-cybersecurity-training-certification/",
+    "published": "Fri, 04 Dec 2026 07:13:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Certifications open doors; hands-on skill keeps you in the room. The best platforms deliver one or both rigorous instruction and respected credentials, or the lab-based practice that turns knowledge into capability. This ranking scores eleven across ",
+    "created_at": "2026-12-04T07:31:33.407386+00:00"
   }
 ]
