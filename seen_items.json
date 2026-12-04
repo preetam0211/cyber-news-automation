@@ -9682,5 +9682,32 @@
     "source": "CybersecurityNews",
     "summary": "Certifications open doors; hands-on skill keeps you in the room. The best platforms deliver one or both rigorous instruction and respected credentials, or the lab-based practice that turns knowledge into capability. This ranking scores eleven across ",
     "created_at": "2026-12-04T07:31:33.407386+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "published": "Fri, 04 Dec 2026 12:56:58 +0530",
+    "source": "The Hacker News",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of ",
+    "created_at": "2026-12-04T08:01:15.475714+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+    "source": "BleepingComputer",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "created_at": "2026-12-04T08:01:22.940924+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178873",
+    "title": "Hackers Hide IRAHook Malware in Fake UnoPlay Game to Steal Passwords and Spy on Windows Users",
+    "link": "https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/",
+    "published": "Fri, 04 Dec 2026 07:39:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake UnoPlay installer for Windows hides IRAHook, a Java-based remote access trojan designed to steal browser passwords and let attackers spy on an infected computer. The installer borrows the name of the familiar UNO card game, but the threat reac",
+    "created_at": "2026-12-04T08:01:34.634932+00:00"
   }
 ]
