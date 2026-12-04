@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170282",
-    "title": "CISA Warns of WordPress Core Vulnerability Exploited in Attacks to Execute Malicious Code",
-    "link": "https://cybersecuritynews.com/wordpress-core-vulnerability-exploited/",
-    "published": "Wed, 04 Nov 2026 09:34:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a WordPress Core vulnerability that can allow malicious code to run on website servers. CISA added the flaw to its Known Exploited Vulnerabilities cata",
-    "created_at": "2026-11-04T10:02:06.896788+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170273",
-    "title": "Ransomware Gangs Claim 30% More Victims, but Researchers Warn Some Breaches May Be Fake",
-    "link": "https://cybersecuritynews.com/ransomware-gangs/",
-    "published": "Wed, 04 Nov 2026 09:35:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The number of organizations named on ransomware leak sites rose 30% in the third quarter of 2026. Researchers say that does not mean attacks rose by the same amount. Most of the growth came from new, unproven groups, and some of their claims may be f",
-    "created_at": "2026-11-04T10:02:17.672515+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-use-n-day-exploits-in-zero-click-attacks-on-ios-android-devices/",
-    "title": "Hackers use n-day exploits in zero-click attacks on iOS, Android devices",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-n-day-exploits-in-zero-click-attacks-on-ios-android-devices/",
-    "published": "Wed, 04 Nov 2026 04:39:54 -0500",
-    "source": "BleepingComputer",
-    "summary": "A large-scale watering hole attack associated with Russian hackers has been targeting iOS and Android users visiting compromised sites or fake ones impersonating legitimate portals. [...]",
-    "created_at": "2026-11-04T10:02:29.486700+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170298",
     "title": "Google Patches Over 200 Android Vulnerabilities, Including Critical Zero-Click RCE Flaws",
     "link": "https://cybersecuritynews.com/android-0-click-remote-code-execution-flaws/",
@@ -9745,5 +9718,23 @@
     "source": "BleepingComputer",
     "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
     "created_at": "2026-12-04T10:01:04.461147+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178758",
+    "title": "Lunex Malware Could Let Hackers Steal Passwords and Secretly Control Windows PCs",
+    "link": "https://cybersecuritynews.com/lunex-windows-malware/",
+    "published": "Fri, 04 Dec 2026 09:52:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A new Lunex malware campaign is targeting Windows computers, mainly at European hospitality businesses. The malware can steal saved passwords, browser session cookies, and cryptocurrency wallet data. It also tries to install a fake Google Translate e",
+    "created_at": "2026-12-04T10:31:09.641331+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178590",
+    "title": "React Router Security Flaw Could Let Hackers Crash Web Applications Without Login",
+    "link": "https://cybersecuritynews.com/react-router-security-flaw/",
+    "published": "Fri, 04 Dec 2026 10:05:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A high-severity flaw in React Router could let remote attackers make vulnerable web applications slow down or stop responding without logging in. The flaw, tracked as CVE-2026-139995, affects certain applications that use the npm package to discover ",
+    "created_at": "2026-12-04T10:31:19.486925+00:00"
   }
 ]
