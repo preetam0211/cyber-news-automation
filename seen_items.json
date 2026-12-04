@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
-    "title": "mSecure password manager hack prompts password reset warnings",
-    "link": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
-    "published": "Wed, 04 Nov 2026 11:00:18 -0500",
-    "source": "BleepingComputer",
-    "summary": "mSeven Software is warning current and former mSecure password manager customers to change passwords, reset two-factor authentication, and remove passkeys following a cyberattack that reportedly exposed an encrypted customer database. [...]",
-    "created_at": "2026-11-04T16:01:24.289157+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170435",
     "title": "Debian and Ubuntu APT Flaw Lets Hackers Hijack Software Updates and Execute Code as Root",
     "link": "https://cybersecuritynews.com/debian-apt-flaw-lets-hackers-hijack-updates/",
