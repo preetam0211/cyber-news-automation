@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170396",
-    "title": "Scammers Use Microsoft Azure to Host Fake Windows Security Alerts Seen at 80 Organizations",
-    "link": "https://cybersecuritynews.com/scammers-use-microsoft-azure/",
-    "published": "Wed, 04 Nov 2026 13:52:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Scammers are abusing Microsoft Azure to host fake Windows security alerts that pressure users into calling fraudulent support numbers. Between March and October 2026, the same fake Microsoft support kit reached users at 80 organizations. New landing ",
-    "created_at": "2026-11-04T14:01:39.878021+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170318",
-    "title": "The Sandbox Fights Back: Joe Security Launches Adaptive Detonation",
-    "link": "https://cybersecuritynews.com/the-sandbox-fights-back-joe-security-launches-adaptive-detonation/",
-    "published": "Wed, 04 Nov 2026 13:56:40 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Reinach, Switzerland, November 4th, 2026, CyberNewswire AI agents help Joe Sandbox uncover malicious behavior concealed by evasion techniques and unmet execution conditions. Joe Security‘s Adaptive Detonation brings active intervention to malware ana",
-    "created_at": "2026-11-04T14:02:23.165957+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170397",
-    "title": "Gorbag Hackers Exploit WinRAR Vulnerability to Steal Credentials From Ukrainian Government Agencies",
-    "link": "https://cybersecuritynews.com/gorbag-hackers-exploit-winrar-vulnerability/",
-    "published": "Wed, 04 Nov 2026 14:09:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Russia-aligned hackers tracked as Gorbag are exploiting a WinRAR vulnerability to steal browser credentials, VPN configurations, and sensitive documents from Ukrainian organizations. Active since at least February 2025, the group targets government a",
-    "created_at": "2026-11-04T14:31:18.284284+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
     "title": "APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits",
     "link": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
@@ -9700,5 +9673,41 @@
     "source": "CybersecurityNews",
     "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing business email conversation. Inside was a Windows",
     "created_at": "2026-12-04T14:01:28.935658+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179193",
+    "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
+    "link": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
+    "published": "Fri, 04 Dec 2026 14:04:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "DeepSeek may withhold downloads of some of its most advanced AI models if internal testing cannot show a sufficient margin of safety against risks such as large-scale cyberattacks. The Chinese AI developer set out the conditions in a new safety polic",
+    "created_at": "2026-12-04T14:31:14.649551+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179175",
+    "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+    "link": "https://cybersecuritynews.com/4everable2shell-flaw/",
+    "published": "Fri, 04 Dec 2026 14:10:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first known campaign installed a Monero miner on live serv",
+    "created_at": "2026-12-04T14:31:28.710102+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+    "source": "BleepingComputer",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "created_at": "2026-12-04T14:31:37.705810+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179172",
+    "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+    "link": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
+    "published": "Fri, 04 Dec 2026 14:24:17 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries. T",
+    "created_at": "2026-12-04T14:31:45.702109+00:00"
   }
 ]
