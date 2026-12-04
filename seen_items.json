@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170382",
-    "title": "Node.js Schedules High-Severity Security Fixes for 22.x, 24.x, and 26.x Release Lines",
-    "link": "https://cybersecuritynews.com/node-js-schedules-patch/",
-    "published": "Wed, 04 Nov 2026 12:59:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Node.js project has scheduled security updates for its 22.x, 24.x, and 26.x release lines on or shortly after Wednesday, November 11, 2026. The announcement gives developers and system administrators time to prepare for patches addressing HIGH-ra",
-    "created_at": "2026-11-04T13:01:56.935204+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170354",
-    "title": "Critical Barracuda Security Flaws Could Let Hackers Bypass Authentication and Gain Root Access",
-    "link": "https://cybersecuritynews.com/critical-barracuda-security-flaws/",
-    "published": "Wed, 04 Nov 2026 13:07:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Barracuda has disclosed two security vulnerabilities that could allow attackers to bypass authorization controls and gain root access to affected appliances when exploited together. The flaws affect several Barracuda security products, but exploitati",
-    "created_at": "2026-11-04T13:31:17.714426+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/us-charges-two-canadians-accused-of-hacking-us-universities/",
-    "title": "US charges two Canadians accused of hacking US universities",
-    "link": "https://www.bleepingcomputer.com/news/security/us-charges-two-canadians-accused-of-hacking-us-universities/",
-    "published": "Wed, 04 Nov 2026 08:13:20 -0500",
-    "source": "BleepingComputer",
-    "summary": "A federal grand jury indicted two Canadians suspected of hacking multiple US universities and using the compromised systems to mine for cryptocurrency. [...]",
-    "created_at": "2026-11-04T13:31:37.898762+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170391",
     "title": "French Bank Crédit Mutuel Arkéa Confirms Cyberattack Amid Reports of $133 Million Theft",
     "link": "https://cybersecuritynews.com/credit-mutuel-arkea-confirms-cyberattack/",
@@ -9718,5 +9691,23 @@
     "source": "CybersecurityNews",
     "summary": "Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the skills in records on a Hong Kong staging server link",
     "created_at": "2026-12-04T12:31:26.909920+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "published": "Fri, 04 Dec 2026 08:05:24 -0500",
+    "source": "BleepingComputer",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "created_at": "2026-12-04T13:31:24.705469+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179064",
+    "title": "New Linux Backdoor Could Let Hackers Secretly Control Devices Through Encrypted Networks",
+    "link": "https://cybersecuritynews.com/new-linux-backdoor/",
+    "published": "Fri, 04 Dec 2026 13:27:46 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A newly documented Linux backdoor called CJDoor could let hackers run commands on compromised devices through an encrypted peer-to-peer network. Instead of repeatedly contacting a command server for instructions, the backdoor waits for an incoming co",
+    "created_at": "2026-12-04T13:31:41.727128+00:00"
   }
 ]
