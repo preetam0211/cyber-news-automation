@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/vercel-rolls-out-new-protection-against-stolen-session-cookie-attacks/",
-    "title": "Vercel rolls out new protection against stolen session cookie attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/vercel-rolls-out-new-protection-against-stolen-session-cookie-attacks/",
-    "published": "Wed, 04 Nov 2026 16:31:18 -0500",
-    "source": "BleepingComputer",
-    "summary": "Vercel is gradually rolling out Device Bound Session Credentials (DBSC) on its platform as a key defense against information stealer malware. [...]",
-    "created_at": "2026-11-04T22:01:16.641485+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170461",
     "title": "OpenAI Cyber Model Uncovers 948 Linux Kernel Privilege Escalation Vulnerabilities",
     "link": "https://cybersecuritynews.com/openai-uncovers-948-linux-kernel-vulnerabilities/",
@@ -9610,5 +9601,14 @@
     "source": "BleepingComputer",
     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
     "created_at": "2026-12-04T19:31:06.869420+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+    "source": "BleepingComputer",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "created_at": "2026-12-04T22:01:28.149069+00:00"
   }
 ]
