@@ -9610,5 +9610,14 @@
     "source": "BleepingComputer",
     "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
     "created_at": "2026-12-04T22:01:28.149069+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179312",
+    "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+    "link": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
+    "published": "Sat, 05 Dec 2026 02:12:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, when users reported that links for Trident Z Lighting",
+    "created_at": "2026-12-05T02:31:14.865826+00:00"
   }
 ]
