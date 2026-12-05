@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/closing-the-identity-gap-at-the-service-desk/",
-    "title": "Closing the Identity Gap at the Service Desk",
-    "link": "https://www.bleepingcomputer.com/news/security/closing-the-identity-gap-at-the-service-desk/",
-    "published": "Thu, 05 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Attackers target IT service desks to bypass MFA by impersonating employees and convincing staff to reset passwords or register new authentication devices. Specops Software explains why traditional identity verification methods are no longer sufficien",
-    "created_at": "2026-11-05T15:31:43.509059+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170592",
     "title": "GhostMap Android Flaw Can Trap Phones in Endless Reboot Loops Without Opening an App",
     "link": "https://cybersecuritynews.com/ghostmap-android-vulnerability/",
