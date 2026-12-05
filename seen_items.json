@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html",
-    "title": "OpenAI AI Pipeline Generates 948 Linux Root Escalation Exploits in 30-Hour Run",
-    "link": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html",
-    "published": "Thu, 05 Nov 2026 10:01:16 +0530",
-    "source": "The Hacker News",
-    "summary": "OpenAI on Wednesday detailed a pipeline that employed an upcoming cyber-focused artificial intelligence (AI) model to validate and patch 948 local privilege escalation vulnerabilities in Linux for $1.2 million in API costs.\n\n&quot;Our prototype ident",
-    "created_at": "2026-11-05T05:31:10.020844+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
     "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says",
     "link": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
@@ -9601,5 +9592,14 @@
     "source": "CybersecurityNews",
     "summary": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, when users reported that links for Trident Z Lighting",
     "created_at": "2026-12-05T02:31:14.865826+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) cata",
+    "created_at": "2026-12-05T06:01:23.953960+00:00"
   }
 ]
