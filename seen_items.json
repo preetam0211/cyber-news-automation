@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
-    "title": "OpenSSH flaw lets attackers log into password-disabled Linux accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
-    "published": "Thu, 05 Nov 2026 12:45:29 -0500",
-    "source": "BleepingComputer",
-    "summary": "A newly disclosed OpenSSH vulnerability dubbed &quot;*sshole&quot; allows attackers to log in to certain Alpine Linux and other musl-based Linux accounts that are configured to block password authentication, simply by entering an oversized password. ",
-    "created_at": "2026-11-05T18:01:14.681686+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
     "title": "OpenAI’s GPT-6 Astra silently obstructed safety research tasks",
     "link": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
@@ -9412,5 +9403,23 @@
     "source": "BleepingComputer",
     "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
     "created_at": "2026-12-05T15:31:15.212012+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+    "source": "The Hacker News",
+    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have b",
+    "created_at": "2026-12-05T18:31:25.299865+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179420",
+    "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+    "link": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
+    "published": "Sat, 05 Dec 2026 18:25:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed i",
+    "created_at": "2026-12-05T18:31:36.641572+00:00"
   }
 ]
