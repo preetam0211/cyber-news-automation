@@ -9421,5 +9421,23 @@
     "source": "CybersecurityNews",
     "summary": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed i",
     "created_at": "2026-12-05T18:31:36.641572+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+    "source": "The Hacker News",
+    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week&#x27;s U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of",
+    "created_at": "2026-12-05T19:31:06.471100+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "created_at": "2026-12-05T19:31:11.315788+00:00"
   }
 ]
