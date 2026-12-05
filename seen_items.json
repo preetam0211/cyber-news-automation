@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/ghostmap-android-flaw-lets-malicious-app-trigger-persistent-boot-loop/",
-    "title": "GhostMap Android flaw lets malicious app trigger persistent boot loop",
-    "link": "https://www.bleepingcomputer.com/news/security/ghostmap-android-flaw-lets-malicious-app-trigger-persistent-boot-loop/",
-    "published": "Thu, 05 Nov 2026 04:18:29 -0500",
-    "source": "BleepingComputer",
-    "summary": "Attackers can force Android devices into a continuous boot loop using a specially crafted app that requires no permissions and only needs to be installed. [...]",
-    "created_at": "2026-11-05T09:31:17.806711+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
     "title": "CERT-In Flags AI-Driven Attacks as Backdoored ARTEX Exposes 62 Consoles to Root Access",
     "link": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
