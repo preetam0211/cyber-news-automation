@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-    "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-    "published": "Thu, 05 Nov 2026 10:47:04 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added a medium-severity security flaw impacting multiple Apple operating systems to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitat",
-    "created_at": "2026-11-05T06:31:12.931775+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170468",
     "title": "DigiCert Confirms Data Breach Exposing Customer Details and Sensitive Identity Documents",
     "link": "https://cybersecuritynews.com/digicert-confirms-data-breach/",
@@ -9601,5 +9592,14 @@
     "source": "The Hacker News",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) cata",
     "created_at": "2026-12-05T06:01:23.953960+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179319",
+    "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+    "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+    "published": "Sat, 05 Dec 2026 06:30:10 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploite",
+    "created_at": "2026-12-05T06:31:14.689044+00:00"
   }
 ]
