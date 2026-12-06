@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170695",
-    "title": "Anthropic’s Claude Code Reportedly Leaks User Email Addresses Through HTTP User-Agent Headers",
-    "link": "https://cybersecuritynews.com/claude-code-leaks-user-email/",
-    "published": "Fri, 06 Nov 2026 14:37:40 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic’s Claude Code is facing privacy concerns after a user reported that the AI coding tool sent their email address to third-party websites through HTTP User-Agent headers during web searches, without permission. The report raises questions abo",
-    "created_at": "2026-11-06T15:01:15.629845+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170689",
-    "title": "Microsoft Warns Fake Game Downloads Are Secretly Monetizing Windows PCs",
-    "link": "https://cybersecuritynews.com/microsoft-warns-fake-game-downloads/",
-    "published": "Fri, 06 Nov 2026 14:38:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Fake game downloads and cracked software installers are turning Windows PCs into money-making tools for campaign operators. Microsoft has warned that deceptive installation packages quietly deliver software that shares internet bandwidth, runs distri",
-    "created_at": "2026-11-06T15:01:27.961663+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/imsi-vs-imei-what-your-phone-broadcasts-and-who-can-read-it/",
     "title": "IMSI vs IMEI: What Your Phone Broadcasts and Who Can Read It",
     "link": "https://www.bleepingcomputer.com/news/security/imsi-vs-imei-what-your-phone-broadcasts-and-who-can-read-it/",
@@ -9232,5 +9214,14 @@
     "source": "CybersecurityNews",
     "summary": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in November, shut down unauthorized access, launched",
     "created_at": "2026-12-06T13:31:12.719904+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "published": "Sun, 06 Dec 2026 10:13:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+    "created_at": "2026-12-06T15:31:06.678406+00:00"
   }
 ]
