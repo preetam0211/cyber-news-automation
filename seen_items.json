@@ -9160,5 +9160,23 @@
     "source": "BleepingComputer",
     "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
     "created_at": "2026-12-06T19:01:16.198686+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+    "source": "BleepingComputer",
+    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "created_at": "2026-12-06T21:31:13.746042+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+    "source": "BleepingComputer",
+    "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker&#x27;s environment. [...]",
+    "created_at": "2026-12-06T21:31:24.872706+00:00"
   }
 ]
