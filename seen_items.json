@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170684",
-    "title": "Mirax Android RAT Hijacks Phones Through Streaming-App Ads to Steal Banking Credentials and Drain Accounts",
-    "link": "https://cybersecuritynews.com/mirax-android-rat/",
-    "published": "Fri, 06 Nov 2026 14:08:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An Android banking malware campaign is turning streaming-app advertisements into a route for stealing credentials and draining accounts. Mirax, the remote access trojan lets criminals watch infected phones, intercept security codes, and operate banki",
-    "created_at": "2026-11-06T14:31:16.841397+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170687",
-    "title": "Hackers Launch 240,000 Exploit Attempts WordPress Core Flaw Enabling Remote Code Execution",
-    "link": "https://cybersecuritynews.com/240000-wordpress-exploit-attempts/",
-    "published": "Fri, 06 Nov 2026 14:15:17 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers have launched more than 240,000 exploit attempts against a WordPress Core vulnerability that can allow attackers to run malicious code without logging in. According to the supplied Wordfence report, attacks began on October 28, 2026, the same",
-    "created_at": "2026-11-06T14:31:28.148036+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/",
-    "title": "Chainalysis says breach exposed credentials for all customers",
-    "link": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/",
-    "published": "Fri, 06 Nov 2026 09:17:07 -0500",
-    "source": "BleepingComputer",
-    "summary": "Blockchain intelligence firm Chainalysis says a recent attack on its systems and internal tools has exposed credentials and live tokens for all customers. [...]",
-    "created_at": "2026-11-06T14:31:33.924265+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170695",
     "title": "Anthropic’s Claude Code Reportedly Leaks User Email Addresses Through HTTP User-Agent Headers",
     "link": "https://cybersecuritynews.com/claude-code-leaks-user-email/",
