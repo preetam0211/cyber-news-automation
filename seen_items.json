@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170633",
-    "title": "Hackers Could Bypass ChatGPT Lockdown Mode to Steal Conversations Without Users Knowing",
-    "link": "https://cybersecuritynews.com/chatgpt-lockdown-mode-bypass/",
-    "published": "Fri, 06 Nov 2026 08:16:23 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A flaw in ChatGPT let attackers slip past Lockdown Mode, the safety setting meant to stop data leaks. Check Point Research found that a hidden pop-up trick could copy a user’s full chat history, show fake windows, and push malware. In the ChatGPT Cla",
-    "created_at": "2026-11-06T08:31:07.052673+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-    "title": "Chainalysis Breach Exposes All Users' Credentials, Forces Shutdown of Key Services",
-    "link": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-    "published": "Fri, 06 Nov 2026 13:34:49 +0530",
-    "source": "The Hacker News",
-    "summary": "Blockchain analysis firm Chainalysis has revealed that its ongoing investigation into the agentic cyber attack targeting its systems also exposed names, usernames, password hashes and live tokens for all users.\n\n&quot;While we investigated, we remove",
-    "created_at": "2026-11-06T09:01:09.311882+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170639",
     "title": "Claude Dispatch Flaw Lets Malicious Browser Extensions Run Code on Connected Computers",
     "link": "https://cybersecuritynews.com/claude-dispatch-vulnerability/",
