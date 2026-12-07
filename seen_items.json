@@ -9169,5 +9169,23 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has confirmed that attackers are exploiting a critical Microsoft Exchange Server vulnerability that can let them read or send email through a victim’s Outlook webmail session. The vulnerability, CVE-2026-145693, was disclosed on December 6,",
     "created_at": "2026-12-07T04:01:13.951099+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+    "source": "The Hacker News",
+    "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8.",
+    "created_at": "2026-12-07T07:01:13.233091+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader&#x27;s ",
+    "created_at": "2026-12-07T07:01:19.059571+00:00"
   }
 ]
