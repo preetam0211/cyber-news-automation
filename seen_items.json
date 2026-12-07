@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-    "title": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-    "link": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-    "published": "Sat, 07 Nov 2026 12:14:17 +0530",
-    "source": "The Hacker News",
-    "summary": "Passwords and API keys that developers typed into commands they approved in Claude Code are sitting in public GitHub repositories, where anyone can read them.\n\nWhen a user selects &quot;Yes, and don&#x27;t ask again,&quot; Anthropic&#x27;s AI coding ",
-    "created_at": "2026-11-07T08:01:13.600123+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170818",
     "title": "Claude Code’s “Yes, and Don’t Ask Again” Option Can Leak Passwords and API Keys to GitHub",
     "link": "https://cybersecuritynews.com/claude-codes-yes-and-dont-ask-again/",
@@ -9214,5 +9205,23 @@
     "source": "CybersecurityNews",
     "summary": "You can’t learn to fight fires by reading about fire. Cyber ranges give security teams a safe, realistic environment to practice attack and defense against live scenarios building the muscle memory that turns training into performance under pressure.",
     "created_at": "2026-12-07T07:31:34.154328+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176880",
+    "title": "Top 10 Best Tabletop Exercise & Cyber Drill Providers in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-tabletop-exercise-providers/",
+    "published": "Mon, 07 Dec 2026 07:31:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The worst time to discover your incident-response plan doesn’t work is during a real breach. Tabletop exercises and cyber drills rehearse the decisions who declares an incident, who talks to regulators, when ransom is even discussed before the pressu",
+    "created_at": "2026-12-07T08:01:17.251436+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176938",
+    "title": "Top 10 Best 5G Security Solutions in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-5g-security-solutions/",
+    "published": "Mon, 07 Dec 2026 07:35:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "5G isn’t just faster it’s software-defined, cloud-native, and built on network slicing and edge compute, which makes it vastly more capable and a vastly larger attack surface than the hardware-bound networks it replaces. Securing it spans the signali",
+    "created_at": "2026-12-07T08:01:28.663086+00:00"
   }
 ]
