@@ -9457,5 +9457,32 @@
     "source": "BleepingComputer",
     "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
     "created_at": "2026-12-07T15:01:42.311475+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+    "source": "The Hacker News",
+    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS",
+    "created_at": "2026-12-07T15:31:08.969654+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move lo",
+    "created_at": "2026-12-07T15:31:14.767142+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "published": "Mon, 07 Dec 2026 10:00:10 -0500",
+    "source": "BleepingComputer",
+    "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game&#x27;s launch and how compromised gaming PCs can ex",
+    "created_at": "2026-12-07T15:31:45.664399+00:00"
   }
 ]
