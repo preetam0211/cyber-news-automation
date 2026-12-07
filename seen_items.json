@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170871",
-    "title": "SonicWall Warns of Potential In-the-Wild Exploitation of SSLVPN Flaw That Bypasses MFA",
-    "link": "https://cybersecuritynews.com/sonicos-sslvpn-vulnerability-exploited/",
-    "published": "Sat, 07 Nov 2026 12:59:02 +0000",
-    "source": "CybersecurityNews",
-    "summary": "SonicWall has warned customers to patch a SonicOS SSLVPN vulnerability that could let attackers bypass SAML authentication and its multi-factor authentication checks. Tracked as CVE-2026-19868, the flaw carries a CVSS score of 7.1. The company has in",
-    "created_at": "2026-11-07T13:01:06.867723+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
     "title": "CTM360 Exposes Fake Gift Card Scams Exploiting Trusted Brands",
     "link": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
@@ -9376,5 +9367,50 @@
     "source": "BleepingComputer",
     "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
     "created_at": "2026-12-07T12:31:18.586956+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179797",
+    "title": "Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution",
+    "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
+    "published": "Mon, 07 Dec 2026 12:06:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google fixed a vulnerability in Formbox, its web form hosting service, that let security researcher Simon Koeck run Python code on a Google server without signing in. The affected application was reachable through services.google.com and www.google.c",
+    "created_at": "2026-12-07T13:31:21.039142+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179748",
+    "title": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research Over Encryption Risks",
+    "link": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
+    "published": "Mon, 07 Dec 2026 12:13:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. National Security Agency is weighing broad restrictions on AI-powered cryptography research, including requiring government security clearances for some sensitive work. Reuters, citing two people familiar with the discussions, reported that ",
+    "created_at": "2026-12-07T13:31:35.272329+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179788",
+    "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+    "link": "https://cybersecuritynews.com/interac-data-breach/",
+    "published": "Mon, 07 Dec 2026 12:18:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers, and contained it within 24 hours. Interac Debit, Interac e-Transfer and Interac Verified were not af",
+    "created_at": "2026-12-07T13:31:47.572899+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179804",
+    "title": "SnowSoul Ransomware Can Destroy Original Files and Leave Victims Unable to Recover Data",
+    "link": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
+    "published": "Mon, 07 Dec 2026 13:08:17 +0000",
+    "source": "CybersecurityNews",
+    "summary": "SnowSoul ransomware can destroy original files before confirming that their encrypted replacements are usable. One version can accept an incomplete replacement and destroy the original anyway. Another overwrites file contents before saving informatio",
+    "created_at": "2026-12-07T13:31:59.078858+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179905",
+    "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
+    "link": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
+    "published": "Mon, 07 Dec 2026 13:22:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build ",
+    "created_at": "2026-12-07T13:32:11.414047+00:00"
   }
 ]
