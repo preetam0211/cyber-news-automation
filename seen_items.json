@@ -9160,5 +9160,23 @@
     "source": "BleepingComputer",
     "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker&#x27;s environment. [...]",
     "created_at": "2026-12-06T21:31:24.872706+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179334",
+    "title": "DDoS Protection: How PingPlayers Defends Small Game ServersDDoS Protection: How PingPlayers Defends Small Game Servers",
+    "link": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
+    "published": "Sat, 05 Dec 2026 10:39:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Owners of small multiplayer servers often assume that DDoS attackers have bigger targets to chase. The attack data, however, points the other way. In Cloudflare’s DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks stayed u",
+    "created_at": "2026-12-07T02:01:10.739419+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179529",
+    "title": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
+    "link": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
+    "published": "Mon, 07 Dec 2026 01:40:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenSSH developers changed the project’s development branch on December 3, 2026, so ssh-keygen creates an ECDSA key using the NIST P-384 curve when users run it without options. The upstream commit replaces Ed25519 as the default key type and raises ",
+    "created_at": "2026-12-07T02:01:22.064535+00:00"
   }
 ]
