@@ -9439,5 +9439,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers used a Chilean logistics and e-commerce company’s stolen payment certificate and private key to submit 49 fraudulent payouts worth 249 million Chilean pesos, or about $265,000, in under an hour. A live payment provider accepted and processed ",
     "created_at": "2026-12-07T14:31:41.295194+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180028",
+    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
+    "link": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
+    "published": "Mon, 07 Dec 2026 14:41:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault ",
+    "created_at": "2026-12-07T15:01:34.818002+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+    "source": "BleepingComputer",
+    "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "created_at": "2026-12-07T15:01:42.311475+00:00"
   }
 ]
