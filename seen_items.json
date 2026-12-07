@@ -9187,5 +9187,32 @@
     "source": "The Hacker News",
     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader&#x27;s ",
     "created_at": "2026-12-07T07:01:19.059571+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176766",
+    "title": "Top 10 Best Password Managers for Business in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-password-managers-business/",
+    "published": "Mon, 07 Dec 2026 07:21:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A business password manager holds the keys to the entire organization, so the bar is high: zero-knowledge architecture so the vendor can’t read your vaults, admin controls to provision and revoke at scale, and a clean security-and-breach history. The",
+    "created_at": "2026-12-07T07:31:12.096942+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179571",
+    "title": "Hackers Use AntiFox AI Tool to Breach Microsoft IIS Servers and Steal AWS Credentials",
+    "link": "https://cybersecuritynews.com/hackers-use-antifox-ai-tool/",
+    "published": "Mon, 07 Dec 2026 07:23:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used infrastructure linked to AntiFox, an open-source AI penetration-testing platform, in intrusions involving Microsoft Internet Information Services (IIS) and Amazon Web Services (AWS). On one compromised IIS server, the attackers installed",
+    "created_at": "2026-12-07T07:31:23.203335+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=176842",
+    "title": "Top 10 Best Cyber Range & Hands-On Training Platforms in 2026 [Ranked & Scored]",
+    "link": "https://cybersecuritynews.com/best-cyber-range-platforms/",
+    "published": "Mon, 07 Dec 2026 07:26:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "You can’t learn to fight fires by reading about fire. Cyber ranges give security teams a safe, realistic environment to practice attack and defense against live scenarios building the muscle memory that turns training into performance under pressure.",
+    "created_at": "2026-12-07T07:31:34.154328+00:00"
   }
 ]
