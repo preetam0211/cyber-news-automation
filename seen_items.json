@@ -9358,5 +9358,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers are using phishing emails and fake Adobe update pages to trick employees into installing software that hands over remote control of their computers. The email may promise a shared document or ask the recipient to review a tax notice. The page",
     "created_at": "2026-12-07T12:01:11.343633+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+    "source": "The Hacker News",
+    "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including",
+    "created_at": "2026-12-07T12:31:12.040745+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "published": "Mon, 07 Dec 2026 07:21:42 -0500",
+    "source": "BleepingComputer",
+    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+    "created_at": "2026-12-07T12:31:18.586956+00:00"
   }
 ]
