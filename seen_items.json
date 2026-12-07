@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170818",
-    "title": "Claude Code’s “Yes, and Don’t Ask Again” Option Can Leak Passwords and API Keys to GitHub",
-    "link": "https://cybersecuritynews.com/claude-codes-yes-and-dont-ask-again/",
-    "published": "Sat, 07 Nov 2026 08:20:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Claude Code’s “Yes, and don’t ask again” option can save passwords and API keys inside project settings that later reach public GitHub repositories. Apiiro researchers found 2,539 distinct secrets across 1,994 public repositories, showing how a routi",
-    "created_at": "2026-11-07T08:31:11.098413+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170871",
     "title": "SonicWall Warns of Potential In-the-Wild Exploitation of SSLVPN Flaw That Bypasses MFA",
     "link": "https://cybersecuritynews.com/sonicos-sslvpn-vulnerability-exploited/",
@@ -9232,5 +9223,50 @@
     "source": "BleepingComputer",
     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
     "created_at": "2026-12-07T08:31:07.642094+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting variou",
+    "created_at": "2026-12-07T09:01:15.910298+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+    "source": "BleepingComputer",
+    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "created_at": "2026-12-07T09:01:21.752709+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178996",
+    "title": "Hackers Exploit OpenMage Magento Zero-Day Flaw to Install Web Shells on E-Commerce Servers",
+    "link": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
+    "published": "Mon, 07 Dec 2026 08:51:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenMage maintainers disclosed on December 3, 2026, that a flaw in version 20.19.1 was exploited to install a web shell, enabling remote server access and command execution. The OpenMage security advisory describes one real-world attack. It does not ",
+    "created_at": "2026-12-07T09:01:31.934401+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179605",
+    "title": "Hackers Exploit WordPress Plugin Vulnerability to Create Hidden Admin Accounts on Websites",
+    "link": "https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/",
+    "published": "Mon, 07 Dec 2026 08:55:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers exploited a vulnerability in Kubio AI Page Builder to create unauthorized WordPress administrator accounts, including one hidden from the dashboard. The attackers tampered with a remote notification feed used by the plugin rather than alterin",
+    "created_at": "2026-12-07T09:01:42.789675+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179132",
+    "title": "Mitel Confirms Hackers are Actively Exploiting Flaws in its Mitel MiCollab and MiVB SVI Systems",
+    "link": "https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/",
+    "published": "Mon, 07 Dec 2026 08:55:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Mitel has confirmed that hackers are actively exploiting vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products. In its December 2, 2026, security advisory, the company rated the flaws critical. It urged cu",
+    "created_at": "2026-12-07T09:01:54.116997+00:00"
   }
 ]
