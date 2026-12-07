@@ -9223,5 +9223,14 @@
     "source": "CybersecurityNews",
     "summary": "5G isn’t just faster it’s software-defined, cloud-native, and built on network slicing and edge compute, which makes it vastly more capable and a vastly larger attack surface than the hardware-bound networks it replaces. Securing it spans the signali",
     "created_at": "2026-12-07T08:01:28.663086+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+    "source": "BleepingComputer",
+    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "created_at": "2026-12-07T08:31:07.642094+00:00"
   }
 ]
