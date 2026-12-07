@@ -9295,5 +9295,50 @@
     "source": "BleepingComputer",
     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
     "created_at": "2026-12-07T10:01:06.249286+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178913",
+    "title": "Critical Synology NAS Flaws Could Let Hackers Read and Modify Files on Storage Servers",
+    "link": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
+    "published": "Mon, 07 Dec 2026 09:37:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Synology has disclosed eight vulnerabilities in the Central Management System (CMS) package for its network-attached storage (NAS) devices. The flaws could let remote attackers read or change files on affected systems, and several could disrupt servi",
+    "created_at": "2026-12-07T10:31:09.592050+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179561",
+    "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
+    "link": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+    "published": "Mon, 07 Dec 2026 09:42:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core oper",
+    "created_at": "2026-12-07T10:31:20.754325+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179567",
+    "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
+    "link": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
+    "published": "Mon, 07 Dec 2026 09:51:01 +0000",
+    "source": "CybersecurityNews",
+    "summary": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requ",
+    "created_at": "2026-12-07T10:31:28.003825+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179745",
+    "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
+    "link": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+    "published": "Mon, 07 Dec 2026 09:54:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual serv",
+    "created_at": "2026-12-07T10:31:41.348240+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179575",
+    "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
+    "link": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
+    "published": "Mon, 07 Dec 2026 10:12:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when a",
+    "created_at": "2026-12-07T10:31:49.286067+00:00"
   }
 ]
