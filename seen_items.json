@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-    "title": "CTM360 Exposes Fake Gift Card Scams Exploiting Trusted Brands",
-    "link": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-    "published": "Sat, 07 Nov 2026 09:10:19 -0500",
-    "source": "BleepingComputer",
-    "summary": "Scammers are impersonating major brands and celebrities to lure consumers into fake gift card giveaways that collect personal information and trigger unwanted subscriptions. CTM360 reveals how these campaigns use deceptive verification steps and affi",
-    "created_at": "2026-11-07T14:31:13.860219+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
     "title": "Hackers pull off $133 million French bank heist via service provider",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
@@ -9412,5 +9403,41 @@
     "source": "CybersecurityNews",
     "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build ",
     "created_at": "2026-12-07T13:32:11.414047+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179925",
+    "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+    "link": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
+    "published": "Mon, 07 Dec 2026 14:12:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclo",
+    "created_at": "2026-12-07T14:31:13.251011+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179978",
+    "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
+    "link": "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
+    "published": "Mon, 07 Dec 2026 14:14:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New York, USA, December 7th, 2026, CyberNewswire Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppViewX, the leading machine and agent identity securi",
+    "created_at": "2026-12-07T14:31:20.466249+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179960",
+    "title": "Critical TeamViewer Vulnerability Let Attacker to Execute Code Over a Network",
+    "link": "https://cybersecuritynews.com/teamviewer-remote-code-execution/",
+    "published": "Mon, 07 Dec 2026 14:17:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "TeamViewer released security updates on December 7, 2026, to fix a critical vulnerability chain that could let an attacker run code on an affected device over a network without signing in. The issue, tracked as CVE-2026-125690, affects clients used w",
+    "created_at": "2026-12-07T14:31:30.483436+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179918",
+    "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour",
+    "link": "https://cybersecuritynews.com/payment-certificate/",
+    "published": "Mon, 07 Dec 2026 14:20:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used a Chilean logistics and e-commerce company’s stolen payment certificate and private key to submit 49 fraudulent payouts worth 249 million Chilean pesos, or about $265,000, in under an hour. A live payment provider accepted and processed ",
+    "created_at": "2026-12-07T14:31:41.295194+00:00"
   }
 ]
