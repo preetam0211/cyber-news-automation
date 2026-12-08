@@ -9970,5 +9970,14 @@
     "source": "BleepingComputer",
     "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month&#x27;s December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
     "created_at": "2026-12-08T20:01:30.775427+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "published": "Tue, 08 Dec 2026 15:55:48 -0500",
+    "source": "BleepingComputer",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+    "created_at": "2026-12-08T21:01:23.396497+00:00"
   }
 ]
