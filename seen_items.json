@@ -9880,5 +9880,23 @@
     "source": "CybersecurityNews",
     "summary": "An AI agent run by a security researcher executed commands on six Hex.pm web servers on November 23, 2026, after directing a test at the live package registry instead of a local copy. Hex says the agent printed server settings, exposed one secret in ",
     "created_at": "2026-12-08T18:01:54.079982+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180763",
+    "title": "Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking and Email",
+    "link": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
+    "published": "Tue, 08 Dec 2026 18:08:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic expanded its Claude AI safeguards on December 8 to stop users from developing new or improved attacks on widely used cryptography, including the technology that protects online banking and email. The company said its Usage Policy would also",
+    "created_at": "2026-12-08T18:31:15.543674+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180777",
+    "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
+    "link": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
+    "published": "Tue, 08 Dec 2026 18:27:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft’s December 2026 Patch Tuesday addresses 1,326 vulnerabilities, including two zero-days that were publicly disclosed before the updates became available. The December 8 release covers Windows, Office, Exchange Server, SQL Server, Azure produ",
+    "created_at": "2026-12-08T18:31:41.044923+00:00"
   }
 ]
