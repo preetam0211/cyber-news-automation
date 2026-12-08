@@ -9709,5 +9709,23 @@
     "source": "BleepingComputer",
     "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
     "created_at": "2026-12-08T10:01:31.233579+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180323",
+    "title": "WhatsApp Rolls Out AI Scam Alert to Warn Users Without Breaking Encryption",
+    "link": "https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/",
+    "published": "Tue, 08 Dec 2026 10:18:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WhatsApp began rolling out Scam Alert on December 8, 2026, giving users an optional warning when a message from someone outside their contacts looks like a scam. The feature runs on the recipient’s phone rather than sending messages to a server for r",
+    "created_at": "2026-12-08T10:31:38.906708+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180425",
+    "title": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
+    "link": "https://cybersecuritynews.com/australia-post-hacked/",
+    "published": "Tue, 08 Dec 2026 10:28:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Australia Post has apologized after a cyberattack exposed personal information linked to about five million customers and 335,000 current and former employees. The postal operator said an intruder gained unauthorized access to data on December 4, 202",
+    "created_at": "2026-12-08T10:31:44.728666+00:00"
   }
 ]
