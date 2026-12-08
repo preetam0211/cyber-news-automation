@@ -9691,5 +9691,23 @@
     "source": "BleepingComputer",
     "summary": "Retail giant Woolworths, which operates Australia&#x27;s largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
     "created_at": "2026-12-08T09:01:59.520220+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "published": "Tue, 08 Dec 2026 14:18:17 +0530",
+    "source": "The Hacker News",
+    "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker&#x27;s own aut",
+    "created_at": "2026-12-08T10:01:09.514614+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "published": "Tue, 08 Dec 2026 04:57:06 -0500",
+    "source": "BleepingComputer",
+    "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "created_at": "2026-12-08T10:01:31.233579+00:00"
   }
 ]
