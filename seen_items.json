@@ -9979,5 +9979,14 @@
     "source": "BleepingComputer",
     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
     "created_at": "2026-12-08T21:01:23.396497+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "published": "Tue, 08 Dec 2026 16:55:55 -0500",
+    "source": "BleepingComputer",
+    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+    "created_at": "2026-12-08T22:01:12.776806+00:00"
   }
 ]
