@@ -9628,5 +9628,14 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft Defender XDR is a formidable platform, and for organizations deep in the Microsoft 365 E5 ecosystem it is often the rational choice. But plenty of security teams in 2027 are looking elsewhere because they run heterogeneous, non-Microsoft en",
     "created_at": "2026-12-08T07:02:25.759270+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "published": "Tue, 08 Dec 2026 02:36:09 -0500",
+    "source": "BleepingComputer",
+    "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &quot;AI-driven cybersecurity event.&quot; [...]",
+    "created_at": "2026-12-08T08:01:13.929076+00:00"
   }
 ]
