@@ -9871,5 +9871,14 @@
     "source": "BleepingComputer",
     "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company&#x27;s systems and stole corporate data. [...]",
     "created_at": "2026-12-08T17:01:21.764171+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180207",
+    "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
+    "link": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
+    "published": "Tue, 08 Dec 2026 17:31:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An AI agent run by a security researcher executed commands on six Hex.pm web servers on November 23, 2026, after directing a test at the live package registry instead of a local copy. Hex says the agent printed server settings, exposed one secret in ",
+    "created_at": "2026-12-08T18:01:54.079982+00:00"
   }
 ]
