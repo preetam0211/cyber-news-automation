@@ -9727,5 +9727,23 @@
     "source": "CybersecurityNews",
     "summary": "Australia Post has apologized after a cyberattack exposed personal information linked to about five million customers and 335,000 current and former employees. The postal operator said an intruder gained unauthorized access to data on December 4, 202",
     "created_at": "2026-12-08T10:31:44.728666+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+    "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+    "source": "BleepingComputer",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+    "created_at": "2026-12-08T12:01:04.022243+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180289",
+    "title": "Hackers Use Fake PDF Reader to Steal Chrome Browsing History and Infect Windows PCs",
+    "link": "https://cybersecuritynews.com/fake-pdf-reader/",
+    "published": "Tue, 08 Dec 2026 11:47:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows malware campaign called QuartzLine used a working PDF reader to disguise an installer that later stole Google Chrome browsing history. The viewer could open documents as expected, while a background process posed as a software update checke",
+    "created_at": "2026-12-08T12:01:18.945247+00:00"
   }
 ]
