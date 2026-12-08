@@ -9637,5 +9637,14 @@
     "source": "BleepingComputer",
     "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &quot;AI-driven cybersecurity event.&quot; [...]",
     "created_at": "2026-12-08T08:01:13.929076+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180211",
+    "title": "Hackers Flood GitHub With Fake Windows Apps to Spread Password-Stealing Malware",
+    "link": "https://cybersecuritynews.com/fake-windows-apps/",
+    "published": "Tue, 08 Dec 2026 08:03:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers published hundreds of fake GitHub repositories posing as popular Windows apps, using inflated star counts to make the listings look trustworthy. The repositories did not contain the software they advertised. Instead, they sent visitors to fak",
+    "created_at": "2026-12-08T08:31:07.566708+00:00"
   }
 ]
