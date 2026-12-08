@@ -9646,5 +9646,50 @@
     "source": "CybersecurityNews",
     "summary": "Hackers published hundreds of fake GitHub repositories posing as popular Windows apps, using inflated star counts to make the listings look trustworthy. The repositories did not contain the software they advertised. Instead, they sent visitors to fak",
     "created_at": "2026-12-08T08:31:07.566708+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "published": "Tue, 08 Dec 2026 11:40:57 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, t",
+    "created_at": "2026-12-08T09:01:19.960678+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "published": "Tue, 08 Dec 2026 13:14:42 +0530",
+    "source": "The Hacker News",
+    "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&#x27;s likely a scam.\n\nScam Alert &quot;warns you when a message from someone you don&#x27;t know might be a scam",
+    "created_at": "2026-12-08T09:01:30.298159+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180264",
+    "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
+    "link": "https://cybersecuritynews.com/hashicorp-restricts-terraform/",
+    "published": "Tue, 08 Dec 2026 08:35:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "HashiCorp has restricted new software releases after detecting potentially malicious activity in its continuous integration systems on December 5, 2026. The company said in its December 7 security bulletin that it was investigating possible unauthori",
+    "created_at": "2026-12-08T09:01:36.216843+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180192",
+    "title": "Multiple 7zip Vulnerabilities Let Hackers Execute Code Through Malicious Archive Files",
+    "link": "https://cybersecuritynews.com/multiple-7zip-vulnerabilities/",
+    "published": "Tue, 08 Dec 2026 08:36:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Six newly disclosed vulnerabilities affect older versions of 7-Zip, the Unix port p7zip, and some releases of the p7zip-project fork. Two flaws can corrupt memory when vulnerable software processes a malicious disk image, potentially allowing an atta",
+    "created_at": "2026-12-08T09:01:48.256216+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "title": "Woolworths shuts down website, online shopping after new breach",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "published": "Tue, 08 Dec 2026 03:38:40 -0500",
+    "source": "BleepingComputer",
+    "summary": "Retail giant Woolworths, which operates Australia&#x27;s largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+    "created_at": "2026-12-08T09:01:59.520220+00:00"
   }
 ]
