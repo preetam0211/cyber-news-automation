@@ -9826,5 +9826,14 @@
     "source": "CybersecurityNews",
     "summary": "An intrusion that Huntress assesses was linked to the ARTEX AI framework reached a business’s online checkout pages, where attackers planted a script designed to capture payment information. The script kept coming back after removal. Investigators al",
     "created_at": "2026-12-08T14:32:15.195783+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180621",
+    "title": "Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan",
+    "link": "https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files/",
+    "published": "Tue, 08 Dec 2026 14:44:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Kimsuky hackers targeted organizations in Japan in October 2026 with phishing emails that led recipients to Windows shortcuts disguised as PDF files. Opening one of the shortcuts started a malware infection that ultimately let the attackers control c",
+    "created_at": "2026-12-08T15:01:19.115535+00:00"
   }
 ]
