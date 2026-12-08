@@ -9898,5 +9898,50 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft’s December 2026 Patch Tuesday addresses 1,326 vulnerabilities, including two zero-days that were publicly disclosed before the updates became available. The December 8 release covers Windows, Office, Exchange Server, SQL Server, Azure produ",
     "created_at": "2026-12-08T18:31:41.044923+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "published": "Tue, 08 Dec 2026 18:20:20 +0530",
+    "source": "The Hacker News",
+    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check ",
+    "created_at": "2026-12-08T19:01:04.490715+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "published": "Tue, 08 Dec 2026 19:01:48 +0530",
+    "source": "The Hacker News",
+    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven &quot;cybersecurity event.&quot;\n\nAlthough an investigation into the incident is ongoing, the company s",
+    "created_at": "2026-12-08T19:01:15.120936+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "published": "Tue, 08 Dec 2026 22:11:03 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign &quot;tries to trick AI coding ag",
+    "created_at": "2026-12-08T19:01:28.185229+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "published": "Tue, 08 Dec 2026 13:41:02 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+    "created_at": "2026-12-08T19:01:49.004421+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "title": "New macOS malware hides remote access behind virtual display",
+    "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "published": "Tue, 08 Dec 2026 13:55:03 -0500",
+    "source": "BleepingComputer",
+    "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+    "created_at": "2026-12-08T19:02:10.704762+00:00"
   }
 ]
