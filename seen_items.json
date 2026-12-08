@@ -9835,5 +9835,14 @@
     "source": "CybersecurityNews",
     "summary": "Kimsuky hackers targeted organizations in Japan in October 2026 with phishing emails that led recipients to Windows shortcuts disguised as PDF files. Opening one of the shortcuts started a malware infection that ultimately let the attackers control c",
     "created_at": "2026-12-08T15:01:19.115535+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and ",
+    "created_at": "2026-12-08T15:31:22.884063+00:00"
   }
 ]
