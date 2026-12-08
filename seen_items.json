@@ -9853,5 +9853,23 @@
     "source": "CybersecurityNews",
     "summary": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, your analysts may have to piece it together again whi",
     "created_at": "2026-12-08T16:31:41.682129+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180743",
+    "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
+    "link": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
+    "published": "Tue, 08 Dec 2026 16:38:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Cloudflare and Nebius announced a partnership on December 8, 2026, to help enterprises keep AI applications online and protect the interfaces that users and software agents rely on. The joint announcement published by Nebius outlines plans to bring C",
+    "created_at": "2026-12-08T17:01:14.772208+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "published": "Tue, 08 Dec 2026 11:41:24 -0500",
+    "source": "BleepingComputer",
+    "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company&#x27;s systems and stole corporate data. [...]",
+    "created_at": "2026-12-08T17:01:21.764171+00:00"
   }
 ]
