@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
-    "title": "Iris Ohyama data cloud breach exposes info of 7.7 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
-    "published": "Sun, 08 Nov 2026 10:43:08 -0500",
-    "source": "BleepingComputer",
-    "summary": "Japanese manufacturer Iris Ohyama, the operator of the Iris Plaza shopping platform, disclosed that personal information belonging to about 7.7 million people may have been exposed after unauthorized access to a third-party cloud service the company ",
-    "created_at": "2026-11-08T16:01:13.447170+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170889",
     "title": "Critical React Server Components Flaw Lets Hackers Execute Code Remotely Without Authentication",
     "link": "https://cybersecuritynews.com/react-server-components-vulnerability-patch/",
@@ -9844,5 +9835,23 @@
     "source": "BleepingComputer",
     "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and ",
     "created_at": "2026-12-08T15:31:22.884063+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180691",
+    "title": "Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager",
+    "link": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
+    "published": "Tue, 08 Dec 2026 16:17:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Ivanti disclosed six vulnerabilities across its IT Service Management (ITSM) and Virtual Traffic Manager (VTM) products on December 8, 2026. Two are critical: one lets a remote attacker run code on an affected ITSM server without signing in, while th",
+    "created_at": "2026-12-08T16:31:25.586317+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180688",
+    "title": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
+    "link": "https://cybersecuritynews.com/we-compared-two-phishing-triage-workflows-heres-how-proactive-threat-intel-changed-socs-workload/",
+    "published": "Tue, 08 Dec 2026 16:29:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, your analysts may have to piece it together again whi",
+    "created_at": "2026-12-08T16:31:41.682129+00:00"
   }
 ]
