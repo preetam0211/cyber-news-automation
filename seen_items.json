@@ -9745,5 +9745,32 @@
     "source": "CybersecurityNews",
     "summary": "A Windows malware campaign called QuartzLine used a working PDF reader to disguise an installer that later stole Google Chrome browsing history. The viewer could open documents as expected, while a background process posed as a software update checke",
     "created_at": "2026-12-08T12:01:18.945247+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "published": "Tue, 08 Dec 2026 16:19:13 +0530",
+    "source": "The Hacker News",
+    "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protect",
+    "created_at": "2026-12-08T13:01:56.373217+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "published": "Tue, 08 Dec 2026 16:50:18 +0530",
+    "source": "The Hacker News",
+    "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user&#x27;s service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-202",
+    "created_at": "2026-12-08T13:02:03.873733+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "published": "Tue, 08 Dec 2026 17:09:46 +0530",
+    "source": "The Hacker News",
+    "summary": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders ",
+    "created_at": "2026-12-08T13:02:35.415577+00:00"
   }
 ]
