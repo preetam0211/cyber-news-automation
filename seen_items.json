@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171115",
-    "title": "Anubis Ransomware Hackers Deploy New Lindnor Backdoor and 13 Security-Killing Tools in U.S. Attack",
-    "link": "https://cybersecuritynews.com/anubis-ransomware-lindnor-backdoor/",
-    "published": "Mon, 09 Nov 2026 15:31:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers using Anubis ransomware broke into a U.S. organization in October 2026. They used a new custom backdoor called Lindnor and dropped at least 13 tools built to switch off security software. Symantec’s Protection Bulletin says the encryption p",
-    "created_at": "2026-11-09T16:31:16.755589+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
-    "title": "Hackers exploit SSHole OpenSSH flaw to breach Linux systems",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
-    "published": "Mon, 09 Nov 2026 11:04:57 -0500",
-    "source": "BleepingComputer",
-    "summary": "Hackers are actively exploiting the &quot;SSHole&quot; vulnerability (CVE-2026-123158) in OpenSSH to execute commands, steal credentials, and establish persistent access. [...]",
-    "created_at": "2026-11-09T16:31:22.604303+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/binance-denies-data-breach-after-alleged-shinyhunters-claims/",
     "title": "Binance denies data breach after alleged ShinyHunters claims",
     "link": "https://www.bleepingcomputer.com/news/security/binance-denies-data-breach-after-alleged-shinyhunters-claims/",
@@ -10123,5 +10105,32 @@
     "source": "BleepingComputer",
     "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configura",
     "created_at": "2026-12-09T16:01:17.857538+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "published": "Wed, 09 Dec 2026 19:57:04 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, ",
+    "created_at": "2026-12-09T16:31:09.859122+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "published": "Wed, 09 Dec 2026 20:24:01 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library&#x27;s maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions",
+    "created_at": "2026-12-09T16:31:36.956207+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181123",
+    "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+    "link": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
+    "published": "Wed, 09 Dec 2026 16:19:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The GNU C Library project disclosed four glibc vulnerabilities on December 8, 2026. One dates back to glibc 2.2 and can let a local attacker gain higher privileges. Another, present since glibc 2.0, may allow an attacker to run code with an affected ",
+    "created_at": "2026-12-09T16:31:51.300535+00:00"
   }
 ]
