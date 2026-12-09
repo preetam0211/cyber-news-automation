@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170913",
-    "title": "Hackers Begin Exploiting OpenSSH SSHole Authentication Bypass Vulnerability",
-    "link": "https://cybersecuritynews.com/openssh-sshole-flaw-exploited/",
-    "published": "Mon, 09 Nov 2026 05:24:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers have started targeting the SSHole authentication bypass affecting certain OpenSSH servers, according to new SANS Internet Storm Center findings. The flaw allows remote attackers to access some password-disabled Linux accounts by submitting ",
-    "created_at": "2026-11-09T05:31:16.896311+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
     "title": "CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation",
     "link": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
@@ -10006,5 +9997,14 @@
     "source": "The Hacker News",
     "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n&quot;Starting today, our Usage Policy ",
     "created_at": "2026-12-09T05:01:00.289597+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180807",
+    "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+    "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+    "published": "Wed, 09 Dec 2026 05:15:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deli",
+    "created_at": "2026-12-09T06:01:06.939132+00:00"
   }
 ]
