@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/",
-    "title": "US bans MEXC crypto exchange over sanctions evasion, cybercrime links",
-    "link": "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/",
-    "published": "Mon, 09 Nov 2026 08:28:56 -0500",
-    "source": "BleepingComputer",
-    "summary": "The US Department of the Treasury has cut off the MEXC Global crypto exchange from the US financial system over sanctions evasion and links with cybercrime gangs. [...]",
-    "created_at": "2026-11-09T14:01:12.664873+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html",
     "title": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More",
     "link": "https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html",
@@ -10105,5 +10096,14 @@
     "source": "CybersecurityNews",
     "summary": "An extortion group calling itself Redwire emailed some LifeStance Health patients links to stolen data after claiming the U.S. mental health provider had refused to pay. LifeStance traced the exposure to a third-party patient engagement vendor and sa",
     "created_at": "2026-12-09T13:31:20.478146+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181085",
+    "title": "Hackers Abuse DocSend to Spread Fake Ledger and Trezor Apps That Can Steal Crypto Wallet Recovery Phrases",
+    "link": "https://cybersecuritynews.com/hackers-abuse-docsend/",
+    "published": "Wed, 09 Dec 2026 13:51:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet recovery phrases to Telegram, and the fake Ledger ",
+    "created_at": "2026-12-09T14:01:15.738739+00:00"
   }
 ]
