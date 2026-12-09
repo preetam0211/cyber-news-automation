@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
-    "title": "Bitter Hackers Deploy New PapRAT Backdoor in Cyberespionage Campaign Targeting South Asia",
-    "link": "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
-    "published": "Mon, 09 Nov 2026 20:01:29 +0530",
-    "source": "The Hacker News",
-    "summary": "The South Asian cyber espionage group known as Bitter (aka APT-C-08, APT-Q-37, Hazy Tiger, Orange Yali, T-APT-17, and TA397) has been observed targeting South Asian organizations with a previously unreported remote access trojan called PapRAT.\n\n&quot",
-    "created_at": "2026-11-09T15:31:15.271703+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/the-biggest-threat-to-your-grc-job-isnt-ai-its-ignoring-ai/",
-    "title": "The Biggest Threat to Your GRC Job Isn’t AI. It’s Ignoring AI.",
-    "link": "https://www.bleepingcomputer.com/news/security/the-biggest-threat-to-your-grc-job-isnt-ai-its-ignoring-ai/",
-    "published": "Mon, 09 Nov 2026 10:05:15 -0500",
-    "source": "BleepingComputer",
-    "summary": "AI agents are taking over routine governance, risk, and compliance tasks, forcing GRC professionals to rethink the skills needed to stay relevant. Anecdotes examines three essential skills for the AI-driven GRC workplace: data literacy, agent governa",
-    "created_at": "2026-11-09T15:31:26.377958+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171115",
     "title": "Anubis Ransomware Hackers Deploy New Lindnor Backdoor and 13 Security-Killing Tools in U.S. Attack",
     "link": "https://cybersecuritynews.com/anubis-ransomware-lindnor-backdoor/",
@@ -10132,5 +10114,14 @@
     "source": "BleepingComputer",
     "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity secur",
     "created_at": "2026-12-09T15:31:12.980062+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "published": "Wed, 09 Dec 2026 10:52:58 -0500",
+    "source": "BleepingComputer",
+    "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configura",
+    "created_at": "2026-12-09T16:01:17.857538+00:00"
   }
 ]
