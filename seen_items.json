@@ -10078,5 +10078,14 @@
     "source": "BleepingComputer",
     "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
     "created_at": "2026-12-09T20:31:06.309940+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "published": "Wed, 09 Dec 2026 15:57:15 -0500",
+    "source": "BleepingComputer",
+    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+    "created_at": "2026-12-09T21:01:09.207836+00:00"
   }
 ]
