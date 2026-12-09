@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171008",
-    "title": "Researchers Uncover NotC2 AI-Powered C2 Framework That Hides Malicious Commands Inside AWS Services",
-    "link": "https://cybersecuritynews.com/notc2-ai-powered-c2-framework/",
-    "published": "Mon, 09 Nov 2026 11:26:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Varonis Threat Labs has built NotC2, a proof-of-concept command-and-control (C2) framework. It runs entirely on native AWS services and uses Amazon Bedrock to turn plain English into cloud commands. It is service abuse, not a flaw in Bedrock, and it ",
-    "created_at": "2026-11-09T11:31:21.717596+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html",
-    "title": "Web3Auth Flaw Exploited to Steal Keplr Crypto, Provider Empties Other Wallets for Safety",
-    "link": "https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html",
-    "published": "Mon, 09 Nov 2026 16:26:25 +0530",
-    "source": "The Hacker News",
-    "summary": "Some people who set up a Keplr crypto wallet with their Google or Apple account have had money stolen by an attacker.\n\nKeplr uses a company called Web3Auth to run that Google and Apple sign-in. The attacker used a security flaw at that company to rea",
-    "created_at": "2026-11-09T12:01:12.777798+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/default-adminadmin-server-password.html",
-    "title": "Default 'admin:admin' Server Password Helps Researchers Hack Two Automakers, Unlock and Start Cars",
-    "link": "https://thehackernews.com/2026/11/default-adminadmin-server-password.html",
-    "published": "Mon, 09 Nov 2026 16:57:53 +0530",
-    "source": "The Hacker News",
-    "summary": "The login systems behind two car brands&#x27; mobile apps could be taken over completely, two security researchers found, allowing them to access any customer&#x27;s account and, for an owner with a connected car, unlock the doors and start the engin",
-    "created_at": "2026-11-09T12:01:23.936635+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171002",
-    "title": "CISA Warns of SonicWall SonicOS SSLVPN Vulnerability Exploited in Attacks",
-    "link": "https://cybersecuritynews.com/sonicwall-sonicos-sslvpn-vulnerability-exploited/",
-    "published": "Mon, 09 Nov 2026 11:40:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CISA added a SonicWall SonicOS SSLVPN vulnerability, CVE-2026-19868, to its Known Exploited Vulnerabilities catalog, warning that valid-credential users can bypass SAML authentication controls and potentially evade multi-factor authentication. CISA a",
-    "created_at": "2026-11-09T12:01:39.554758+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/",
     "title": "Ukraine dismantles crypto scam network that stole €4.3 million",
     "link": "https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/",
@@ -10051,5 +10015,104 @@
     "source": "BleepingComputer",
     "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
     "created_at": "2026-12-09T11:31:13.929256+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "published": "Wed, 09 Dec 2026 16:37:42 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administr",
+    "created_at": "2026-12-09T12:01:10.021301+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180976",
+    "title": "UK Government Launches National Cyber Action Plan after Ransomware Payment Ban",
+    "link": "https://cybersecuritynews.com/uk-national-cyber-action-plan/",
+    "published": "Wed, 09 Dec 2026 11:10:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The UK government launched its National Cyber Action Plan on 9 December 2026, six days after announcing a proposed ransomware payment ban for public bodies and selected critical infrastructure operators. The Cabinet Office announcement sets out more ",
+    "created_at": "2026-12-09T12:01:22.834698+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178311",
+    "title": "10 XDR Platforms Compared on Pricing & Value (2027)",
+    "link": "https://cybersecuritynews.com/10-xdr-platforms-compared-on-pricing-value-2027/",
+    "published": "Wed, 09 Dec 2026 11:13:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Extended detection and response pricing is among the most opaque in security. Vendors rarely publish figures, quote by deal, and bundle capability into tiers, modules, and data-retention surcharges that make honest comparison genuinely hard and at XD",
+    "created_at": "2026-12-09T12:01:37.345922+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178530",
+    "title": "10 Leading XDR Platforms for Indian Businesses in 2027",
+    "link": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-indian-businesses-in-2027/",
+    "published": "Wed, 09 Dec 2026 11:15:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Indian organizations have moved decisively toward extended detection and response, driven by a digitizing economy that has made them prime targets and a regulatory environment that now demands fast, demonstrable security. CERT-In’s direction to repor",
+    "created_at": "2026-12-09T12:01:43.269556+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=178719",
+    "title": "SIEM Tools for Small Businesses: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/siem-tools-for-small-businesses-10-leading-options-in-2027/",
+    "published": "Wed, 09 Dec 2026 11:18:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security information and event management (SIEM) was long considered too complex and costly for small businesses the domain of large enterprises with dedicated analysts. That has changed. By 2027, cloud-native, consumption-priced, and increasingly AI",
+    "created_at": "2026-12-09T12:01:55.387079+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179047",
+    "title": "SIEM Tools for Enterprises: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/siem-tools-for-enterprises-10-leading-options-in-2027/",
+    "published": "Wed, 09 Dec 2026 11:21:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "For the enterprise security operations center, SIEM remains the central nervous system the platform that ingests logs and telemetry from across a sprawling estate, correlates them into detections, drives investigation and compliance, and increasingly",
+    "created_at": "2026-12-09T12:02:02.089611+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179114",
+    "title": "SIEM Tools for Startups: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/siem-tools-for-startups/",
+    "published": "Wed, 09 Dec 2026 11:23:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "For a startup, SIEM usually enters the conversation the moment a customer’s security questionnaire or a SOC 2 audit asks how you centralize logs and detect threats across your environment. By 2027, cloud-native and consumption-priced SIEM has made th",
+    "created_at": "2026-12-09T12:02:06.663585+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+    "source": "The Hacker News",
+    "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of un",
+    "created_at": "2026-12-09T12:02:14.963769+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0530",
+    "source": "The Hacker News",
+    "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discov",
+    "created_at": "2026-12-09T12:02:26.215017+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180928",
+    "title": "Hackers Use Fake Payment Documents to Install Farfli RAT and Gain Remote Access to Windows PCs",
+    "link": "https://cybersecuritynews.com/fake-payment-documents-farfli-rat/",
+    "published": "Wed, 09 Dec 2026 11:31:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers sent ZIP archives disguised as payment summaries and account reconciliation reports to deliver Farfli RAT to Windows PCs. The archives arrived through a popular messaging platform and contained a program made to look like a financial document",
+    "created_at": "2026-12-09T12:02:50.564738+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181038",
+    "title": "NemesIIS – Microsoft IIS RCE Exploitation Observed in the Wild",
+    "link": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/",
+    "published": "Wed, 09 Dec 2026 11:47:07 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers began exploiting NemesIIS, a critical remote code execution (RCE) vulnerability affecting Microsoft Internet Information Services (IIS) servers running classic ASP.NET. The vulnerability, tracked as CVE-2026-142748, can let an attacker run co",
+    "created_at": "2026-12-09T12:02:56.604898+00:00"
   }
 ]
