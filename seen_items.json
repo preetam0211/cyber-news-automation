@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170911",
-    "title": "U.S. Agencies Warn of Hackers Targeting Industrial Refrigeration to Disrupt Food and Medicine Storage",
-    "link": "https://cybersecuritynews.com/hackers-targeting-industrial-refrigeration-systems/",
-    "published": "Mon, 09 Nov 2026 06:52:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CISA, FBI, HHS, USDA, and DOT have warned that hackers are targeting industrial refrigeration and cold chain monitoring systems worldwide, putting food, medicine, and other temperature-sensitive goods at risk. The November 5, 2026, warning urges oper",
-    "created_at": "2026-11-09T07:01:27.957803+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/former-openai-engineer-pleads-not.html",
     "title": "Former OpenAI Engineer Pleads Not Guilty to Planting Covert Device in Executive Meeting Room",
     "link": "https://thehackernews.com/2026/11/former-openai-engineer-pleads-not.html",
@@ -9988,5 +9979,41 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deli",
     "created_at": "2026-12-09T06:01:06.939132+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "published": "Wed, 09 Dec 2026 11:52:09 +0530",
+    "source": "The Hacker News",
+    "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to r",
+    "created_at": "2026-12-09T07:31:18.428464+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "published": "Wed, 09 Dec 2026 11:52:36 +0530",
+    "source": "The Hacker News",
+    "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been address",
+    "created_at": "2026-12-09T07:31:30.024045+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "published": "Wed, 09 Dec 2026 12:12:54 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the f",
+    "created_at": "2026-12-09T07:31:36.473091+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "published": "Wed, 09 Dec 2026 12:34:21 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server&#x27;s memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak c",
+    "created_at": "2026-12-09T07:31:46.579618+00:00"
   }
 ]
