@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170962",
-    "title": "Hackers Use ARTEX AI to Steal Azure Key Vault Secrets Just 5 Minutes After Scanning GitHub",
-    "link": "https://cybersecuritynews.com/artex-ai-azure-key-vault-secrets/",
-    "published": "Mon, 09 Nov 2026 10:04:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft says threat actors are using an AI tool called ARTEX to find secrets in public GitHub code and use them against cloud accounts. In one case, the AI agent went from searching GitHub to pulling data from Azure Key Vault in only five minutes. ",
-    "created_at": "2026-11-09T10:31:12.275183+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html",
-    "title": "LNbits Urges All Operators to Shut Down Their Bitcoin Lightning Wallet Servers Amid Attacks",
-    "link": "https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html",
-    "published": "Mon, 09 Nov 2026 15:31:21 +0530",
-    "source": "The Hacker News",
-    "summary": "Everyone running LNbits, a free, open-source Bitcoin Lightning wallet system, should shut down their servers now because of a wave of attacks, the project said yesterday.\n\nIt has several security fixes to release and asked operators to be careful unt",
-    "created_at": "2026-11-09T11:01:18.292359+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170920",
     "title": "ModSecurity Patches Two High-Severity Flaws Allowing WAF Bypass and Potential Remote Code Execution",
     "link": "https://cybersecuritynews.com/modsecurity-patches-two-high-severity-flaws/",
@@ -10069,5 +10051,23 @@
     "source": "BleepingComputer",
     "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
     "created_at": "2026-12-09T10:01:28.500879+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180931",
+    "title": "Node.js Discloses 17 Security Flaws Leading to Server Crashes and Authentication Bypass",
+    "link": "https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/",
+    "published": "Wed, 09 Dec 2026 10:32:38 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Node.js project released security updates on December 9, 2026, to fix 17 vulnerabilities across its 26.x, 24.x, and 22.x release lines. The December security advisory details four high-severity issues, 12 medium-severity issues, and one low-sever",
+    "created_at": "2026-12-09T11:01:17.274796+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "published": "Wed, 09 Dec 2026 05:50:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+    "created_at": "2026-12-09T11:01:23.102221+00:00"
   }
 ]
