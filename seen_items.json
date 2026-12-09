@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170938",
-    "title": "Hackers Deploy ArmorSteal Malware Through Fake Software Downloads to Steal Credentials and Mine Crypto",
-    "link": "https://cybersecuritynews.com/armorsteal-malware/",
-    "published": "Mon, 09 Nov 2026 08:55:53 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are spreading a Python-based malware kit called ArmorSteal through fake software download pages. The kit steals passwords, crypto wallets and Discord accounts, and it also mines Monero in the background. Seqrite Labs found a newer build of th",
-    "created_at": "2026-11-09T09:01:14.474927+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
     "title": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
     "link": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
@@ -10006,5 +9997,59 @@
     "source": "BleepingComputer",
     "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
     "created_at": "2026-12-09T08:31:07.559172+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180830",
+    "title": "New LawfulRAT Mac Malware Can Hijack Logged-In Browsers and Steal Passwords",
+    "link": "https://cybersecuritynews.com/new-lawfulrat-mac-malware/",
+    "published": "Wed, 09 Dec 2026 08:38:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A newly documented Mac malware family called LawfulRAT can steal saved passwords and let a remote operator use accounts that are already signed in. Instead of taking over the browser window a victim is watching, it can open a separate browser with a ",
+    "created_at": "2026-12-09T09:01:24.024244+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180808",
+    "title": "Hackers Could Turn Lenovo USB-C Docking Stations Into Hidden Keyboards That Target Multiple Laptops",
+    "link": "https://cybersecuritynews.com/lenovo-usb-c-docking-stations-as-hidden-keyboards/",
+    "published": "Wed, 09 Dec 2026 08:45:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Lenovo USB-C docking station can pose as a keyboard and send keystrokes to one laptop after another without anyone plugging a keyboard into it. InfoGuard Labs researcher Marc Bollhalder demonstrated the behavior on the Lenovo ThinkPad Hybrid USB-C ",
+    "created_at": "2026-12-09T09:01:37.085387+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180829",
+    "title": "Microsoft Syncjacking Entra Connect 0-Day Enables Account Takeover",
+    "link": "https://cybersecuritynews.com/syncjacking-entra-connect-0-day/",
+    "published": "Wed, 09 Dec 2026 08:50:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft released a security update on December 8, 2026, for a publicly disclosed flaw in Microsoft Entra Connect Sync that could let an attacker with existing Active Directory permissions take over a privileged Microsoft Entra ID account. The vulne",
+    "created_at": "2026-12-09T09:01:48.730561+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180838",
+    "title": "Two Kubernetes Vulnerabilities Could Let Attackers Execute Code and Steal Cluster Secrets",
+    "link": "https://cybersecuritynews.com/two-kubernetes-vulnerabilities/",
+    "published": "Wed, 09 Dec 2026 08:56:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Kubernetes disclosed two high-severity vulnerabilities on December 8, 2026, that could let authenticated attackers run code inside the Kubernetes API server or steal a service account token with access to Secrets across the cluster. The flaws affect ",
+    "created_at": "2026-12-09T09:02:00.855206+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "published": "Wed, 09 Dec 2026 04:00:37 -0500",
+    "source": "BleepingComputer",
+    "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft&#x27;s Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from",
+    "created_at": "2026-12-09T09:02:06.869112+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180819",
+    "title": "Windows BitLocker Security Flaw Could Let Hackers Run Malicious Code on PCs and Servers",
+    "link": "https://cybersecuritynews.com/windows-bitlocker-security-flaw/",
+    "published": "Wed, 09 Dec 2026 09:00:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft released security updates on December 8, 2026, to fix a Windows BitLocker flaw that could let an attacker run malicious code over a network. Tracked as CVE-2026-124157, the vulnerability affects several versions of Windows 10, Windows 11, a",
+    "created_at": "2026-12-09T09:02:16.969122+00:00"
   }
 ]
