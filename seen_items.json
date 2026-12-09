@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170889",
-    "title": "Critical React Server Components Flaw Lets Hackers Execute Code Remotely Without Authentication",
-    "link": "https://cybersecuritynews.com/react-server-components-vulnerability-patch/",
-    "published": "Mon, 09 Nov 2026 02:13:53 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical security flaw in React Server Components can let attackers run code remotely without logging in. React published the advisory, tracked as GHSA-xqc2-xf4c-x3h3, on October 14, 2026. The issue carries a CVSS v4 score of 9.5, and the React tea",
-    "created_at": "2026-11-09T02:31:12.262959+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170894",
     "title": "NVIDIA Investigates Suspected Chinese Spy Operation Targeting CEO Jensen Huang",
     "link": "https://cybersecuritynews.com/nvidia-investigates-chinese-spy-operation/",
@@ -10006,5 +9997,14 @@
     "source": "BleepingComputer",
     "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [",
     "created_at": "2026-12-08T23:01:14.064866+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180793",
+    "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+    "link": "https://cybersecuritynews.com/nemesiis-vulnerability/",
+    "published": "Wed, 09 Dec 2026 02:56:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue ",
+    "created_at": "2026-12-09T03:01:12.973531+00:00"
   }
 ]
