@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/fbi-agent-stole-25-million-in-crypto-from-hackers-fraud-victims/",
-    "title": "FBI agent stole $2.5 million in crypto from hackers under investigation",
-    "link": "https://www.bleepingcomputer.com/news/security/fbi-agent-stole-25-million-in-crypto-from-hackers-fraud-victims/",
-    "published": "Mon, 09 Nov 2026 09:34:03 -0500",
-    "source": "BleepingComputer",
-    "summary": "A former FBI agent has pleaded guilty to stealing nearly $2.5 million from the wallets of fraud victims and nation-state hackers under investigation. [...]",
-    "created_at": "2026-11-09T15:01:17.040734+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
     "title": "Bitter Hackers Deploy New PapRAT Backdoor in Cyberespionage Campaign Targeting South Asia",
     "link": "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
@@ -10096,5 +10087,41 @@
     "source": "CybersecurityNews",
     "summary": "A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet recovery phrases to Telegram, and the fake Ledger ",
     "created_at": "2026-12-09T14:01:15.738739+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181089",
+    "title": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security",
+    "link": "https://cybersecuritynews.com/ai-powered-malware-2/",
+    "published": "Wed, 09 Dec 2026 14:08:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows Trojan called Neural Override can use an AI model to decide what to do on an infected computer without waiting for its operator to issue each command. The Python-based malware takes instructions through Telegram, but it also has an autopilo",
+    "created_at": "2026-12-09T15:01:20.454364+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181090",
+    "title": "HasanBroker’s Hidden Identity Allegedly Exposed as Researchers Trace Telegram and Social Media Accounts",
+    "link": "https://cybersecuritynews.com/hasanbrokers-hidden-identity/",
+    "published": "Wed, 09 Dec 2026 14:28:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Threat intelligence researchers say they have linked HasanBroker, an alleged operator of the stolen-data forum Breached.st, to a person in Bosnia and Herzegovina. The investigation began with a Telegram handle listed on the forum and followed connect",
+    "created_at": "2026-12-09T15:01:42.997705+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181094",
+    "title": "Emperador Ransomware Uses SystemKiller to Disable Security Software From 30 Vendors",
+    "link": "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/",
+    "published": "Wed, 09 Dec 2026 14:39:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Emperador ransomware operators are using a custom Windows tool called SystemKiller to shut down endpoint protection before encrypting files. The tool abuses a Microsoft-signed driver and contains a target list that researchers linked to security soft",
+    "created_at": "2026-12-09T15:01:44.856735+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181066",
+    "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+    "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+    "published": "Wed, 09 Dec 2026 14:52:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December",
+    "created_at": "2026-12-09T15:01:52.562443+00:00"
   }
 ]
