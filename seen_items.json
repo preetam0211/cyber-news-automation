@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/binance-denies-data-breach-after-alleged-shinyhunters-claims/",
-    "title": "Binance denies data breach after alleged ShinyHunters claims",
-    "link": "https://www.bleepingcomputer.com/news/security/binance-denies-data-breach-after-alleged-shinyhunters-claims/",
-    "published": "Mon, 09 Nov 2026 11:12:39 -0500",
-    "source": "BleepingComputer",
-    "summary": "Binance, the world&#x27;s largest crypto exchange, has denied claims of a new security breach made by a threat actor using the &#x27;ShinyHunters&#x27; handle on a newly emerged underground cybercrime forum. [...]",
-    "created_at": "2026-11-09T16:31:53.123996+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171157",
-    "title": "GhostAction Hackers Compromise 500+ GitHub Accounts to Steal AWS, OpenAI, and Cloud Credentials",
-    "link": "https://cybersecuritynews.com/ghostaction-github-account-compromise/",
-    "published": "Mon, 09 Nov 2026 16:29:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new wave of the GhostAction campaign has hit more than 500 GitHub accounts. The attackers use those accounts to plant a fake security workflow in tens of thousands of repositories, and the workflow steals cloud, AI, and publishing keys. Security fi",
-    "created_at": "2026-11-09T16:32:04.653260+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171163",
     "title": "Notepad++ 8.9.9 Released With Fixes for 6 Vulnerabilities Allowing Plugin Command Execution",
     "link": "https://cybersecuritynews.com/notepad-8-9-9-released/",
