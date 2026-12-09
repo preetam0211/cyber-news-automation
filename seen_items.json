@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
-    "title": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
-    "link": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
-    "published": "Mon, 09 Nov 2026 14:31:50 +0530",
-    "source": "The Hacker News",
-    "summary": "A single attacker using AI agents pulled emergency dispatch records covering seven Taipei districts, researchers at Acronis&#x27;s Threat Research Unit said last week.\n\nThe agents also found a Taipei fire department platform exposing patient data fro",
-    "created_at": "2026-11-09T10:01:15.975388+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170962",
     "title": "Hackers Use ARTEX AI to Steal Azure Key Vault Secrets Just 5 Minutes After Scanning GitHub",
     "link": "https://cybersecuritynews.com/artex-ai-azure-key-vault-secrets/",
@@ -10060,5 +10051,23 @@
     "source": "CybersecurityNews",
     "summary": "Google began rolling out Chrome 159 to Windows, macOS, and Linux on December 8, 2026, with 273 security fixes. Six flaws carry Google’s critical rating, and all six involve how the browser handles memory. The official Chrome release notes list patche",
     "created_at": "2026-12-09T09:31:16.222728+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180902",
+    "title": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users",
+    "link": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/",
+    "published": "Wed, 09 Dec 2026 09:44:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are targeting people looking up cryptocurrency prices with fake CAPTCHA checks that install a malicious browser extension and put OpenCode, a legitimate AI coding agent, to work on infected Windows PCs. The extension masquerades as a PDF view",
+    "created_at": "2026-12-09T10:01:17.035581+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "published": "Wed, 09 Dec 2026 04:44:22 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "created_at": "2026-12-09T10:01:28.500879+00:00"
   }
 ]
