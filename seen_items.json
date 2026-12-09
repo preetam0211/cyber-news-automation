@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170920",
-    "title": "ModSecurity Patches Two High-Severity Flaws Allowing WAF Bypass and Potential Remote Code Execution",
-    "link": "https://cybersecuritynews.com/modsecurity-patches-two-high-severity-flaws/",
-    "published": "Mon, 09 Nov 2026 10:31:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Two high-severity flaws have been disclosed in ModSecurity, the open-source web application firewall (WAF) used with Apache, IIS, and Nginx. Two GitHub advisories published by maintainer airween on September 30 describe flaws allowing malicious file ",
-    "created_at": "2026-11-09T11:01:29.379765+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170928",
-    "title": "CISA Warns Two Critical 9.0 Flaws in PowerSYSTEM Center Allow Unauthorized Access and SQL Injection",
-    "link": "https://cybersecuritynews.com/cisa-warns-critical-flaws-in-powersystem-center/",
-    "published": "Mon, 09 Nov 2026 10:32:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CISA warned that two critical PowerSYSTEM Center flaws (CVSS 9.0) could let authenticated users access administrator resources or execute unauthorized database commands, affecting energy and manufacturing sectors worldwide. The agency released adviso",
-    "created_at": "2026-11-09T11:01:40.424492+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170972",
-    "title": "Hackers Exploit Plex2Shell Flaws to Take Over Plex Media Servers and Deploy Crypto Miners",
-    "link": "https://cybersecuritynews.com/hackers-exploit-plex2shell-flaws/",
-    "published": "Mon, 09 Nov 2026 10:33:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are now using a public exploit chain called Plex2Shell to break into unpatched Plex Media Server systems and install cryptocurrency miners and proxy software. According to SecurityWeek, the attacks began one day after the exploit code went pu",
-    "created_at": "2026-11-09T11:01:51.461878+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171008",
     "title": "Researchers Uncover NotC2 AI-Powered C2 Framework That Hides Malicious Commands Inside AWS Services",
     "link": "https://cybersecuritynews.com/notc2-ai-powered-c2-framework/",
@@ -10069,5 +10042,14 @@
     "source": "BleepingComputer",
     "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
     "created_at": "2026-12-09T11:01:23.102221+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "published": "Wed, 09 Dec 2026 06:00:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+    "created_at": "2026-12-09T11:31:13.929256+00:00"
   }
 ]
