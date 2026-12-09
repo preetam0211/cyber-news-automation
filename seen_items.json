@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/",
-    "title": "Ukraine dismantles crypto scam network that stole €4.3 million",
-    "link": "https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/",
-    "published": "Mon, 09 Nov 2026 07:16:13 -0500",
-    "source": "BleepingComputer",
-    "summary": "Ukrainian law enforcement arrested four suspects in a case involving the theft of more than €4.3 million using a network of cryptocurrency investment scam call centers. [...]",
-    "created_at": "2026-11-09T12:31:16.854271+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171055",
-    "title": "Google Gemini Safety Bypass Lets Users Download AI-Generated Images That Its Own Filters Blocked",
-    "link": "https://cybersecuritynews.com/google-gemini-safety-bypass-ai-generated-images/",
-    "published": "Mon, 09 Nov 2026 12:26:16 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Google Gemini allowed users to download AI-generated images that its safety filters had refused to display, according to research published by Fog Security on November 5, 2026. The bypass did not require a jailbreak. Instead, the download feature som",
-    "created_at": "2026-11-09T12:31:28.235865+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171064",
-    "title": "Hackers Hijack 10 npm Packages to Spread PolinRider Malware Using Ethereum Blockchain",
-    "link": "https://cybersecuritynews.com/hackers-hijack-10-npm-packages-to-spread-polinrider-malware-using-ethereum-blockchain/",
-    "published": "Mon, 09 Nov 2026 12:39:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers have taken over 10 npm packages and slipped hidden code into 12 releases. The code uses the Ethereum blockchain to find a server and download more malware. Sonatype Research Labs confirmed the finding on November 4, 2026, and tracks it as s",
-    "created_at": "2026-11-09T13:01:25.668020+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171103",
     "title": "Hackers Used Default admin:admin Credentials to Exploit ForgeRock RCE and Remotely Unlock Cars",
     "link": "https://cybersecuritynews.com/forgerock-attack-chain/",
@@ -10123,5 +10096,14 @@
     "source": "BleepingComputer",
     "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
     "created_at": "2026-12-09T12:31:08.097953+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "published": "Wed, 09 Dec 2026 18:10:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterd",
+    "created_at": "2026-12-09T13:01:26.707586+00:00"
   }
 ]
