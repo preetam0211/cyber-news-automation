@@ -10123,5 +10123,14 @@
     "source": "CybersecurityNews",
     "summary": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December",
     "created_at": "2026-12-09T15:01:52.562443+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "published": "Wed, 09 Dec 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity secur",
+    "created_at": "2026-12-09T15:31:12.980062+00:00"
   }
 ]
