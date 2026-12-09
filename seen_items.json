@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171103",
-    "title": "Hackers Used Default admin:admin Credentials to Exploit ForgeRock RCE and Remotely Unlock Cars",
-    "link": "https://cybersecuritynews.com/forgerock-attack-chain/",
-    "published": "Mon, 09 Nov 2026 13:12:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Researchers used default admin:admin credentials as part of a vulnerability chain that let them run code on two automakers’ production ForgeRock servers and remotely unlock connected cars. Found in early 2026 and disclosed on November 7, the flaws al",
-    "created_at": "2026-11-09T13:31:11.233230+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171096",
-    "title": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records",
-    "link": "https://cybersecuritynews.com/jailbroken-deepseek-ai-agent-breach/",
-    "published": "Mon, 09 Nov 2026 13:14:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A jailbroken DeepSeek AI agent spent more than two weeks breaking into a European telecom provider and 13 companies hosted on its systems. It reportedly reached millions of healthcare records along the way. Researchers at Malbear Labs call the campai",
-    "created_at": "2026-11-09T13:31:21.545284+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/",
     "title": "US bans MEXC crypto exchange over sanctions evasion, cybercrime links",
     "link": "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/",
@@ -10105,5 +10087,23 @@
     "source": "The Hacker News",
     "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterd",
     "created_at": "2026-12-09T13:01:26.707586+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180950",
+    "title": "Hackers Use AI-Assisted SCMBANKER Malware to Hijack Banking Sessions and Redirect Payments",
+    "link": "https://cybersecuritynews.com/scmbanker-malware/",
+    "published": "Wed, 09 Dec 2026 13:06:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows malware toolkit called SCMBANKER can change where a bank transfer goes without taking the victim off the real banking website. It watches for copied payment details and replaces them with numbers controlled by the criminals. A customer can ",
+    "created_at": "2026-12-09T13:31:12.134286+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181078",
+    "title": "Hackers Email Patients Links to Stolen Health Data as Redwire Targets US Healthcare Providers",
+    "link": "https://cybersecuritynews.com/hackers-email-patients-links/",
+    "published": "Wed, 09 Dec 2026 13:29:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An extortion group calling itself Redwire emailed some LifeStance Health patients links to stolen data after claiming the U.S. mental health provider had refused to pay. LifeStance traced the exposure to a third-party patient engagement vendor and sa",
+    "created_at": "2026-12-09T13:31:20.478146+00:00"
   }
 ]
