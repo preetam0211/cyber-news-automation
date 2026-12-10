@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=170754",
-    "title": "Top 10 Best Digital Forensics Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-digital-forensics-tools/",
-    "published": "Tue, 10 Nov 2026 08:21:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Forensics is the security discipline with a courtroom at the end: every tool here is ultimately judged by whether its findings survive cross-examination. The 2026 toolkit spans mobile-extraction giants, disk-and-artifact workhorses, memory-analysis f",
-    "created_at": "2026-11-10T08:31:40.929678+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171215",
-    "title": "North Korean Hackers Create Fake Meme Coins to Launder Stolen Funds From $6.4 Billion Binance Hack",
-    "link": "https://cybersecuritynews.com/fake-meme-coins/",
-    "published": "Tue, 10 Nov 2026 08:25:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "North Korean hackers are creating disposable meme coins to move cryptocurrency stolen in the $6.4 billion Binance hack, using fake trading activity to make criminal proceeds resemble ordinary investment returns. The operation places decentralized exc",
-    "created_at": "2026-11-10T08:31:52.337018+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=170781",
-    "title": "Top 10 Best GRC Platforms in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-grc-platforms/",
-    "published": "Tue, 10 Nov 2026 08:26:47 +0000",
-    "source": "CybersecurityNews",
-    "summary": "GRC platforms carry security’s least glamorous truth: most risk programs fail on adoption, not analytics the business stops feeding the system, and the risk register quietly becomes fiction. The 2026 ranking therefore weighs usability and time-to-val",
-    "created_at": "2026-11-10T08:31:58.632691+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=170850",
     "title": "Top 9 Best Cyber Risk Quantification (CRQ) Tools in 2026 [Ranked & Scored]",
     "link": "https://cybersecuritynews.com/best-crq-tools/",
@@ -10114,5 +10087,14 @@
     "source": "BleepingComputer",
     "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment sy",
     "created_at": "2026-12-10T08:31:34.488983+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+    "published": "Thu, 10 Dec 2026 03:40:20 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has confirmed that this month&#x27;s Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+    "created_at": "2026-12-10T09:01:12.630024+00:00"
   }
 ]
