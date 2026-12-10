@@ -1,68 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
-    "title": "SAP Patches Four CVSS 10.0 Flaws, Including Two Enabling Remote Code Execution",
-    "link": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
-    "published": "Tue, 10 Nov 2026 15:32:40 +0530",
-    "source": "The Hacker News",
-    "summary": "Four flaws that attackers could exploit without logging in were fixed today as part of SAP&#x27;s monthly Security Patch Day—the vendor rates all four 10.0, the maximum CVSS score.\n\nThree are in the SAP NetWeaver application server, the software SAP ",
-    "created_at": "2026-11-10T10:31:13.693845+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171250",
-    "title": "Anthropic Launches Claude Mythos 5.2, Scoring 76.3% on Cybersecurity Benchmark to Identify 0-Day Flaws",
-    "link": "https://cybersecuritynews.com/claude-mythos-5-2-released/",
-    "published": "Tue, 10 Nov 2026 10:03:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic has launched Claude Mythos 5.2, its latest AI model for cybersecurity engineering, reporting a 76.3% score on CyScenarioBench. Released on November 9 alongside Claude Fable 5.2, the model is designed to help security teams find, reproduce, ",
-    "created_at": "2026-11-10T10:31:19.992512+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/turla-hackers-use-new-ceral-malware-to-spy-on-govt-exchange-servers/",
-    "title": "Turla hackers use new Cereal malware to spy on govt Exchange servers",
-    "link": "https://www.bleepingcomputer.com/news/security/turla-hackers-use-new-ceral-malware-to-spy-on-govt-exchange-servers/",
-    "published": "Tue, 10 Nov 2026 05:04:32 -0500",
-    "source": "BleepingComputer",
-    "summary": "The Russian state-backed threat group Turla has been using a new malicious toolset called &#x27;Cereal&#x27; to intercept emails on Microsoft Exchange servers at government organizations. [...]",
-    "created_at": "2026-11-10T10:31:30.571986+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/",
-    "title": "Hackers now exploit critical Barracuda ESG flaws to gain root access",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/",
-    "published": "Tue, 10 Nov 2026 05:10:20 -0500",
-    "source": "BleepingComputer",
-    "summary": "Cybersecurity company Barracuda Networks warned that attackers have begun exploiting two recently patched Email Security Gateway (ESG) vulnerabilities that let them run commands with root privileges. [...]",
-    "created_at": "2026-11-10T10:31:41.942950+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171267",
-    "title": "France Blames Iranian Hackers for Hijacking Refrigeration Systems at 700 Supermarkets via Remote Defrost Controls",
-    "link": "https://cybersecuritynews.com/iranian-hackers-supermarket-cyberattacks/",
-    "published": "Tue, 10 Nov 2026 10:23:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "France has blamed Iran’s Islamic Revolutionary Guard Corps for a cyberattack that disrupted refrigeration at around 700 supermarket sites. During the night of October 11–12, 2026, attackers changed cooling controls remotely, causing major food losses",
-    "created_at": "2026-11-10T10:31:48.212578+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/russian-turla-hackers-use-new-cereal.html",
-    "title": "Russian Turla Hackers Use New Cereal Malware to Steal Emails From Government Exchange Servers",
-    "link": "https://thehackernews.com/2026/11/russian-turla-hackers-use-new-cereal.html",
-    "published": "Tue, 10 Nov 2026 15:37:29 +0530",
-    "source": "The Hacker News",
-    "summary": "The Russia-aligned state-sponsored threat actor known as Turla (aka Snake) is wielding a previously undocumented cyber espionage toolset called Cereal that&#x27;s used to break into victims&#x27; Microsoft Exchange servers with an aim to surreptitiou",
-    "created_at": "2026-11-10T11:01:13.784685+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/apple-patches-imessage-group-chat.html",
-    "title": "Apple Patches iMessage Group Chat Privacy Flaws and Bluetooth Pairing Vulnerabilities",
-    "link": "https://thehackernews.com/2026/11/apple-patches-imessage-group-chat.html",
-    "published": "Tue, 10 Nov 2026 15:46:51 +0530",
-    "source": "The Hacker News",
-    "summary": "An iMessage flaw could let a remote attacker join a group chat and receive its messages, Apple said yesterday, and it released updates to fix it. The updates also fix a separate iMessage flaw that could let someone added to a group access messages se",
-    "created_at": "2026-11-10T11:01:20.549447+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171276",
     "title": "SAP Security Patch Day – Critical SAP NetWeaver, Dispatcher and Gateway Vulnerabilities Patched",
     "link": "https://cybersecuritynews.com/sap-security-patch-day-november/",
@@ -10033,5 +9970,23 @@
     "source": "BleepingComputer",
     "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
     "created_at": "2026-12-10T10:01:21.091176+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181515",
+    "title": "Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass",
+    "link": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
+    "published": "Thu, 10 Dec 2026 10:34:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Apache Software Foundation released Apache HTTP Server 2.4.72 on December 9, 2026, fixing 14 vulnerabilities that could enable remote code execution, expose client addresses through reverse DNS lookups, bypass authentication, or crash web server ",
+    "created_at": "2026-12-10T11:01:11.228984+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "published": "Thu, 10 Dec 2026 05:52:26 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+    "created_at": "2026-12-10T11:01:23.523338+00:00"
   }
 ]
