@@ -9925,5 +9925,14 @@
     "source": "CybersecurityNews",
     "summary": "Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing employee information and certain consumer and business partner records. The Swiss food and beverage giant said in its official breach disclosure that it ",
     "created_at": "2026-12-10T15:01:43.699870+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181414",
+    "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly 60%",
+    "link": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
+    "published": "Thu, 10 Dec 2026 15:16:09 +0000",
+    "source": "CybersecurityNews",
+    "summary": "MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview, a large language model built specifically for offensive security. Its focus is binary and web vulnerability exploitation. The model is built on DeepSeek-V4.1-F",
+    "created_at": "2026-12-10T15:31:17.875157+00:00"
   }
 ]
