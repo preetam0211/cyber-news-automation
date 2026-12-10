@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171177",
-    "title": "N-able Takes N-central Servers Offline Worldwide After 33 0-Day Vulnerabilities and Able2Shell Exploits",
-    "link": "https://cybersecuritynews.com/n-able-takes-n-central-servers-offline/",
-    "published": "Tue, 10 Nov 2026 02:34:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "N-able took its hosted N-central environments offline on November 9, 2026, after an independent researcher published details of 33 alleged zero-day vulnerabilities and exploit code. The company also told customers running N-central on their own serve",
-    "created_at": "2026-11-10T03:31:13.815199+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171180",
-    "title": "Terminal2Shell: 55-Year-Old ‘Zero-Day’ Dating Back to 1971 Claims to Affect Billions of Devices",
-    "link": "https://cybersecuritynews.com/terminal2shell-55-year-old-zero-day/",
-    "published": "Tue, 10 Nov 2026 03:37:47 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Terminal2Shell claims a critical flaw dating back to 1971 affects more than two billion devices, allowing anyone who opens a terminal to gain an interactive shell. However, the website is satire, not a confirmed vulnerability disclosure. Its “exploit",
-    "created_at": "2026-11-10T04:01:15.619423+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171183",
     "title": "Google Chrome 0-Day Vulnerability in the Wild to Execute Malicious Code Remotely",
     "link": "https://cybersecuritynews.com/google-chrome-0-day-exploited/",
@@ -10069,5 +10051,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers began exploiting NemesIIS, a critical Microsoft .NET Framework vulnerability, on December 9, one day after Microsoft released a fix. By 21:00 UTC, Huntress reported exploitation activity affecting more than 1,579 IIS servers at about 1,437 or",
     "created_at": "2026-12-10T02:31:32.688702+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181219",
+    "title": "HashiCorp Confirms Hackers Breached HCP Terraform Cloud, Suspends Services Following Cyberattack",
+    "link": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+    "published": "Thu, 10 Dec 2026 03:43:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "HashiCorp confirmed on December 9, 2026, that attackers gained unauthorized access to HCP Terraform, its hosted infrastructure management platform formerly known as Terraform Cloud. The company suspended HCP Terraform services to contain the breach. ",
+    "created_at": "2026-12-10T04:01:17.139985+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181111",
+    "title": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
+    "link": "https://cybersecuritynews.com/msi-security-breach/",
+    "published": "Thu, 10 Dec 2026 03:46:37 +0000",
+    "source": "CybersecurityNews",
+    "summary": "MSI is investigating a possible security breach after detecting suspected unauthorized access to its membership service system. In a December 7, 2026 security statement, the PC hardware maker said some member data may be involved. The company has not",
+    "created_at": "2026-12-10T04:01:27.391850+00:00"
   }
 ]
