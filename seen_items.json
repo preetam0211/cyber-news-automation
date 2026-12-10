@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html",
-    "title": "CISA Warns of Active Exploitation of OpenSSH, GPUStack, FreeSWITCH, and IBM Flaws",
-    "link": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html",
-    "published": "Tue, 10 Nov 2026 12:01:42 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added four security flaws impacting GPUStack, SignalWire FreeSwitch, OpenBSD OpenSSH, and IBM Aspera Faspex to its Known Exploited Vulnerabilities (KEV) catalog, citing eviden",
-    "created_at": "2026-11-10T07:01:20.551570+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
     "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
     "link": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
@@ -10078,5 +10069,59 @@
     "source": "The Hacker News",
     "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injectio",
     "created_at": "2026-12-10T06:31:30.765252+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181291",
+    "title": "Critical Fortinet FortiManager and FortiAnalyzer Vulnerability Actively Exploited in Attacks",
+    "link": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/",
+    "published": "Thu, 10 Dec 2026 06:38:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Fortinet has confirmed that attackers are exploiting CVE-2026-147577, a critical authentication bypass in FortiManager and FortiAnalyzer. The vulnerability lets a remote attacker who can reach the web administration interface run unauthorized code or",
+    "created_at": "2026-12-10T07:01:12.980137+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179309",
+    "title": "10 Leading SIEM Tools for Healthcare in 2027",
+    "link": "https://cybersecuritynews.com/10-leading-siem-tools-for-healthcare-in-2027/",
+    "published": "Thu, 10 Dec 2026 06:41:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Healthcare organizations run some of the most complex and sensitive environments in any industry electronic health records, clinical systems, connected medical devices, and sprawling administrative networks, all governed by HIPAA and all under consta",
+    "created_at": "2026-12-10T07:01:17.572623+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179510",
+    "title": "10 Leading SIEM Tools for Financial Services in 2027",
+    "link": "https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/",
+    "published": "Thu, 10 Dec 2026 06:47:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Financial institutions generate a torrent of security-relevant data from core banking systems, trading platforms, identity providers, and fraud engines and regulators expect them to collect, correlate, retain, and act on all of it. SIEM is the platfo",
+    "created_at": "2026-12-10T07:01:22.275584+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179672",
+    "title": "10 Leading Free SIEM Tools to Use in 2027",
+    "link": "https://cybersecuritynews.com/10-leading-free-siem-tools-to-use-in-2027/",
+    "published": "Thu, 10 Dec 2026 06:50:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Free SIEM has matured into a genuinely viable path for organizations with the technical skill to run it. In 2027, a capable team can build centralized log collection, correlation, alerting, and compliance reporting on free and` open-source tools with",
+    "created_at": "2026-12-10T07:01:26.835172+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180025",
+    "title": "10 Leading Open Source SIEM Tools for 2027",
+    "link": "https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/",
+    "published": "Thu, 10 Dec 2026 06:53:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Open-source SIEM is where security engineering meets transparency. Unlike free-but-proprietary tiers, genuinely open platforms let you read the code, modify detections, self-host on your own infrastructure, and deploy at any scale without per-seat li",
+    "created_at": "2026-12-10T07:01:31.389650+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=179934",
+    "title": "10 Leading IBM QRadar Alternatives for 2027",
+    "link": "https://cybersecuritynews.com/ibm-qradar-alternatives/",
+    "published": "Thu, 10 Dec 2026 06:56:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "IBM QRadar is a powerful, long-established SIEM, and for many large SOCs it remains the right choice. But plenty of organizations in 2027 are actively evaluating alternatives because they want cloud-native delivery rather than appliance-rooted archit",
+    "created_at": "2026-12-10T07:01:41.165306+00:00"
   }
 ]
