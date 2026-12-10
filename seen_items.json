@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
-    "title": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws",
-    "link": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
-    "published": "Tue, 10 Nov 2026 07:07:03 -0500",
-    "source": "BleepingComputer",
-    "summary": "SAP patched 35 vulnerabilities in its November 2026 security updates, including four maximum-severity issues affecting its NetWeaver, Web Dispatcher, and Gateway software. [...]",
-    "created_at": "2026-11-10T12:31:10.159085+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/binance-warns-of-ios-sandbox-escape.html",
     "title": "Binance Warns of iOS Sandbox Escape That Could Expose Crypto Wallet Keys, No Fix Confirmed",
     "link": "https://thehackernews.com/2026/11/binance-warns-of-ios-sandbox-escape.html",
@@ -9979,5 +9970,14 @@
     "source": "The Hacker News",
     "summary": "Your security team sees PowerShell running on an endpoint. It&#x27;s a legitimate Windows utility, used every day by IT administrators.\n\nBut this time, it could be an attacker.\n\nHow would your team tell the difference?\n\nIn Bitdefender&#x27;s 2025 ana",
     "created_at": "2026-12-10T12:01:40.593428+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+    "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "published": "Thu, 10 Dec 2026 07:15:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+    "created_at": "2026-12-10T12:31:15.354119+00:00"
   }
 ]
