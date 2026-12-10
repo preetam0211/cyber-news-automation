@@ -10060,5 +10060,14 @@
     "source": "BleepingComputer",
     "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
     "created_at": "2026-12-09T23:31:12.026706+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181215",
+    "title": "Critical NemesIIS Flaw Under Widespread Attack as Hackers Target Over 1,500 IIS Servers",
+    "link": "https://cybersecuritynews.com/nemesiis-flaw-under-attack/",
+    "published": "Thu, 10 Dec 2026 02:30:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers began exploiting NemesIIS, a critical Microsoft .NET Framework vulnerability, on December 9, one day after Microsoft released a fix. By 21:00 UTC, Huntress reported exploitation activity affecting more than 1,579 IIS servers at about 1,437 or",
+    "created_at": "2026-12-10T02:31:32.688702+00:00"
   }
 ]
