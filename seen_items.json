@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171248",
-    "title": "Hackers Steal GitHub Tokens Through Malicious VS Code Extension That Remained Available for 18 Minutes",
-    "link": "https://cybersecuritynews.com/hackers-steal-github-tokens/",
-    "published": "Tue, 10 Nov 2026 09:54:32 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A poisoned version of the popular Nx Console extension for Visual Studio Code stayed on the official VS Code Marketplace for only about 18 minutes. That was long enough for some developers to install it and hand over their secrets. The theft led to o",
-    "created_at": "2026-11-10T10:01:28.470992+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
     "title": "SAP Patches Four CVSS 10.0 Flaws, Including Two Enabling Remote Code Execution",
     "link": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
