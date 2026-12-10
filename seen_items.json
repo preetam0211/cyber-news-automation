@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171276",
-    "title": "SAP Security Patch Day – Critical SAP NetWeaver, Dispatcher and Gateway Vulnerabilities Patched",
-    "link": "https://cybersecuritynews.com/sap-security-patch-day-november/",
-    "published": "Tue, 10 Nov 2026 11:10:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "SAP’s November 2026 Security Patch Day brings fixes for critical vulnerabilities across SAP NetWeaver, Web Dispatcher, Gateway, and other business applications. Released on November 10, the update includes 35 new security notes, four GitHub security ",
-    "created_at": "2026-11-10T11:31:07.246442+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/beyond-alert-case-for-rich-network-data.html",
-    "title": "Beyond the Alert: The Case for Rich Network Data",
-    "link": "https://thehackernews.com/2026/11/beyond-alert-case-for-rich-network-data.html",
-    "published": "Tue, 10 Nov 2026 17:08:13 +0530",
-    "source": "The Hacker News",
-    "summary": "At some point your security will fail. This isn’t pessimism. It’s not because your team and tools aren’t sophisticated enough. It’s the reason we have detections in the first place. And, it’s why once we accept that prevention has its limits, we arri",
-    "created_at": "2026-11-10T12:01:16.117073+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171296",
-    "title": "Binance Warns iPhone Users of Major iOS Flaw That May Expose Crypto Wallet, Private Keys",
-    "link": "https://cybersecuritynews.com/ios-flaw-expose-crypto-wallet/",
-    "published": "Tue, 10 Nov 2026 11:40:16 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Binance has warned iPhone users about worse_query, an iOS flaw that could let malicious apps read files belonging to other apps. In its November 10 warning, the exchange named iOS 26.7.1, 27.0.1, and 27.2 as affected, saying seed phrases, private key",
-    "created_at": "2026-11-10T12:01:22.288869+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
     "title": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws",
     "link": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
@@ -9988,5 +9961,23 @@
     "source": "BleepingComputer",
     "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
     "created_at": "2026-12-10T11:01:23.523338+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "published": "Thu, 10 Dec 2026 16:15:54 +0530",
+    "source": "The Hacker News",
+    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.\n\n&quot;The campaign uses a fake CAPTCHA to instruct targe",
+    "created_at": "2026-12-10T12:01:19.053788+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "published": "Thu, 10 Dec 2026 16:49:29 +0530",
+    "source": "The Hacker News",
+    "summary": "Your security team sees PowerShell running on an endpoint. It&#x27;s a legitimate Windows utility, used every day by IT administrators.\n\nBut this time, it could be an attacker.\n\nHow would your team tell the difference?\n\nIn Bitdefender&#x27;s 2025 ana",
+    "created_at": "2026-12-10T12:01:40.593428+00:00"
   }
 ]
