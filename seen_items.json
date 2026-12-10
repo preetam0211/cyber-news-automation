@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171318",
-    "title": "Critical Apache Airflow RCE Flaw Allows Attackers to Execute Code Without Authentication",
-    "link": "https://cybersecuritynews.com/critical-apache-airflow-rce-flaw/",
-    "published": "Tue, 10 Nov 2026 13:57:52 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Apache Airflow has a critical remote code execution flaw that lets anyone with write access to the Celery message broker run code on worker nodes. The attacker needs no credentials, DAG, or scheduler. The bug is tracked as CVE-2026-68982 and is class",
-    "created_at": "2026-11-10T14:01:52.101824+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171350",
-    "title": "North Korean Hackers Target Drone Technology and Software Supply Chains in New Cyberespionage Campaigns",
-    "link": "https://cybersecuritynews.com/north-korean-hackers-3/",
-    "published": "Tue, 10 Nov 2026 14:09:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "North Korean hackers have renewed efforts to steal drone technology while expanding attacks against software developers and the projects they maintain. Activity tracked between April and September 2026 shows Lazarus returning to European defense targ",
-    "created_at": "2026-11-10T14:31:14.969211+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/ransomware-recovery-is-now-a-client-retention-metric/",
     "title": "Ransomware recovery is now a client retention metric",
     "link": "https://www.bleepingcomputer.com/news/security/ransomware-recovery-is-now-a-client-retention-metric/",
@@ -9916,5 +9898,14 @@
     "source": "CybersecurityNews",
     "summary": "A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings b",
     "created_at": "2026-12-10T14:01:48.821793+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "title": "Nestlé confirms cyberattack impacting customer, partner data",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "published": "Thu, 10 Dec 2026 09:04:41 -0500",
+    "source": "BleepingComputer",
+    "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+    "created_at": "2026-12-10T14:31:23.877033+00:00"
   }
 ]
