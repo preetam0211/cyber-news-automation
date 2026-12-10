@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171241",
-    "title": "Hackers Use 1,438 Fake FOFA Accounts to Steal OpenAI and DeepSeek API Keys Across the Internet",
-    "link": "https://cybersecuritynews.com/fake-fofa-accounts/",
-    "published": "Tue, 10 Nov 2026 09:39:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A threat actor has built an automated system that registers fake accounts on the FOFA search engine, scans the internet for leaked AI keys, and tests them for free use. The operation relies on 1,438 fake FOFA accounts to find exposed OpenAI and DeepS",
-    "created_at": "2026-11-10T10:01:13.924019+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171248",
     "title": "Hackers Steal GitHub Tokens Through Malicious VS Code Extension That Remained Available for 18 Minutes",
     "link": "https://cybersecuritynews.com/hackers-steal-github-tokens/",
@@ -10042,5 +10033,14 @@
     "source": "CybersecurityNews",
     "summary": "Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records ha",
     "created_at": "2026-12-10T09:31:20.966477+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "published": "Thu, 10 Dec 2026 04:44:22 -0500",
+    "source": "BleepingComputer",
+    "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "created_at": "2026-12-10T10:01:21.091176+00:00"
   }
 ]
