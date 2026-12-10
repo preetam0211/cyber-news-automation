@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html",
-    "title": "SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users",
-    "link": "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html",
-    "published": "Wed, 11 Nov 2026 00:49:39 +0530",
-    "source": "The Hacker News",
-    "summary": "An attacker exploited a remote code execution flaw in SGLang, an open-source inference engine, and ran code on one of NEAR AI&#x27;s inference servers last Sunday.\n\nThe attacker could also have seen requests being processed on that server that day, i",
-    "created_at": "2026-11-10T20:01:36.678501+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
-    "title": "Git Patches Flaw That Lets Malicious Repositories Execute Code During Recursive Clones",
-    "link": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
-    "published": "Wed, 11 Nov 2026 00:53:10 +0530",
-    "source": "The Hacker News",
-    "summary": "A flaw in Git can let a malicious repository run an attacker&#x27;s code on a computer that clones it recursively, together with its submodules. The Git project fixed it this week in Git 2.56.1, with matching fixes for the 2.50 through 2.55 series in",
-    "created_at": "2026-11-10T20:01:48.076932+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
-    "title": "Hackers exploit trusted AWS access to breach multiple cloud environments",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
-    "published": "Tue, 10 Nov 2026 14:31:11 -0500",
-    "source": "BleepingComputer",
-    "summary": "A threat actor used compromised identity and access management (IAM) credentials for a Qubole big data platform&#x27;s AWS account to access and exfiltrate data from multiple customers&#x27; AWS environments. [...]",
-    "created_at": "2026-11-10T20:01:54.168526+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5131096-extended-security-update/",
-    "title": "Microsoft releases Windows 10 KB5131096 extended security update",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5131096-extended-security-update/",
-    "published": "Tue, 10 Nov 2026 15:04:36 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft released the Windows 10 KB5131096 extended security update, which includes this month&#x27;s November 2026 Patch Tuesday fixes and a few bug fixes and changes. [...]",
-    "created_at": "2026-11-10T20:31:14.114661+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/japanese-furniture-giant-nitori-says-hackers-stole-376m-customer-records/",
     "title": "Japanese furniture giant Nitori says hackers stole 37.6M customer records",
     "link": "https://www.bleepingcomputer.com/news/security/japanese-furniture-giant-nitori-says-hackers-stole-376m-customer-records/",
@@ -9826,5 +9790,14 @@
     "source": "BleepingComputer",
     "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly highe",
     "created_at": "2026-12-10T20:01:27.842639+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "created_at": "2026-12-10T20:31:24.922355+00:00"
   }
 ]
