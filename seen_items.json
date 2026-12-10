@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
-    "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
-    "link": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
-    "published": "Tue, 10 Nov 2026 12:14:36 +0530",
-    "source": "The Hacker News",
-    "summary": "N-able said it has taken N-central Hosted Environments offline and is urging on-premises customers to shut down their servers until further notice following the public disclosure of over 30 vulnerabilities collectively tracked as Able2Shell.\n\n&quot;A",
-    "created_at": "2026-11-10T07:31:06.595040+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
     "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
     "link": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
@@ -10123,5 +10114,14 @@
     "source": "CybersecurityNews",
     "summary": "IBM QRadar is a powerful, long-established SIEM, and for many large SOCs it remains the right choice. But plenty of organizations in 2027 are actively evaluating alternatives because they want cloud-native delivery rather than appliance-rooted archit",
     "created_at": "2026-12-10T07:01:41.165306+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181241",
+    "title": "F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability",
+    "link": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/",
+    "published": "Thu, 10 Dec 2026 07:15:37 +0000",
+    "source": "CybersecurityNews",
+    "summary": "F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Vi",
+    "created_at": "2026-12-10T07:31:12.934735+00:00"
   }
 ]
