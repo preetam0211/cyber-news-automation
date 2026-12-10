@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
-    "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
-    "link": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
-    "published": "Tue, 10 Nov 2026 12:22:54 +0530",
-    "source": "The Hacker News",
-    "summary": "Google on Monday released updates to patch nine security vulnerabilities, including one that has come under active exploitation in the wild.\n\nThe high-severity vulnerability, assigned the CVE identifier CVE-2026-125350 (CVSS score: N/A), has been des",
-    "created_at": "2026-11-10T07:31:15.713391+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171209",
-    "title": "RevStealer Uses 100+ Domains and Hijacked YouTube Channels to Spread Credential-Stealing Malware",
-    "link": "https://cybersecuritynews.com/revstealer-uses-100-domains/",
-    "published": "Tue, 10 Nov 2026 07:25:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A credential-stealing malware called RevStealer is now spread through more than 100 linked domains, hijacked YouTube channels, and fake AI tools. It targets gamers, content creators, and people who want free software. The goal is simple: steal saved ",
-    "created_at": "2026-11-10T07:31:22.214998+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/",
     "title": "Fireworks AI discloses new breach after cloud provider hack",
     "link": "https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/",
@@ -10123,5 +10105,14 @@
     "source": "CybersecurityNews",
     "summary": "F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Vi",
     "created_at": "2026-12-10T07:31:12.934735+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "published": "Thu, 10 Dec 2026 02:35:31 -0500",
+    "source": "BleepingComputer",
+    "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "created_at": "2026-12-10T08:01:06.925414+00:00"
   }
 ]
