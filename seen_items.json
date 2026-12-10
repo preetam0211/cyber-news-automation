@@ -9799,5 +9799,14 @@
     "source": "BleepingComputer",
     "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
     "created_at": "2026-12-10T23:01:08.832246+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "published": "Thu, 10 Dec 2026 18:15:51 -0500",
+    "source": "BleepingComputer",
+    "summary": "An exposed ransomware staging server has revealed a threat actor&#x27;s compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+    "created_at": "2026-12-10T23:31:16.781282+00:00"
   }
 ]
