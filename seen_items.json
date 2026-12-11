@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-    "title": "Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation",
-    "link": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-    "published": "Wed, 11 Nov 2026 21:42:46 +0530",
-    "source": "The Hacker News",
-    "summary": "Zoom has released software updates to address two security flaws impacting Zoom Workplace for Windows, including a critical bug that could result in privilege escalation on affected systems.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-108186",
-    "created_at": "2026-11-11T17:31:17.480434+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171707",
-    "title": "AI Hacking Frameworks Like ARTEX, PentAGI, and Agent Zero Found Running on Internet-Accessible Servers",
-    "link": "https://cybersecuritynews.com/ai-hacking-frameworks/",
-    "published": "Wed, 11 Nov 2026 17:07:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "AI-powered hacking and penetration-testing frameworks are running on internet-accessible servers, with some management consoles left open without authentication. A November 7, 2026, Shodan snapshot recorded 1,428 services matching the ARTEX family, 4",
-    "created_at": "2026-11-11T17:31:39.277696+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171731",
     "title": "Hackers Could Abuse Microsoft Entra AI Agents to Hijack Enterprise Accounts Without Stealing Passwords",
     "link": "https://cybersecuritynews.com/hackers-could-abuse-microsoft-entra-ai-agents/",
@@ -9763,5 +9745,23 @@
     "source": "CybersecurityNews",
     "summary": "PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the ser",
     "created_at": "2026-12-11T16:31:36.049459+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+    "source": "The Hacker News",
+    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.",
+    "created_at": "2026-12-11T17:31:24.967426+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "published": "Fri, 11 Dec 2026 12:09:20 -0500",
+    "source": "BleepingComputer",
+    "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor&#x27;s Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...",
+    "created_at": "2026-12-11T17:31:44.017046+00:00"
   }
 ]
