@@ -9844,5 +9844,14 @@
     "source": "CybersecurityNews",
     "summary": "Startups rarely think they need SOAR until the one person handling security is drowning in alerts from the EDR, the cloud console, and the identity provider, with no time to investigate any of them properly. Security orchestration, automation, and re",
     "created_at": "2026-12-11T08:01:58.709299+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "published": "Fri, 11 Dec 2026 03:23:15 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "created_at": "2026-12-11T08:31:09.795438+00:00"
   }
 ]
