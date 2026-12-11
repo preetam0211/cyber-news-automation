@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-    "title": "N-able releases security hotfixes for zero-day vulnerabilities",
-    "link": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-    "published": "Wed, 11 Nov 2026 07:32:27 -0500",
-    "source": "BleepingComputer",
-    "summary": "N-able released hotfixes to address zero-day bugs affecting its N-central remote monitoring and management (RMM) platform, which were publicly disclosed over the weekend and forced it to take vulnerable hosted environments offline. [...]",
-    "created_at": "2026-11-11T13:01:08.595887+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171619",
-    "title": "N-able Releases Emergency N-central Hotfix After 33 Vulnerabilities Trigger Worldwide Cloud Shutdown",
-    "link": "https://cybersecuritynews.com/n-able-n-central-security-vulnerabilities/",
-    "published": "Wed, 11 Nov 2026 12:57:12 +0000",
-    "source": "CybersecurityNews",
-    "summary": "N-able has released N-central 2026.4 Hotfix 2 after the public disclosure of 33 alleged vulnerabilities forced a worldwide shutdown of its hosted remote monitoring and management platform. Released on November 10, the emergency update, build 2026.4.1",
-    "created_at": "2026-11-11T13:01:13.497008+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
-    "title": "Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords",
-    "link": "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
-    "published": "Wed, 11 Nov 2026 17:49:40 +0530",
-    "source": "The Hacker News",
-    "summary": "Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday.\n\nThey included 24 apps built by staff at the social network X and at SpaceXSI, the company that mak",
-    "created_at": "2026-11-11T13:31:11.763825+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171670",
     "title": "eMudhra Revokes 8 More Certificate Authorities Following Major SSL Private Key Security Failure",
     "link": "https://cybersecuritynews.com/emudhra-certificate-authority-revocation/",
@@ -9781,5 +9754,50 @@
     "source": "CybersecurityNews",
     "summary": "Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border officials. In Ethiopia and Ghana, the researcher found ",
     "created_at": "2026-12-11T11:31:14.241691+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "published": "Fri, 11 Dec 2026 17:30:03 +0530",
+    "source": "The Hacker News",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were noti",
+    "created_at": "2026-12-11T13:31:14.473371+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "published": "Fri, 11 Dec 2026 18:10:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price suppli",
+    "created_at": "2026-12-11T13:31:25.015121+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182198",
+    "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+    "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+    "published": "Fri, 11 Dec 2026 12:42:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely, disrupt service, or gain root access. The flaws, tracked as CVE-2026-141122 and CVE-2026-141123, each carry a 9",
+    "created_at": "2026-12-11T13:31:31.734952+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182245",
+    "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+    "link": "https://cybersecuritynews.com/pgadmin-4/",
+    "published": "Fri, 11 Dec 2026 12:49:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let ",
+    "created_at": "2026-12-11T13:31:46.909251+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182249",
+    "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations",
+    "link": "https://cybersecuritynews.com/artex-ai/",
+    "published": "Fri, 11 Dec 2026 13:10:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government mini",
+    "created_at": "2026-12-11T13:32:01.125654+00:00"
   }
 ]
