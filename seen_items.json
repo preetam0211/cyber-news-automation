@@ -1,59 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171492",
-    "title": "Windows Active Directory RCE Vulnerability Allows Attacker to Execute Code Over a Network",
-    "link": "https://cybersecuritynews.com/windows-active-directory-rce-vulnerability/",
-    "published": "Wed, 11 Nov 2026 07:21:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has released security updates for a Windows Active Directory vulnerability that allows an authorized attacker to execute code over a network. Tracked as CVE-2026-119948, the flaw was disclosed on November 10, 2026, and affects multiple Wind",
-    "created_at": "2026-11-11T07:31:28.218914+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171045",
-    "title": "Top 10 Best Compliance Automation Software (SOC 2 / ISO 27001) in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-compliance-automation/",
-    "published": "Wed, 11 Nov 2026 07:29:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Compliance automation turned certification from an archaeology project into a plumbing project: connectors pull evidence from cloud, HRIS, and device stacks continuously, and audits review live data instead of screenshot folders. One honest count not",
-    "created_at": "2026-11-11T07:31:35.596319+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171080",
-    "title": "Top 10 Best Third-Party / Vendor Risk Management (TPRM) Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-tprm-tools/",
-    "published": "Wed, 11 Nov 2026 07:31:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Your security perimeter now includes every vendor with an API key, and TPRM tooling decides whether that truth lives in a spreadsheet or a signal. The 2026 rankings reward platforms that fuse the two lenses outside-in ratings for continuous truth, qu",
-    "created_at": "2026-11-11T08:01:11.812797+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171085",
-    "title": "Top 10 Best Security Ratings Services in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-security-ratings-services/",
-    "published": "Wed, 11 Nov 2026 07:33:10 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Security ratings grade organizations from the attacker’s side of the fence exposed services, patch cadence, breach signals and the grades now move real money: insurance pricing, vendor gates, board narratives. Two honesty notes shape this countdown: ",
-    "created_at": "2026-11-11T08:01:16.486489+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171136",
-    "title": "Top 10 Best Audit Management Software in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-audit-management-software/",
-    "published": "Wed, 11 Nov 2026 07:35:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Audit management software is graded by a brutal metric: the spreadsheet-reversion point the moment auditors flee the platform back to Excel. The 2026 rankings reward fieldwork ergonomics, evidence automation that pulls control tests from systems rath",
-    "created_at": "2026-11-11T08:01:24.913426+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171143",
-    "title": "Top 10 Best Security Policy Management Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-security-policy-management/",
-    "published": "Wed, 11 Nov 2026 07:36:35 +0000",
-    "source": "CybersecurityNews",
-    "summary": "“Security policy management” is one shelf holding two different products: network security policy management (NSPM) firewall rulebases, segmentation intent, change automation and written-policy lifecycle the documents people sign and auditors demand.",
-    "created_at": "2026-11-11T08:01:29.688258+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
     "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons",
     "link": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
@@ -9835,5 +9781,68 @@
     "source": "CybersecurityNews",
     "summary": "SIEM pricing is where security budgets go to get complicated. Most platforms charge by data ingested volume, retention, or compute and that model means two tools with similar headline rates can produce wildly different bills once your real log volume",
     "created_at": "2026-12-11T07:31:23.302615+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "published": "Fri, 11 Dec 2026 12:05:13 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims&#x27; money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside t",
+    "created_at": "2026-12-11T08:01:17.046609+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "published": "Fri, 11 Dec 2026 12:36:30 +0530",
+    "source": "The Hacker News",
+    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n&quot;As part of our commitment to continuously improving product security, Cloud Software",
+    "created_at": "2026-12-11T08:01:28.767475+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "published": "Fri, 11 Dec 2026 12:49:57 +0530",
+    "source": "The Hacker News",
+    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto&#x27;s Citizen Lab said in a report published yesterday.\n\nSome functions of t",
+    "created_at": "2026-12-11T08:01:32.027752+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180338",
+    "title": "10 Leading SIEM Tools for Indian Businesses in 2027",
+    "link": "https://cybersecuritynews.com/10-leading-siem-tools-for-indian-businesses-in-2027/",
+    "published": "Fri, 11 Dec 2026 07:34:23 +0000",
+    "source": "CybersecurityNews",
+    "summary": "For Indian organizations, SIEM has moved from optional to essential, driven by CERT-In’s six-hour incident-reporting direction and its log-retention expectations, the Digital Personal Data Protection (DPDP) Act, and a threat landscape that treats Ind",
+    "created_at": "2026-12-11T08:01:38.097940+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180322",
+    "title": "SOAR Tools for Small Businesses: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/soar-tools-for-small-businesses-2027/",
+    "published": "Fri, 11 Dec 2026 07:37:17 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security orchestration, automation, and response (SOAR) was once the exclusive domain of large security operations centers with dedicated engineers writing playbooks. In 2027 that has changed: a new generation of no-code and low-code automation platf",
+    "created_at": "2026-12-11T08:01:48.024523+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180483",
+    "title": "SOAR Tools for Small Businesses: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/",
+    "published": "Fri, 11 Dec 2026 07:39:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security orchestration, automation, and response (SOAR) was once the exclusive domain of large security operations centers with dedicated engineers writing playbooks. In 2027 that has changed: a new generation of no-code and low-code automation platf",
+    "created_at": "2026-12-11T08:01:53.950754+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180478",
+    "title": "SOAR Tools for Startups: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
+    "published": "Fri, 11 Dec 2026 07:42:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Startups rarely think they need SOAR until the one person handling security is drowning in alerts from the EDR, the cloud console, and the identity provider, with no time to investigate any of them properly. Security orchestration, automation, and re",
+    "created_at": "2026-12-11T08:01:58.709299+00:00"
   }
 ]
