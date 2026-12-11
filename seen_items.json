@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171489",
-    "title": "Critical Fortinet2Shell Vulnerability Enables RCE Attacks in FortiClient with FortiPAM Enabled",
-    "link": "https://cybersecuritynews.com/fortinet2shell-vulnerability/",
-    "published": "Wed, 11 Nov 2026 07:05:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Fortinet has warned about a critical flaw in FortiClient that lets a remote attacker run code on a user’s computer. The attacker only needs the user to visit a malicious website. The bug is tracked as CVE-2026-121529 and carries a CVSS score of 9.1. ",
-    "created_at": "2026-11-11T07:31:15.810472+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171492",
     "title": "Windows Active Directory RCE Vulnerability Allows Attacker to Execute Code Over a Network",
     "link": "https://cybersecuritynews.com/windows-active-directory-rce-vulnerability/",
@@ -9826,5 +9817,23 @@
     "source": "The Hacker News",
     "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code exec",
     "created_at": "2026-12-11T05:31:06.405075+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "published": "Fri, 11 Dec 2026 02:04:46 -0500",
+    "source": "BleepingComputer",
+    "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+    "created_at": "2026-12-11T07:31:12.191624+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=180265",
+    "title": "10 SIEM Tools Compared on Pricing & Value (2027)",
+    "link": "https://cybersecuritynews.com/siem-tools-pricing-comparison-2027/",
+    "published": "Fri, 11 Dec 2026 07:29:53 +0000",
+    "source": "CybersecurityNews",
+    "summary": "SIEM pricing is where security budgets go to get complicated. Most platforms charge by data ingested volume, retention, or compute and that model means two tools with similar headline rates can produce wildly different bills once your real log volume",
+    "created_at": "2026-12-11T07:31:23.302615+00:00"
   }
 ]
