@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171478",
-    "title": "Microsoft Confirms Hackers Are Exploiting Outlook 0-Day to Steal Windows Authentication Hashes",
-    "link": "https://cybersecuritynews.com/outlook-0-day-vulnerability/",
-    "published": "Wed, 11 Nov 2026 02:35:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has confirmed that hackers are exploiting an Outlook zero-day that can expose Windows authentication information when a user opens a malicious file. Tracked as CVE-2026-124194, the spoofing vulnerability was patched on November 10, 2026. Mi",
-    "created_at": "2026-11-11T03:01:11.805779+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171483",
     "title": "Critical Fortinet Flaws Expose FortiManager and FortiAnalyzer to Remote Code Execution Without Login",
     "link": "https://cybersecuritynews.com/critical-fortinet-flaws-patched/",
@@ -9808,5 +9799,23 @@
     "source": "BleepingComputer",
     "summary": "An exposed ransomware staging server has revealed a threat actor&#x27;s compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
     "created_at": "2026-12-10T23:31:16.781282+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181910",
+    "title": "Microsoft Releases Out-of-Band IIS Security Update as Massive Attack Hits 3,000+ Servers",
+    "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
+    "published": "Fri, 11 Dec 2026 02:10:51 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft released an emergency security update for Internet Information Services (IIS) on December 10, 2026, after confirming active exploitation of CVE-2026-105519. The Critical vulnerability allows attackers without credentials to bypass certain a",
+    "created_at": "2026-12-11T03:01:11.704167+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181914",
+    "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+    "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/",
+    "published": "Fri, 11 Dec 2026 02:45:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional that could let attackers gain administrator permissions, run commands remotely, or obtain SYSTEM privileges on a server. The Hikvision Security Response Center dated its advisory, HS",
+    "created_at": "2026-12-11T03:01:21.837219+00:00"
   }
 ]
