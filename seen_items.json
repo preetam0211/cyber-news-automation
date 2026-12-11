@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-usb-audio-issues-caused-by-september-security-updates/",
-    "title": "Microsoft fixes audio issues caused by September security updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-usb-audio-issues-caused-by-september-security-updates/",
-    "published": "Wed, 11 Nov 2026 06:18:36 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft says the November 2026 cumulative updates resolve USB audio issues plaguing Windows users who have installed security updates released since September. [...]",
-    "created_at": "2026-11-11T11:31:12.277550+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171509",
     "title": "Multiple Windows Remote Desktop Flaws Allow Attackers to Execute Code Over Network",
     "link": "https://cybersecuritynews.com/multiple-windows-remote-desktop-vulnerabilities/",
@@ -9844,5 +9835,14 @@
     "source": "BleepingComputer",
     "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
     "created_at": "2026-12-11T11:01:26.785129+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182226",
+    "title": "Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas",
+    "link": "https://cybersecuritynews.com/critical-border-control-flaws/",
+    "published": "Fri, 11 Dec 2026 11:25:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border officials. In Ethiopia and Ghana, the researcher found ",
+    "created_at": "2026-12-11T11:31:14.241691+00:00"
   }
 ]
