@@ -9799,5 +9799,14 @@
     "source": "CybersecurityNews",
     "summary": "A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government mini",
     "created_at": "2026-12-11T13:32:01.125654+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "published": "Fri, 11 Dec 2026 19:07:18 +0530",
+    "source": "The Hacker News",
+    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its de",
+    "created_at": "2026-12-11T14:01:10.178583+00:00"
   }
 ]
