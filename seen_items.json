@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-exchange-sign-ins-broken-by-october-windows-server-updates/",
-    "title": "Microsoft fixes Exchange sign-ins broken by Windows Server updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-exchange-sign-ins-broken-by-october-windows-server-updates/",
-    "published": "Wed, 11 Nov 2026 04:07:27 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has fixed Outlook sign-in and mail delivery issues on Exchange Server systems after installing the October 2026 Windows Server security updates. [...]",
-    "created_at": "2026-11-11T09:31:11.238989+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171516",
-    "title": "China-Linked Hackers Use Fake Chrome Certificate Warnings to Infect Victims With Sparrow Backdoor",
-    "link": "https://cybersecuritynews.com/fake-chrome-certificate/",
-    "published": "Wed, 11 Nov 2026 09:24:07 +0000",
-    "source": "CybersecurityNews",
-    "summary": "China-linked hackers are turning trusted websites into malware delivery points by displaying fake Google Chrome certificate warnings. The pages urge selected visitors to install a certificate repair utility, but the download instead installs a backdo",
-    "created_at": "2026-11-11T09:31:16.187846+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
     "title": "CISA flags Cisco BroadWorks flaw as actively exploited in attacks",
     "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
@@ -9835,5 +9817,23 @@
     "source": "The Hacker News",
     "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to",
     "created_at": "2026-12-11T09:01:17.205004+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "published": "Fri, 11 Dec 2026 04:34:17 -0500",
+    "source": "BleepingComputer",
+    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "created_at": "2026-12-11T10:01:10.881528+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182179",
+    "title": "Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates",
+    "link": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+    "published": "Fri, 11 Dec 2026 09:53:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers have infected internet-facing Citrix NetScaler appliances with FLASHHILL, a bootkit that restores malicious access each time a device restarts and can survive routine firmware upgrades. The malware compromises the software that starts the app",
+    "created_at": "2026-12-11T10:01:22.479481+00:00"
   }
 ]
