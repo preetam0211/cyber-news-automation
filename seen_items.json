@@ -9826,5 +9826,14 @@
     "source": "CybersecurityNews",
     "summary": "Toronto, Canada, December 10th, 2026, CyberNewswire New Insignary Clarity module shows which vulnerable components are in use and potentially reachable from the internet, so teams can focus remediation where the risk is highest Insignary today announ",
     "created_at": "2026-12-11T04:01:14.499813+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+    "source": "The Hacker News",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code exec",
+    "created_at": "2026-12-11T05:31:06.405075+00:00"
   }
 ]
