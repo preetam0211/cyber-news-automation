@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171486",
-    "title": "New GhostFrame Malware Lets Hackers Hijack VMware ESXi VMs and Steal Windows Credentials",
-    "link": "https://cybersecuritynews.com/ghostframe-malware-hijack-vmware-esxi/",
-    "published": "Wed, 11 Nov 2026 04:26:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new hacking toolkit called GhostFrame gives criminals a single control panel for taking over VMware ESXi servers and the virtual machines that run on them. Researchers at Recorded Future’s Insikt Group found the framework while tracking a group nam",
-    "created_at": "2026-11-11T04:31:18.144309+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
     "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
     "link": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
