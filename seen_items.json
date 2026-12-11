@@ -9817,5 +9817,23 @@
     "source": "CybersecurityNews",
     "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional that could let attackers gain administrator permissions, run commands remotely, or obtain SYSTEM privileges on a server. The Hikvision Security Response Center dated its advisory, HS",
     "created_at": "2026-12-11T03:01:21.837219+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181259",
+    "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+    "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+    "published": "Fri, 11 Dec 2026 03:12:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added six flaws to its Known Exploited Vulnerabilities Catalog on December 9, 2026, citing evidence of exploitation in real attacks. The flaws affect Microsoft .NET Framework, Cisco Sec",
+    "created_at": "2026-12-11T03:31:11.126428+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=181947",
+    "title": "Critical Python JSON Library orjson Flaws Let Hackers Execute Code and Bypass Access Controls",
+    "link": "https://cybersecuritynews.com/python-json-library-orjson-flaws/",
+    "published": "Fri, 11 Dec 2026 03:20:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security researchers from Trail of Bits and OpenAI disclosed critical vulnerabilities in orjson on December 10, 2026, that can allow attackers to run code or bypass access controls in Python applications. Both teams independently demonstrated code ex",
+    "created_at": "2026-12-11T03:31:17.243634+00:00"
   }
 ]
