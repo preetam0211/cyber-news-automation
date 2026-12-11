@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
-    "title": "Maersk confirms data breach as WhiteArmor ransomware demands $5 million",
-    "link": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
-    "published": "Wed, 11 Nov 2026 11:24:18 -0500",
-    "source": "BleepingComputer",
-    "summary": "Maersk announced that a threat actor gained unauthorized access to a local legacy system inherited through an earlier acquisition and extracted data from it. [...]",
-    "created_at": "2026-11-11T16:31:41.059054+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
     "title": "Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation",
     "link": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
