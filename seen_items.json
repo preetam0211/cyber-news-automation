@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171893",
-    "title": "Hackers Abuse AntiFox AI Pentesting Tool to Deploy Webshells and Access AWS Production Secrets",
-    "link": "https://cybersecuritynews.com/hackers-abuse-antifox-ai-pentesting-tool/",
-    "published": "Thu, 12 Nov 2026 11:42:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers are abusing AntiFox, an open-source AI penetration-testing platform, to compromise web applications, deploy webshells, and access Amazon Web Services production secrets. Arctic Wolf linked the activity to Alibaba Cloud infrastructure hostin",
-    "created_at": "2026-11-12T12:01:12.337867+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-sql-server-performance-issues/",
     "title": "Microsoft: Recent Windows updates cause SQL Server performance issues",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-sql-server-performance-issues/",
