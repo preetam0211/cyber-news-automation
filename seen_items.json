@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171745",
-    "title": "Node.js Fixes 16 Security Vulnerabilities That Could Expose TLS Private Keys and Crash Servers Remotely",
-    "link": "https://cybersecuritynews.com/node-js-fixes-16-security-vulnerabilities/",
-    "published": "Thu, 12 Nov 2026 03:30:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Node.js project has released fixes for 16 security flaws across its 22.x, 24.x and 26.x lines. Seven are rated high, six medium, and three low. The official advisory says the patched builds are v22.23.5, v24.22.3 and v26.13.1. The update also ref",
-    "created_at": "2026-11-12T03:31:16.886858+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171750",
-    "title": "Hackers Hijack ConnectWise ScreenConnect to Deploy SCKit Malware Across 288 Devices at 48 Organizations",
-    "link": "https://cybersecuritynews.com/connectwise-screenconnect-hijacked/",
-    "published": "Thu, 12 Nov 2026 03:57:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers have taken over cloud-hosted ScreenConnect panels and used them to push a custom toolkit called SCKit to at least 288 managed devices across 48 organizations. Security firm Huntress first saw the activity on November 11, 2026, and says all ",
-    "created_at": "2026-11-12T04:01:06.056362+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html",
     "title": "ScreenConnect Attacks Target at Least 288 Endpoints Across 48 Organizations With Rogue Clients",
     "link": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html",
@@ -9754,5 +9736,14 @@
     "source": "BleepingComputer",
     "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
     "created_at": "2026-12-11T20:31:13.064512+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182476",
+    "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+    "link": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+    "published": "Sat, 12 Dec 2026 03:42:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data tied to US employee payroll records, exposing personal information belonging to some staff. The accounting and consulting firm said no clients or client systems",
+    "created_at": "2026-12-12T04:01:15.392644+00:00"
   }
 ]
