@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-    "title": "Critical Pre-Auth MongoDB Flaw (CVE-2026-118383) Can Crash Lagging Servers on Failover",
-    "link": "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-    "published": "Thu, 12 Nov 2026 14:55:00 +0530",
-    "source": "The Hacker News",
-    "summary": "A critical flaw in MongoDB Server allows an unauthenticated attacker to send two requests that trigger a crash on the database server. The crash occurs only if that server is later chosen to take over as the main server while it still lacks some rece",
-    "created_at": "2026-11-12T10:04:27.897665+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
-    "title": "Hackers plant GSocket on Linux servers for persistent access",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
-    "published": "Thu, 12 Nov 2026 04:38:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Multiple threat actors are abusing GSocket, a legitimate open-source remote access tool, to maintain access to Linux servers even after patching the vulnerabilities exploited to gain initial access. [...]",
-    "created_at": "2026-11-12T10:04:39.247421+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171788",
-    "title": "Microsoft Warns Hackers Are Using GSocket Backdoors to Keep Linux Servers Compromised After Patching",
-    "link": "https://cybersecuritynews.com/gsocket-backdoors/",
-    "published": "Thu, 12 Nov 2026 09:44:00 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has warned that attackers are using a free remote access tool called GSocket to stay inside Linux servers even after the original security hole is fixed. Many admins treat a patch as the end of an incident, but this activity shows that patc",
-    "created_at": "2026-11-12T10:31:07.531570+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171758",
-    "title": "Hackers Breach Global Shipping Giant Maersk and Claim Theft of 100GB of Logistics Data",
-    "link": "https://cybersecuritynews.com/hackers-breach-maersk/",
-    "published": "Thu, 12 Nov 2026 10:10:00 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A.P. Moller–Maersk has confirmed that hackers accessed an older IT system and extracted data, as a group calling itself WhiteArmor claims it stole 100GB of logistics records. The shipping giant disclosed the incident on November 11, 2026, but has not",
-    "created_at": "2026-11-12T10:31:12.369655+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-kb5132061-installation-issues-0x80070306-0x800f0989-0x800f0993-errors/",
     "title": "Microsoft confirms Windows security updates installation issues",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-kb5132061-installation-issues-0x80070306-0x800f0989-0x800f0993-errors/",
@@ -9628,5 +9592,23 @@
     "source": "CybersecurityNews",
     "summary": "Ryanair confirmed on Friday, December 11, that a data breach at payment provider APEXX exposed personal information belonging to approximately 500,000 passengers. The Irish airline said the affected data included names, contact details and booking re",
     "created_at": "2026-12-12T05:01:06.696870+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers suspected of belonging to Russia&#x27;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause ",
+    "created_at": "2026-12-12T10:31:09.344429+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about",
+    "created_at": "2026-12-12T10:31:15.278708+00:00"
   }
 ]
