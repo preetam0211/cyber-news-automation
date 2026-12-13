@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172124",
-    "title": "Hackers Use 2,700 Passwords to Break Into Microsoft SQL Servers and Deploy Remote Access Malware",
-    "link": "https://cybersecuritynews.com/break-into-microsoft-sql-servers/",
-    "published": "Fri, 13 Nov 2026 14:54:56 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new campaign is guessing its way into internet-facing Microsoft SQL Server systems. The attackers use a list of more than 2,700 passwords and then install a cryptocurrency miner and a remote access trojan (RAT) on the hacked machines. The campaign ",
-    "created_at": "2026-11-13T15:01:38.034037+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
     "title": "Trezor Confirms Hidden Implants in CryptoBilis-Sold Wallets That Can Steal Recovery Phrases",
     "link": "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
