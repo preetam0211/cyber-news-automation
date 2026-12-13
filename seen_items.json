@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172063",
-    "title": "Microsoft 365 Massive Outage – Fixes Fail as Restored Servers Keep Going Unresponsive",
-    "link": "https://cybersecuritynews.com/microsoft-365-massive-outage-fixes-fail-as-restored-servers-keep-going-unresponsive/",
-    "published": "Fri, 13 Nov 2026 06:20:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has yet to find a fix that holds for the global Microsoft 365 outage, which has now run for more than 10 hours. Servers that engineers bring back online are falling over again as soon as user traffic reaches them. The outage began on Novemb",
-    "created_at": "2026-11-13T06:31:06.346738+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172064",
-    "title": "Hackers Exploit Check Point Firewall Flaws to Gain Root Access and Deploy Wiper Malware on VMware ESXi",
-    "link": "https://cybersecuritynews.com/hackers-exploit-check-point-firewall-flaws/",
-    "published": "Fri, 13 Nov 2026 06:38:59 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers have chained Check Point firewall vulnerabilities to gain root access, plant backdoors, and deploy destructive malware on a VMware ESXi host. The campaign began on October 30, 2026, targeting Israeli organizations before expanding worldwide. ",
-    "created_at": "2026-11-13T07:01:13.698462+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172075",
     "title": "OpenAI Launches Two AI Cybersecurity Tools to Automate Penetration Testing and Vulnerability Remediation",
     "link": "https://cybersecuritynews.com/openai-two-ai-cybersecurity-tools/",
@@ -9286,5 +9268,14 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has resolved a Microsoft 365 outage that caused sign-in errors for some users of its desktop apps on December 12, 2026. The company tracked the disruption as OP1589375 and said it confirmed recovery through service monitoring and checks wit",
     "created_at": "2026-12-13T06:01:17.055288+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+    "source": "The Hacker News",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a c",
+    "created_at": "2026-12-13T07:01:17.938507+00:00"
   }
 ]
