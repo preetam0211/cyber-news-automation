@@ -9358,5 +9358,14 @@
     "source": "BleepingComputer",
     "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
     "created_at": "2026-12-14T20:01:13.777231+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "published": "Mon, 14 Dec 2026 15:59:49 -0500",
+    "source": "BleepingComputer",
+    "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+    "created_at": "2026-12-14T21:01:08.703117+00:00"
   }
 ]
