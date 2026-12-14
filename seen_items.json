@@ -9223,5 +9223,23 @@
     "source": "CybersecurityNews",
     "summary": "Cryptocurrency payment processor Cryptomus is rebranding as Enigmoss and rolling out software that lets merchants automatically switch payment domains if their existing checkout connection stops working. The change follows United Kingdom sanctions im",
     "created_at": "2026-12-14T13:31:28.576131+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "published": "Mon, 14 Dec 2026 18:46:08 +0530",
+    "source": "The Hacker News",
+    "summary": "Threat actors compromised &quot;zotero-mcp-server,&quot; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n&quot;Zotero-mcp-server&quot; is a Pyth",
+    "created_at": "2026-12-14T14:01:33.894303+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "published": "Mon, 14 Dec 2026 18:46:33 +0530",
+    "source": "The Hacker News",
+    "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa&#x27;s Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International&#x27;s Security Lab and the investigative newsroom Lighthouse Re",
+    "created_at": "2026-12-14T14:02:05.632398+00:00"
   }
 ]
