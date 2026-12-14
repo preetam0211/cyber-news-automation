@@ -9169,5 +9169,23 @@
     "source": "CybersecurityNews",
     "summary": "A caller posing as an IT staff member on Microsoft Teams gained access to 11,300 Queensland Department of Justice documents after an employee shared their screen and login details. The files included judgments from closed courts and children’s courts",
     "created_at": "2026-12-14T11:31:20.913639+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "published": "Mon, 14 Dec 2026 16:29:08 +0530",
+    "source": "The Hacker News",
+    "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.\n\nThe malware gave a potential attacker a way into an affecte",
+    "created_at": "2026-12-14T12:01:17.893948+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "published": "Mon, 14 Dec 2026 06:46:23 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "created_at": "2026-12-14T12:01:30.328830+00:00"
   }
 ]
