@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-    "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-    "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-    "published": "Sat, 14 Nov 2026 18:08:35 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added a high-severity security flaw impacting UnrealIRCd, an open-source Internet Relay Chat (IRC) server, to its Known Exploited Vulnerabilities (KEV) catalog, following repo",
-    "created_at": "2026-11-14T13:01:10.431409+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
     "title": "US disrupts North Korean campaign behind $400 million crypto theft",
     "link": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
@@ -9196,5 +9187,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers compromised the release process for a community Zotero MCP server, publishing a malicious Python package that could download malware on Windows and macOS. The affected release, zotero-mcp-server version 0.1+8.1, reached the Python Package Ind",
     "created_at": "2026-12-14T12:31:15.936804+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "published": "Mon, 14 Dec 2026 17:10:03 +0530",
+    "source": "The Hacker News",
+    "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.\n\nA ",
+    "created_at": "2026-12-14T13:01:24.560866+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183119",
+    "title": "WhatsApp and Telegram Users Face Account Restrictions Under India’s New SIM Security Rules",
+    "link": "https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/",
+    "published": "Mon, 14 Dec 2026 12:54:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WhatsApp and Telegram users in India could face account restrictions from January 1, 2027, if their apps cannot verify the SIM tied to their registered mobile number. But that date is not a deadline for users to act or face an immediate logout. India",
+    "created_at": "2026-12-14T13:01:29.354046+00:00"
   }
 ]
