@@ -9007,5 +9007,14 @@
     "source": "CybersecurityNews",
     "summary": "A small group of large infrastructure providers accounts for much of the progress enterprises have made against PHP2Shell, while the vendors that companies contract with directly have been far slower to act, according to new research from Panorays, a",
     "created_at": "2026-12-13T18:31:12.135449+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182841",
+    "title": "Microsoft Azure Services Outage Disrupts Virtual Machines and Databases Across Multiple Regions",
+    "link": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+    "published": "Mon, 14 Dec 2026 02:48:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft is restoring Azure Storage after a multi-region outage made some storage resources unavailable and caused customer requests to fail. The company identified the issue at about 17:30 UTC on December 13, 2026. In its Azure status update at 01:",
+    "created_at": "2026-12-14T03:31:12.999278+00:00"
   }
 ]
