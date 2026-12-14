@@ -9205,5 +9205,23 @@
     "source": "CybersecurityNews",
     "summary": "WhatsApp and Telegram users in India could face account restrictions from January 1, 2027, if their apps cannot verify the SIM tied to their registered mobile number. But that date is not a deadline for users to act or face an immediate logout. India",
     "created_at": "2026-12-14T13:01:29.354046+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "published": "Mon, 14 Dec 2026 07:53:26 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+    "created_at": "2026-12-14T13:31:14.430528+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183218",
+    "title": "Sanctioned Cryptomus Builds Botnet-Like Network to Automatically Switch Payment Domains",
+    "link": "https://cybersecuritynews.com/sanctioned-cryptomus/",
+    "published": "Mon, 14 Dec 2026 13:02:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Cryptocurrency payment processor Cryptomus is rebranding as Enigmoss and rolling out software that lets merchants automatically switch payment domains if their existing checkout connection stops working. The change follows United Kingdom sanctions im",
+    "created_at": "2026-12-14T13:31:28.576131+00:00"
   }
 ]
