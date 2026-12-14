@@ -9133,5 +9133,23 @@
     "source": "CybersecurityNews",
     "summary": "Certbot 5.11.0, released December 9, changes the default key for new ECDSA HTTPS certificates from P-256 to P-384. Most website operators will get the stronger key when Certbot next renews their certificate. The upgrade does not replace certificates ",
     "created_at": "2026-12-14T10:01:15.020092+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "published": "Mon, 14 Dec 2026 14:58:23 +0530",
+    "source": "The Hacker News",
+    "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.\n\n&quot;Effective 1 January 2027, the app providers are required to ",
+    "created_at": "2026-12-14T10:31:18.220031+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "published": "Mon, 14 Dec 2026 15:33:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS",
+    "created_at": "2026-12-14T10:31:24.115725+00:00"
   }
 ]
