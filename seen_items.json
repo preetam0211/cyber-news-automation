@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172184",
-    "title": "Cursor Reveals How a Leaked Fireworks AI Key Led to a Backdoored Claude Code Extension",
-    "link": "https://cybersecuritynews.com/cursor-data-breach/",
-    "published": "Sat, 14 Nov 2026 09:09:31 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Cursor has traced its October security breach to an access key exposed by Fireworks AI. The attacker used that key to steal historical coding agent records, find more credentials, and eventually place backdoored Claude Code extensions in Cursor’s mar",
-    "created_at": "2026-11-14T09:31:11.335967+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172187",
     "title": "Microsoft Warns of Active Password Stealing Attack Exploiting the Microsoft 365 Service Disruption",
     "link": "https://cybersecuritynews.com/active-password-stealing-attack-microsoft-365/",
@@ -9115,5 +9106,23 @@
     "source": "BleepingComputer",
     "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month&#x27;s Windows 11 KB5135566 security update. [...]",
     "created_at": "2026-12-14T09:01:43.540982+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182900",
+    "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
+    "link": "https://cybersecuritynews.com/microsoft-iis-flaw/",
+    "published": "Mon, 14 Dec 2026 09:06:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers exploited a critical Microsoft Internet Information Services (IIS) vulnerability on at least 3,395 servers across about 3,066 organizations, according to a December 12 tally. The flaw, known as NemesIIS and tracked as CVE-2026-142748, lets at",
+    "created_at": "2026-12-14T09:31:06.802608+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182973",
+    "title": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack",
+    "link": "https://cybersecuritynews.com/russian-fsb-cyberattack/",
+    "published": "Mon, 14 Dec 2026 09:27:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The UK government says it is “almost certain” that hackers from Russia’s Federal Security Service (FSB) carried out a cyberattack on Britain’s energy sector in June 2026. Prime Minister Andy Burnham named FSB Center 16, a unit of Russia’s domestic in",
+    "created_at": "2026-12-14T09:31:12.863406+00:00"
   }
 ]
