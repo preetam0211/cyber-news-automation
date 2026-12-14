@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "title": "Cursor confirms security breach led to malicious Claude Code extension",
-    "link": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "published": "Sat, 14 Nov 2026 12:27:25 -0500",
-    "source": "BleepingComputer",
-    "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-    "created_at": "2026-11-14T17:31:06.144584+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
     "title": "Stolen Fireworks AI Key Led to Cursor Data Breach and Trojanized Claude Code Extension",
     "link": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
@@ -9295,5 +9286,41 @@
     "source": "CybersecurityNews",
     "summary": "Authorities arrested a suspected hosting provider in Romania and seized or disrupted more than 300 servers and domains used by the Akira ransomware group during a global operation on December 9, 2026. Europol and Eurojust announced the results on Dec",
     "created_at": "2026-12-14T17:01:38.282874+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "published": "Mon, 14 Dec 2026 21:07:39 +0530",
+    "source": "The Hacker News",
+    "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn&#x27;t have helped much.\n\nAttackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private d",
+    "created_at": "2026-12-14T17:31:26.349181+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "published": "Mon, 14 Dec 2026 22:22:05 +0530",
+    "source": "The Hacker News",
+    "summary": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\n\nThe effort, c",
+    "created_at": "2026-12-14T17:31:28.326499+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "published": "Mon, 14 Dec 2026 22:31:55 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users&#x27; inboxes.\n\n",
+    "created_at": "2026-12-14T17:31:35.759221+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183462",
+    "title": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
+    "link": "https://cybersecuritynews.com/ai-cyberattack-warning/",
+    "published": "Mon, 14 Dec 2026 17:07:11 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are using AI-powered security testing tools to steal large volumes of data and move on before investigators can fully trace the systems behind the attacks. In a December 14 report, Japan’s JPCERT/CC said some attack servers appeared to go ina",
+    "created_at": "2026-12-14T17:31:55.841094+00:00"
   }
 ]
