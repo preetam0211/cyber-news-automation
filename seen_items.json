@@ -9349,5 +9349,14 @@
     "source": "CybersecurityNews",
     "summary": "A Chinese cyber espionage group known as StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after deadly flooding in Nepal and Tibet. The messages asked recipients to help verify who had died or was st",
     "created_at": "2026-12-14T19:31:19.504481+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "published": "Mon, 14 Dec 2026 14:32:22 -0500",
+    "source": "BleepingComputer",
+    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+    "created_at": "2026-12-14T20:01:13.777231+00:00"
   }
 ]
