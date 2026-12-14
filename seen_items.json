@@ -9241,5 +9241,14 @@
     "source": "The Hacker News",
     "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa&#x27;s Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International&#x27;s Security Lab and the investigative newsroom Lighthouse Re",
     "created_at": "2026-12-14T14:02:05.632398+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "published": "Mon, 14 Dec 2026 09:04:56 -0500",
+    "source": "BleepingComputer",
+    "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+    "created_at": "2026-12-14T14:31:20.626965+00:00"
   }
 ]
