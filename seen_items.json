@@ -9322,5 +9322,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers are using AI-powered security testing tools to steal large volumes of data and move on before investigators can fully trace the systems behind the attacks. In a December 14 report, Japan’s JPCERT/CC said some attack servers appeared to go ina",
     "created_at": "2026-12-14T17:31:55.841094+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183486",
+    "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+    "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+    "published": "Mon, 14 Dec 2026 17:35:28 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers using an AI-powered hacking tool have broken into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office, by exploiting a critical flaw in Microsoft’s web server software. The w",
+    "created_at": "2026-12-14T18:01:12.567334+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183485",
+    "title": "Hackers Use Fake Ukrainian Dating App to Steal Android Photos and Hijack Windows PCs",
+    "link": "https://cybersecuritynews.com/fake-ukrainian-dating-app/",
+    "published": "Mon, 14 Dec 2026 17:57:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake Ukrainian dating and modelling service called “Ukrainian Queens” hides two different threats behind the same website. On Android, the app carries CamelSpy, spyware that can upload photos, contacts, and call records after users grant access. On",
+    "created_at": "2026-12-14T18:01:23.365035+00:00"
   }
 ]
