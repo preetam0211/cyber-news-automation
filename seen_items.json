@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172187",
-    "title": "Microsoft Warns of Active Password Stealing Attack Exploiting the Microsoft 365 Service Disruption",
-    "link": "https://cybersecuritynews.com/active-password-stealing-attack-microsoft-365/",
-    "published": "Sat, 14 Nov 2026 10:57:32 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has warned of an active phishing campaign using the November 12 Microsoft 365 service disruption to lure users into opening fake email recovery links. The messages copy Microsoft service health notices and cite the real Exchange Online inci",
-    "created_at": "2026-11-14T11:01:09.124632+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172190",
     "title": "FBI Reveals How Hackers Use ARTEX AI Agents to Gain Privileged Access in Under Three Hours",
     "link": "https://cybersecuritynews.com/fbi-reveals-hackers-artex-ai-usage/",
@@ -9151,5 +9142,23 @@
     "source": "The Hacker News",
     "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS",
     "created_at": "2026-12-14T10:31:24.115725+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "published": "Mon, 14 Dec 2026 05:40:07 -0500",
+    "source": "BleepingComputer",
+    "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+    "created_at": "2026-12-14T11:01:13.160632+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182904",
+    "title": "New iPhone Zero-Day Lets Malicious Apps Access Private Data From Other Apps",
+    "link": "https://cybersecuritynews.com/new-iphone-zero-day/",
+    "published": "Mon, 14 Dec 2026 10:42:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A newly disclosed iPhone zero-day called Hotd0g affects iOS 15.0 through iOS 27.3 RC, allowing malicious apps to read and modify files normally protected from other apps, according to security researcher Simon Münch (lostfnm). As of December 14, no A",
+    "created_at": "2026-12-14T11:01:25.191751+00:00"
   }
 ]
