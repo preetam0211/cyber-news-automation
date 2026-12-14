@@ -9007,5 +9007,23 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft is restoring Azure Storage after a multi-region outage made some storage resources unavailable and caused customer requests to fail. The company identified the issue at about 17:30 UTC on December 13, 2026. In its Azure status update at 01:",
     "created_at": "2026-12-14T03:31:12.999278+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182847",
+    "title": "Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours",
+    "link": "https://cybersecuritynews.com/nemesiis-exploit/",
+    "published": "Mon, 14 Dec 2026 04:36:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Chinese-speaking threat actor gained access to 81 servers run by U.S. government bodies in less than 13 hours, according to research published by Infrawatch. The actor exploited NemesIIS, a critical vulnerability affecting Microsoft IIS servers tha",
+    "created_at": "2026-12-14T05:01:15.728621+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182859",
+    "title": "Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management",
+    "link": "https://cybersecuritynews.com/origin-energy1bill-cyberattack/",
+    "published": "Mon, 14 Dec 2026 05:00:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Australian energy provider Origin Energy said on Monday, December 14, that it was investigating a cyberattack at 1Bill, its wholly owned household bill management and utility connection business. Origin identified unauthorized access to 1Bill’s custo",
+    "created_at": "2026-12-14T05:01:27.068442+00:00"
   }
 ]
