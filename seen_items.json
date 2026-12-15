@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172101",
-    "title": "Researchers Find Six 0-Days Allowing Unauthorized Takeover of Supermarket Refrigeration Systems",
-    "link": "https://cybersecuritynews.com/supermarket-refrigeration-systems-0-day/",
-    "published": "Sun, 15 Nov 2026 15:23:22 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Six pre-authentication remote code execution flaws were found in the Danfoss AK-SM800A supermarket fridge controller, allowing remote takeover in about an hour, according to Midnight Blue researcher Carlo Meijer. The flaws are stack-based buffer over",
-    "created_at": "2026-11-15T16:01:11.897412+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
     "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
@@ -9610,5 +9601,32 @@
     "source": "CybersecurityNews",
     "summary": "North Korea-linked hackers are spreading OtterCandy, a tool that steals credentials and gives attackers remote access, through fake coding assignments and deceptive website prompts. In the recruitment campaign, developers did not have to build the pr",
     "created_at": "2026-12-15T15:31:24.541345+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183985",
+    "title": "Trend Micro Confirms Partner Portal Password Leak After Microsoft IIS NemesIIS Attack",
+    "link": "https://cybersecuritynews.com/trend-micro-data-breach/",
+    "published": "Tue, 15 Dec 2026 15:38:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Trend Micro disclosed on December 15 that an attack exploiting NemesIIS, a critical vulnerability affecting Microsoft Internet Information Services (IIS) servers running classic ASP.NET, exposed partner portal data belonging to some customers. The co",
+    "created_at": "2026-12-15T16:01:14.623839+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183980",
+    "title": "Oracle VirtualBox 7.2.24 Released With Fix for Security Issues",
+    "link": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
+    "published": "Tue, 15 Dec 2026 15:58:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Oracle released VirtualBox 7.2.24 on December 15, 2026, as a maintenance update for its desktop virtualization software. The release notes list one change: “Security-related fixes.” Oracle’s official download archive contains the new build and its ma",
+    "created_at": "2026-12-15T16:01:28.266234+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "published": "Tue, 15 Dec 2026 11:00:30 -0500",
+    "source": "BleepingComputer",
+    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+    "created_at": "2026-12-15T16:01:31.348843+00:00"
   }
 ]
