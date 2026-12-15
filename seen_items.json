@@ -9529,5 +9529,32 @@
     "source": "The Hacker News",
     "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit",
     "created_at": "2026-12-15T12:31:12.326243+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "published": "Tue, 15 Dec 2026 18:05:00 +0530",
+    "source": "The Hacker News",
+    "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an un",
+    "created_at": "2026-12-15T13:31:10.247808+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "published": "Tue, 15 Dec 2026 18:10:00 +0530",
+    "source": "The Hacker News",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened aft",
+    "created_at": "2026-12-15T13:31:17.376794+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183938",
+    "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+    "link": "https://cybersecuritynews.com/metlife-data-breach/",
+    "published": "Tue, 15 Dec 2026 13:27:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day. MetLife said the port",
+    "created_at": "2026-12-15T13:31:28.761326+00:00"
   }
 ]
