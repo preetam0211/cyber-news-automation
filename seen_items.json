@@ -9574,5 +9574,32 @@
     "source": "CybersecurityNews",
     "summary": "Kaspersky has put a machine learning system into use to spot hackers moving between company computers with compromised accounts. The system looks for changes in where an account signs in rather than waiting for a known malicious file to appear. In on",
     "created_at": "2026-12-15T14:31:21.043297+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "published": "Tue, 15 Dec 2026 19:57:17 +0530",
+    "source": "The Hacker News",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features t",
+    "created_at": "2026-12-15T15:01:16.780109+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183784",
+    "title": "New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild",
+    "link": "https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/",
+    "published": "Tue, 15 Dec 2026 14:36:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to ",
+    "created_at": "2026-12-15T15:01:23.482168+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183951",
+    "title": "Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability",
+    "link": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
+    "published": "Tue, 15 Dec 2026 14:57:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Threat intelligence firm Defused Cyber says it observed active exploitation of CVE-2026-141110, a critical Citrix NetScaler Service Virtual Machine (SVM) vulnerability that lets attackers bypass login checks. The firm reported six hours of activity f",
+    "created_at": "2026-12-15T15:02:00.945377+00:00"
   }
 ]
