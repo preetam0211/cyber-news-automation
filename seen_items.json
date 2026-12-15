@@ -9394,5 +9394,32 @@
     "source": "CybersecurityNews",
     "summary": "A phishing campaign that began in October 2026 used Microsoft 365 to impersonate 101 brands, including GitHub, Cisco, Accenture, and Hilton. The messages did not rely on misspelled domains or misleading display names. They appeared to come from the b",
     "created_at": "2026-12-15T04:01:13.565679+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=182894",
+    "title": "10 Leading Microsoft Sentinel Alternatives for 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings/",
+    "published": "Tue, 15 Dec 2026 07:01:26 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft Sentinel is an excellent cloud-native platform, but it is not for everyone. Teams shop for alternatives because they are not standardized on Microsoft, because consumption pricing grows uncomfortably with their data, because they want a bes",
+    "created_at": "2026-12-15T07:31:20.738044+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183071",
+    "title": "10 SOAR Tools Compared on Pricing and Value in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/10-soar-tools-compared-on-pricing-and-value-in-2027-power-rankings/",
+    "published": "Tue, 15 Dec 2026 07:05:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "SOAR pricing is notoriously opaque. Vendors charge by action volume, by number of users, by connected integrations, by playbook runs, or by flat subscription and the “right” model depends entirely on how you intend to use it. A platform that looks ch",
+    "created_at": "2026-12-15T07:31:26.709821+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "published": "Tue, 15 Dec 2026 02:29:12 -0500",
+    "source": "BleepingComputer",
+    "summary": "US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+    "created_at": "2026-12-15T07:31:39.612194+00:00"
   }
 ]
