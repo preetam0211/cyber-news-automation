@@ -9700,5 +9700,14 @@
     "source": "BleepingComputer",
     "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
     "created_at": "2026-12-15T20:01:13.556116+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "published": "Tue, 15 Dec 2026 15:53:52 -0500",
+    "source": "BleepingComputer",
+    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+    "created_at": "2026-12-15T21:01:15.036704+00:00"
   }
 ]
