@@ -9430,5 +9430,14 @@
     "source": "CybersecurityNews",
     "summary": "Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026, fixing more than 100 security flaws across iPhones and iPads. The Apple security advisory describes bugs that could let an app read sensitive data, record keystrokes in other apps, or gain",
     "created_at": "2026-12-15T08:01:14.311522+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183559",
+    "title": "AI Hackers Hijack Software Updates to Spread Password-Stealing Malware Across 1,000+ Devices",
+    "link": "https://cybersecuritynews.com/ai-hackers-hijack-software-updates/",
+    "published": "Tue, 15 Dec 2026 08:21:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool from German manufacturer DEUTZ AG, to spread password-stealing malware to more than 1,000 Windows devices across hundreds of enterprises. The campaign turned a",
+    "created_at": "2026-12-15T08:31:18.602432+00:00"
   }
 ]
