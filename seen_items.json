@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-    "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-    "published": "Sun, 15 Nov 2026 13:29:53 -0500",
-    "source": "BleepingComputer",
-    "summary": "The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer en",
-    "created_at": "2026-11-15T18:31:05.344565+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172206",
     "title": "Claude Cracks 32-Year-Old Jeep ECU Using a $3 Arduino and Reverse Engineers Its Engine Computer",
     "link": "https://cybersecuritynews.com/claude-cracks-32-year-old-jeep-ecu/",
@@ -9655,5 +9646,41 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the &quot;bex-co/bex&quot; repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository &quot;plant credential-har",
     "created_at": "2026-12-15T17:31:24.790716+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183998",
+    "title": "Apple iOS 27.3 Reintroduces a Flaw in iCloud Private Relay that Exposes iPhone Users’ Real IP Addresses",
+    "link": "https://cybersecuritynews.com/ios-27-3-private-relay-flaw/",
+    "published": "Tue, 15 Dec 2026 16:53:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Apple’s iOS 27.3 update has brought back an iCloud Private Relay issue that can expose an iPhone user’s public IP address to a website, according to privacy researchers at Mysk. The researchers found that Safari could open a WebTransport connection o",
+    "created_at": "2026-12-15T18:31:08.704913+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184051",
+    "title": "Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers",
+    "link": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
+    "published": "Tue, 15 Dec 2026 17:02:46 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hardware wallet maker Trezor says a data breach at shipping partner Skladon exposed personal information tied to 114,133 customers across two datasets disclosed in December. The records included names, phone numbers, delivery addresses, email address",
+    "created_at": "2026-12-15T18:31:27.410305+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183969",
+    "title": "Hackers Create 171 Fake GitHub Repositories to Spread ClickFix Password-Stealing Malware",
+    "link": "https://cybersecuritynews.com/171-fake-github-repositories/",
+    "published": "Tue, 15 Dec 2026 17:44:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers created 171 fake GitHub repositories advertising game cheats, Roblox scripting tools, cracked software, and portable AI apps to spread a Windows password stealer. The repositories did not contain the software they promised. Instead, their dow",
+    "created_at": "2026-12-15T18:31:58.681814+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184011",
+    "title": "19 Rogue Firefox Add-ons Masquerade as Bank Support Tools to Steal Logins",
+    "link": "https://cybersecuritynews.com/firefox-add-ons/",
+    "published": "Tue, 15 Dec 2026 18:21:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Nineteen malicious Firefox add-ons targeted Banco do Brasil’s corporate banking customers by posing as tools for diagnosing login problems. The extensions appeared on Mozilla’s official Firefox Add-ons marketplace, where ordinary names and bank-like ",
+    "created_at": "2026-12-15T18:32:06.019614+00:00"
   }
 ]
