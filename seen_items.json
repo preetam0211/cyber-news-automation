@@ -9682,5 +9682,14 @@
     "source": "CybersecurityNews",
     "summary": "Nineteen malicious Firefox add-ons targeted Banco do Brasil’s corporate banking customers by posing as tools for diagnosing login problems. The extensions appeared on Mozilla’s official Firefox Add-ons marketplace, where ordinary names and bank-like ",
     "created_at": "2026-12-15T18:32:06.019614+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184069",
+    "title": "Exposed 122GB ARTEX Backup Reveals Hidden AI Hacking Campaign Targeting Digital Asset",
+    "link": "https://cybersecuritynews.com/exposed-122gb-artex-backup/",
+    "published": "Tue, 15 Dec 2026 18:31:53 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An exposed directory held a 122GB backup of a customized ARTEX installation that investigators linked to the theft of gift card codes and unauthorized access to paid AI models. The compressed archive preserved more than the software: it contained tas",
+    "created_at": "2026-12-15T19:31:28.498932+00:00"
   }
 ]
