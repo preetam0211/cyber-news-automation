@@ -9376,5 +9376,14 @@
     "source": "BleepingComputer",
     "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
     "created_at": "2026-12-14T22:01:17.822840+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183367",
+    "title": "Microsoft Warns Some Windows 11 Systems Fail to Install Updates With Error 0x800f081f",
+    "link": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/",
+    "published": "Tue, 15 Dec 2026 03:08:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has confirmed that some Windows 11 PCs fail to install the December 2026 security update, even after it downloads successfully. The installation can reach 99% before stopping with error 0x800f081f. Microsoft added the issue to its KB5135566",
+    "created_at": "2026-12-15T03:31:14.541853+00:00"
   }
 ]
