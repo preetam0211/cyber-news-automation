@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-    "title": "Stolen Fireworks AI Key Led to Cursor Data Breach and Trojanized Claude Code Extension",
-    "link": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-    "published": "Sun, 15 Nov 2026 13:52:04 +0530",
-    "source": "The Hacker News",
-    "summary": "The compromise of Anthropic&#x27;s official Claude Code extension on Cursor&#x27;s extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI.\n\n&quot;An attacker obtained an acce",
-    "created_at": "2026-11-15T09:31:08.489619+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
     "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
     "link": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
@@ -9466,5 +9457,59 @@
     "source": "BleepingComputer",
     "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
     "created_at": "2026-12-15T09:01:44.331730+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "published": "Tue, 15 Dec 2026 14:16:42 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that&#x27;s designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diag",
+    "created_at": "2026-12-15T10:01:11.844015+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183533",
+    "title": "Critical ModSecurity Vulnerabilities Let Hackers Leak Server Secrets and Crash Apache Servers",
+    "link": "https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/",
+    "published": "Tue, 15 Dec 2026 09:14:46 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security updates for ModSecurity were released on December 14, 2026, after researchers discovered vulnerabilities that could expose server secrets or crash Apache worker processes without requiring a login. The most serious flaw, rated 9.1 out of 10,",
+    "created_at": "2026-12-15T10:01:23.423937+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183526",
+    "title": "Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs",
+    "link": "https://cybersecuritynews.com/mailbird-installers-compromised/",
+    "published": "Tue, 15 Dec 2026 09:15:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users",
+    "created_at": "2026-12-15T10:01:29.575195+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183544",
+    "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
+    "link": "https://cybersecuritynews.com/aws-ai-application-flaws/",
+    "published": "Tue, 15 Dec 2026 09:17:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unautho",
+    "created_at": "2026-12-15T10:01:39.708773+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "published": "Tue, 15 Dec 2026 14:57:30 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also kno",
+    "created_at": "2026-12-15T10:01:45.614431+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "published": "Tue, 15 Dec 2026 04:54:27 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+    "created_at": "2026-12-15T10:01:56.344689+00:00"
   }
 ]
