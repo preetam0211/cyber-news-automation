@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-    "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
-    "link": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-    "published": "Sun, 15 Nov 2026 16:57:31 +0530",
-    "source": "The Hacker News",
-    "summary": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users&#x27; phone galleries for them to post.\n\nThe Garante, Italy&#x27;s data protection authority, found that the feature was ena",
-    "created_at": "2026-11-15T12:01:13.094823+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
     "title": "TSMC employee data breach linked to cloud provider",
     "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
@@ -9520,5 +9511,14 @@
     "source": "BleepingComputer",
     "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
     "created_at": "2026-12-15T11:31:15.277922+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183602",
+    "title": "Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds",
+    "link": "https://cybersecuritynews.com/hostile-harbor-phishing-kit/",
+    "published": "Tue, 15 Dec 2026 11:44:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishi",
+    "created_at": "2026-12-15T12:01:16.440167+00:00"
   }
 ]
