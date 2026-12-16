@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
-    "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
-    "published": "Mon, 16 Nov 2026 14:57:13 -0500",
-    "source": "BleepingComputer",
-    "summary": "Hackers who breached the cloud environment of network and email security company Barracuda earlier this month used a stolen cloud access key and the ARTEX AI penetration testing framework. [...]",
-    "created_at": "2026-11-16T20:01:15.603843+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
     "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
     "link": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
@@ -9709,5 +9700,23 @@
     "source": "BleepingComputer",
     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
     "created_at": "2026-12-16T19:31:16.836315+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or cr",
+    "created_at": "2026-12-16T20:01:19.692783+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+    "source": "The Hacker News",
+    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe fla",
+    "created_at": "2026-12-16T20:01:34.256777+00:00"
   }
 ]
