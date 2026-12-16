@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172274",
-    "title": "Claude Gets VirusTotal Threat Intelligence Capabilities for AI-Assisted Malware and URL Analysis",
-    "link": "https://cybersecuritynews.com/claude-gets-virustotal-threat-intelligence/",
-    "published": "Mon, 16 Nov 2026 12:02:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Claude users can connect VirusTotal threat intelligence to their investigations, bringing file, URL, domain, and IP reports into an AI workflow. The connection lets analysts review detection findings, analysis dates, coverage, and source links withou",
-    "created_at": "2026-11-16T12:31:26.206813+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
     "title": "Microsoft: Windows Server 2016 reaches end of support in 60 days",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
@@ -9763,5 +9754,14 @@
     "source": "CybersecurityNews",
     "summary": "The Apache Software Foundation disclosed a set of Apache Tomcat vulnerabilities on December 15, 2026, that could let attackers bypass WebDAV access rules, expose sensitive files, or disrupt Java web applications. The flaws affect Tomcat 11.0, 10.1, a",
     "created_at": "2026-12-16T12:31:22.185422+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184247",
+    "title": "Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data",
+    "link": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
+    "published": "Wed, 16 Dec 2026 12:36:14 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers deployed a new data-wiping tool called RandReaper across multiple computers at an Israeli construction and device manufacturer in late March 2026. Written in Rust, the malware was designed to overwrite storage before Windows starts, leaving a",
+    "created_at": "2026-12-16T13:01:06.153681+00:00"
   }
 ]
