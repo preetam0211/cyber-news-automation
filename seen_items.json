@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
-    "title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
-    "link": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
-    "published": "Mon, 16 Nov 2026 12:23:34 +0530",
-    "source": "The Hacker News",
-    "summary": "An investigation into suspicious activity within a Russian software developer&#x27;s network has uncovered a months-long compromise of its development infrastructure and a software code-signing server.\n\nThe activity, documented by Kaspersky&#x27;s IC",
-    "created_at": "2026-11-16T08:01:29.889641+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-    "title": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys",
-    "link": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-    "published": "Mon, 16 Nov 2026 13:04:21 +0530",
-    "source": "The Hacker News",
-    "summary": "Attackers&#x27; AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents&#x27; own records.\n\nThe records, which Amazon&#x27;s threat",
-    "created_at": "2026-11-16T08:01:41.546675+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/",
-    "title": "Microsoft pushes Windows emergency updates to fix activation failures",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/",
-    "published": "Mon, 16 Nov 2026 03:26:52 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has released emergency out-of-band updates to fix Windows activation and licensing failures caused by this month&#x27;s security updates. [...]",
-    "created_at": "2026-11-16T08:31:18.169475+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172239",
     "title": "Microsoft Reveals How a Hidden Windows Bug Took Down Microsoft 365 Services Worldwide",
     "link": "https://cybersecuritynews.com/microsoft-outage-incident-report/",
@@ -9718,5 +9691,41 @@
     "source": "CybersecurityNews",
     "summary": "Oracle has patched a critical Oracle Database flaw that can let a remote attacker run operating system commands without a database username or password. Researchers at Xint named the flaw Oracle24Shell after tracing it to Oracle Database 9.2.0.1, rel",
     "created_at": "2026-12-16T08:01:22.315508+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "published": "Wed, 16 Dec 2026 12:44:09 +0530",
+    "source": "The Hacker News",
+    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccordin",
+    "created_at": "2026-12-16T08:31:21.201666+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184140",
+    "title": "Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online",
+    "link": "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/",
+    "published": "Wed, 16 Dec 2026 08:04:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical flaw in Fortinet’s FortiWeb web application firewall can let remote attackers bypass the login screen and run requests as an administrator without credentials. Fortinet disclosed CVE-2026-142383 on December 9, 2026, and gave it a severity ",
+    "created_at": "2026-12-16T08:31:29.841941+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184155",
+    "title": "Critical GitLab Exiftool Flaw Lets Malicious Images Trigger Code Execution on Servers",
+    "link": "https://cybersecuritynews.com/gitlab-exiftool-flaw/",
+    "published": "Wed, 16 Dec 2026 08:20:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "GitLab released emergency security updates on December 15, 2026, to fix a critical flaw that could let attackers run code on vulnerable servers when GitLab processes a malicious image. The flaw, tracked as CVE-2026-151084, affects both GitLab Communi",
+    "created_at": "2026-12-16T08:31:48.387383+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "published": "Wed, 16 Dec 2026 03:29:14 -0500",
+    "source": "BleepingComputer",
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "created_at": "2026-12-16T08:32:00.599043+00:00"
   }
 ]
