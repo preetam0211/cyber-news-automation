@@ -9745,5 +9745,68 @@
     "source": "CybersecurityNews",
     "summary": "Hackers targeting Ukrainian government and defense organizations hid a remote access implant inside a Microsoft-signed Windows library. The campaign, active since at least September 2026, used Ukrainian-language phishing emails and official-looking p",
     "created_at": "2026-12-16T10:02:06.740125+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183196",
+    "title": "10 Leading SOAR Tools for Indian Businesses in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/10-leading-soar-tools-for-indian-businesses-in-2027-power-rankings/",
+    "published": "Wed, 16 Dec 2026 10:07:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Indian businesses adopting SOAR are doing so under a specific set of pressures. CERT-In’s incident-reporting timelines demand fast, documented response; the DPDP Act shapes how data is handled and where it lives; and the realities of local support, r",
+    "created_at": "2026-12-16T10:31:14.952246+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184251",
+    "title": "GPT-6.3 Astra Can Guess Your Phone PIN From a Video Without Seeing the Screen",
+    "link": "https://cybersecuritynews.com/gpt-6-3-astra-guess-your-phone-pin/",
+    "published": "Wed, 16 Dec 2026 10:10:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "GPT-6.3 Astra, OpenAI’s newest AI model, can reportedly work out a phone PIN by watching a video of someone typing it, even when the screen is never visible. In a small test, it found the correct code in four out of five clips within 10 guesses. The ",
+    "created_at": "2026-12-16T10:31:22.139641+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183588",
+    "title": "Firewall Solutions for Small Businesses: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/firewall-solutions-for-small-businesses-2027/",
+    "published": "Wed, 16 Dec 2026 10:14:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The firewall remains the first line of defense for a small business, but the modern next-generation firewall (NGFW) is far more than a packet filter. It inspects encrypted traffic, blocks intrusions, filters web and application use, and increasingly ",
+    "created_at": "2026-12-16T10:31:33.270883+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184014",
+    "title": "Reading 2026 Threat Reports? Here’s What to Look for Beyond the Rankings",
+    "link": "https://cybersecuritynews.com/reading-2026-threat-reports-heres-what-to-look-for-beyond-the-rankings/",
+    "published": "Wed, 16 Dec 2026 10:16:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The end of the year is a good time for SOC analysts to take a step back from daily investigations and look at the bigger picture. Annual threat reports offer an opportunity to revisit familiar threats, discover emerging ones, and understand how the t",
+    "created_at": "2026-12-16T10:31:47.417866+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183672",
+    "title": "Firewall Solutions for Enterprises: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/firewall-solutions-for-enterprises-10-leading-options-in-2027/",
+    "published": "Wed, 16 Dec 2026 10:18:33 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Enterprise firewalls carry a heavier burden than any other network control. They must inspect vast volumes of traffic at line rate, enforce granular policy across data centers, branches, and cloud, decrypt and examine encrypted flows without cripplin",
+    "created_at": "2026-12-16T10:31:54.276476+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183760",
+    "title": "Firewall Solutions for Startups: 10 Leading Options in 2027",
+    "link": "https://cybersecuritynews.com/firewall-solutions-for-startups-2027/",
+    "published": "Wed, 16 Dec 2026 10:22:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Startups often treat the firewall as an afterthought until a security questionnaire from an enterprise customer, or a SOC 2 audit, forces the issue. The reality is that a startup needs network protection that is cheap to start, trivial to manage with",
+    "created_at": "2026-12-16T10:31:59.018215+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183842",
+    "title": "10 Leading Firewall Solutions for Healthcare in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
+    "published": "Wed, 16 Dec 2026 10:24:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Healthcare networks are uniquely hard to defend at the perimeter. They mix clinical systems, legacy medical devices that cannot be patched, IoT sensors, and sprawling campus and remote-care networks all carrying data that HIPAA protects and attackers",
+    "created_at": "2026-12-16T10:32:05.549465+00:00"
   }
 ]
