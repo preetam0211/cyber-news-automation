@@ -1,50 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=171832",
-    "title": "Top 10 Best Cloud Vulnerability Management Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-cloud-vulnerability-management/",
-    "published": "Mon, 16 Nov 2026 06:55:22 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Cloud vulnerability management rewrote the category’s physics: agentless snapshot scanning covers an estate in hours, and the question stopped being “what’s vulnerable” everything is and became “what’s reachable, exploitable, and attached to somethin",
-    "created_at": "2026-11-16T07:34:21.784348+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171839",
-    "title": "Top 10 Best Risk-Based Vulnerability Management Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-rbvm-tools/",
-    "published": "Mon, 16 Nov 2026 07:03:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Risk-based vulnerability management exists because severity lies: most CVSS criticals are never exploited, and the handful that matter hide among thousands that don’t. RBVM re-ranks by exploitation evidence, asset criticality, and reachability and th",
-    "created_at": "2026-11-16T07:34:28.167125+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171901",
-    "title": "Top 10 Best Continuous Threat Exposure Management (CTEM) Platforms in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-ctem-platforms/",
-    "published": "Mon, 16 Nov 2026 07:08:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CTEM is a five-stage operating rhythm scope, discover, prioritize, validate, mobilize and no single product runs it all, whatever the datasheets imply. The honest buying question is which stages each platform genuinely covers, with validation (the st",
-    "created_at": "2026-11-16T07:34:38.200320+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171921",
-    "title": "Top 10 Best Attack Surface Management (ASM/EASM) Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-attack-surface-management/",
-    "published": "Mon, 16 Nov 2026 07:13:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "External attack surface management answers the question attackers answer daily and most defenders never have: what of yours is actually reachable from the internet right now? The 2026 field divides into continuous-discovery engines, suite-integrated ",
-    "created_at": "2026-11-16T07:34:44.211455+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=171951",
-    "title": "Top 10 Best Cyber Asset Attack Surface Management (CAASM) Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-caasm-tools/",
-    "published": "Mon, 16 Nov 2026 07:19:56 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CAASM exists because every security tool keeps its own asset list and they all disagree: the same laptop under three names, the server EDR sees but the scanner doesn’t, the cloud workload nobody’s CMDB ever met. These platforms aggregate asset truth ",
-    "created_at": "2026-11-16T07:34:48.911420+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
     "title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
     "link": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
@@ -9745,5 +9700,23 @@
     "source": "BleepingComputer",
     "summary": "MetLife, one of the world&#x27;s largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
     "created_at": "2026-12-16T07:31:50.806360+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184171",
+    "title": "Fake CAPTCHA Tricks Windows Users Into Installing Malware That Steals Browser Passwords and Cookies",
+    "link": "https://cybersecuritynews.com/fake-captcha-tricks-windows/",
+    "published": "Wed, 16 Dec 2026 07:34:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake CAPTCHA on a compromised law firm website tricked a Windows user into running a command that installed SnappyClient malware. In the observed case, saved browser logins and cookies began leaving the network just two minutes and 19 seconds after",
+    "created_at": "2026-12-16T08:01:12.845230+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184163",
+    "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Code Without Logging In",
+    "link": "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/",
+    "published": "Wed, 16 Dec 2026 07:55:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Oracle has patched a critical Oracle Database flaw that can let a remote attacker run operating system commands without a database username or password. Researchers at Xint named the flaw Oracle24Shell after tracing it to Oracle Database 9.2.0.1, rel",
+    "created_at": "2026-12-16T08:01:22.315508+00:00"
   }
 ]
