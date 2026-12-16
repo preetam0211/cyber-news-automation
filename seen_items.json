@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172215",
-    "title": "NoisyTCP: 11-Year-Old Linux Kernel Flaw Lets Unauthenticated Attackers Crash Servers Remotely",
-    "link": "https://cybersecuritynews.com/noisytcp-linux-kernel-vulnerability/",
-    "published": "Mon, 16 Nov 2026 05:26:51 +0000",
-    "source": "CybersecurityNews",
-    "summary": "NoisyTCP is an 11-year-old Linux kernel bug. It lets a remote attacker crash a server without logging in. The flaw is tracked as CVE-2026-99288. Hyunwoo Kim (@v4bel) reported and patched it, and he released the NoisyTCP advisory on GitHub after the L",
-    "created_at": "2026-11-16T05:31:17.226393+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=171832",
     "title": "Top 10 Best Cloud Vulnerability Management Tools in 2026 [Ranked & Scored]",
     "link": "https://cybersecuritynews.com/best-cloud-vulnerability-management/",
@@ -9700,5 +9691,14 @@
     "source": "BleepingComputer",
     "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
     "created_at": "2026-12-16T05:31:03.332336+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184112",
+    "title": "Google Chrome 159 Security Update Covers 236 Vulnerabilities, Including 22 Critical Flaws",
+    "link": "https://cybersecuritynews.com/google-chrome-159-security-update/",
+    "published": "Wed, 16 Dec 2026 05:34:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google began rolling out a Chrome 159 security update on December 15, 2026, that fixes 236 vulnerabilities, including 22 rated critical. The desktop Stable release moves Windows and macOS to versions 159.0.8154.107 or 159.0.8154.108 and Linux to 159.",
+    "created_at": "2026-12-16T06:01:20.301931+00:00"
   }
 ]
