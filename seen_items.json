@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172262",
-    "title": "New OWASP Top 10 Exposes Hidden Security Weaknesses in Neocloud and AI Infrastructure",
-    "link": "https://cybersecuritynews.com/owasp-top-10-incubator/",
-    "published": "Mon, 16 Nov 2026 13:18:50 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new OWASP Incubator Project highlights an overlooked AI security gap: the servers, networks, and data centers supporting AI systems receive far less attention than models, apps, and agents. The OWASP Top 10 Neocloud and AI Data Center Security Risk",
-    "created_at": "2026-11-16T13:31:46.412544+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172272",
     "title": "Microsoft Releases Out-of-band Update to Address Windows Licensing and Activation Errors",
     "link": "https://cybersecuritynews.com/microsoft-windows-licensing-error/",
