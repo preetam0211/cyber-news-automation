@@ -9745,5 +9745,14 @@
     "source": "CybersecurityNews",
     "summary": "An espionage group known as Telemancon has targeted Russian defense suppliers with a Windows backdoor while running Android spyware and a website that posed as a volunteer aid hub for Russian soldiers. The campaign used real military procurement reco",
     "created_at": "2026-12-16T14:31:44.304120+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "published": "Wed, 16 Dec 2026 10:00:10 -0500",
+    "source": "BleepingComputer",
+    "summary": "As CISA&#x27;s Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardenin",
+    "created_at": "2026-12-16T15:01:09.883680+00:00"
   }
 ]
