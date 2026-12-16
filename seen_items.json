@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-    "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
-    "link": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-    "published": "Mon, 16 Nov 2026 18:57:20 +0530",
-    "source": "The Hacker News",
-    "summary": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren&#x27;t always doing their job.\n\nMeanwhile",
-    "created_at": "2026-11-16T18:01:13.117563+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
     "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
     "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
@@ -9709,5 +9700,14 @@
     "source": "The Hacker News",
     "summary": "Germany&#x27;s Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nTh",
     "created_at": "2026-12-16T17:31:26.165342+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184502",
+    "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
+    "link": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
+    "published": "Wed, 16 Dec 2026 17:40:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams enterin",
+    "created_at": "2026-12-16T18:01:13.966206+00:00"
   }
 ]
