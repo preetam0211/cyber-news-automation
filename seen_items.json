@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172272",
-    "title": "Microsoft Releases Out-of-band Update to Address Windows Licensing and Activation Errors",
-    "link": "https://cybersecuritynews.com/microsoft-windows-licensing-error/",
-    "published": "Mon, 16 Nov 2026 13:36:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft released an out-of-band Windows update on November 13, 2026, to fix licensing and activation errors affecting a limited number of enterprise devices. The issue appeared after the November 2026 Windows security update and mainly affects orga",
-    "created_at": "2026-11-16T14:01:18.344921+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
-    "title": "Google warns that fully-automated AI attacks are coming soon",
-    "link": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
-    "published": "Mon, 16 Nov 2026 09:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Threat actors are now relying on agentic workflows powered by AI-based offensive frameworks to automate vulnerability discovery and exploitation, accelerating attacks to machine speed. [...]",
-    "created_at": "2026-11-16T14:31:08.354049+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172294",
     "title": "Leaked Credentials Are an Enterprise Problem: GitGuardian Extends Its Good Samaritan Program to Security Teams",
     "link": "https://cybersecuritynews.com/leaked-credentials-are-an-enterprise-problem-gitguardian-extends-its-good-samaritan-program-to-security-teams/",
@@ -9745,5 +9727,23 @@
     "source": "CybersecurityNews",
     "summary": "Researchers bypassed conversational security guardrails in about 20 public-facing AI chatbots operated by major brands, prompting each tested system to stray from its intended role at least once. The seven-day study found that some bots would answer ",
     "created_at": "2026-12-16T13:31:36.358663+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "published": "Wed, 16 Dec 2026 18:24:08 +0530",
+    "source": "The Hacker News",
+    "summary": "An attacker used two Redis engineers&#x27; GitHub accounts on Monday to push secret-dumping workflows to nine of Redis&#x27;s code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis&#x27;s build syste",
+    "created_at": "2026-12-16T14:31:28.584200+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184387",
+    "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
+    "link": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
+    "published": "Wed, 16 Dec 2026 13:45:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An espionage group known as Telemancon has targeted Russian defense suppliers with a Windows backdoor while running Android spyware and a website that posed as a volunteer aid hub for Russian soldiers. The campaign used real military procurement reco",
+    "created_at": "2026-12-16T14:31:44.304120+00:00"
   }
 ]
