@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172222",
-    "title": "FBI Reveals How Hackers Hid Malware in Video Games to Steal $220,000 From Cryptocurrency Wallets",
-    "link": "https://cybersecuritynews.com/fbi-cryptocurrency-theft-warning/",
-    "published": "Mon, 16 Nov 2026 10:40:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The FBI has detailed an alleged cryptocurrency theft scheme in which hackers hid malware inside video games, infected about 8,000 users’ devices, and stole at least $220,000 from roughly 80 wallets. A criminal complaint accuses Zyaire Dontaevious Zam",
-    "created_at": "2026-11-16T11:01:22.949321+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172243",
-    "title": "Apple Fixes iOS Flaw That Let Sandboxed Apps Secretly Record Microphone Audio Without Permission",
-    "link": "https://cybersecuritynews.com/apple-fixes-ios-flaw/",
-    "published": "Mon, 16 Nov 2026 10:42:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Apple has patched a privacy bug in iOS, iPadOS, and macOS that let an app record microphone audio after the user said no. The flaw is tracked as CVE-2026-65339. On an earlier iOS 27 beta build, the orange microphone dot stayed off, and the system log",
-    "created_at": "2026-11-16T11:01:34.105944+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/",
-    "title": "Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs",
-    "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/",
-    "published": "Mon, 16 Nov 2026 06:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Anthropic recently rolled out Claude Mythos 5.2 to selected partners and Fable 5.2 to regular users, with improvements to coding and reasoning. But we also noticed some interesting cybersecurity changes. [...]",
-    "created_at": "2026-11-16T11:01:44.780188+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172250",
     "title": "BlackNevas Ransomware Wipes VMware ESXi Infrastructure and Backups Without Exploiting Any Flaws",
     "link": "https://cybersecuritynews.com/blacknevas-ransomware/",
