@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-    "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-    "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-    "published": "Mon, 16 Nov 2026 19:30:00 +0530",
-    "source": "The Hacker News",
-    "summary": "Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-s",
-    "created_at": "2026-11-16T18:01:19.073971+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=40791",
-    "title": "15 Best Patch Management Tools In 2027",
-    "link": "https://cybersecuritynews.com/patch-management-tools/",
-    "published": "Mon, 16 Nov 2026 17:40:12 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Patch management tools remain critical for IT security and operational efficiency in 2026, automating the discovery, testing, and deployment of software updates across diverse endpoints. Leading solutions NinjaOne, Automox, Kaseya VSA, ManageEngine P",
-    "created_at": "2026-11-16T18:01:23.783750+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
     "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
     "link": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
@@ -9709,5 +9691,14 @@
     "source": "CybersecurityNews",
     "summary": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams enterin",
     "created_at": "2026-12-16T18:01:13.966206+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+    "source": "BleepingComputer",
+    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database&#x27;s default configuration could allow attackers to execute commands with system privileges. [...]",
+    "created_at": "2026-12-16T18:31:04.152968+00:00"
   }
 ]
