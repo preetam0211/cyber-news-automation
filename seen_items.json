@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172298",
-    "title": "Google Reveals How Hackers Are Using AI Agents to Automate Real-World Cyberattacks",
-    "link": "https://cybersecuritynews.com/fully-automated-ai-attacks/",
-    "published": "Mon, 16 Nov 2026 15:36:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are no longer just asking AI chatbots for help. They now run AI agents that can scan, break in, and move through networks with very little human input. In its latest AI Threat Tracker, published on November 16, 2026, the Google Threat Intelli",
-    "created_at": "2026-11-16T17:01:09.357869+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172306",
     "title": "Cisco Talos Reveals How Hackers Use ARTEX, PentAGI, and HexStrike AI to Automate Cyberattacks",
     "link": "https://cybersecuritynews.com/hackers-use-artex/",
@@ -9736,5 +9727,23 @@
     "source": "BleepingComputer",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [.",
     "created_at": "2026-12-16T15:31:48.143165+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian or",
+    "created_at": "2026-12-16T17:01:08.623803+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+    "source": "BleepingComputer",
+    "summary": "A Rust-based UEFI wiper named &#x27;RandReaper&#x27; was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+    "created_at": "2026-12-16T17:01:13.229201+00:00"
   }
 ]
