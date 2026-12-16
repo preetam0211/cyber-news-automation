@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172294",
-    "title": "Leaked Credentials Are an Enterprise Problem: GitGuardian Extends Its Good Samaritan Program to Security Teams",
-    "link": "https://cybersecuritynews.com/leaked-credentials-are-an-enterprise-problem-gitguardian-extends-its-good-samaritan-program-to-security-teams/",
-    "published": "Mon, 16 Nov 2026 14:38:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "New York, USA, November 16th, 2026, CyberNewswire AI attribution has linked more than 3,913 high-impact leaks to 1,532 companies since spring; security experts handle critical disclosures to enterprise security teams. GitGuardian, the secrets securit",
-    "created_at": "2026-11-16T15:01:55.191881+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172276",
-    "title": "Mustang Panda-Linked Hackers Deploy LOTUSLITE V2 Through Malicious Zoho WorkDrive Downloads",
-    "link": "https://cybersecuritynews.com/mustang-panda-linked-hackers/",
-    "published": "Mon, 16 Nov 2026 14:48:31 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers linked to Mustang Panda are distributing LOTUSLITE V2 through public Zoho WorkDrive downloads, using an Indo-Pacific assessment lure to draw victims into running malware. The campaign, focused on Thailand, combines a trusted PDFgear executabl",
-    "created_at": "2026-11-16T15:02:23.793017+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
-    "title": "7 Tips For Complying with CJIS Password and MFA Requirements",
-    "link": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
-    "published": "Mon, 16 Nov 2026 10:01:11 -0500",
-    "source": "BleepingComputer",
-    "summary": "The FBI&#x27;s latest CJIS Security Policy requires law enforcement agencies to strengthen password protections and enforce MFA across privileged and non-privileged accounts. Specops Software outlines seven practical steps to meet these requirements,",
-    "created_at": "2026-11-16T15:31:13.401354+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/",
     "title": "Fandango says hackers stole payment card details from checkout pages",
     "link": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/",
@@ -9754,5 +9727,23 @@
     "source": "BleepingComputer",
     "summary": "As CISA&#x27;s Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardenin",
     "created_at": "2026-12-16T15:01:09.883680+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184471",
+    "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
+    "link": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
+    "published": "Wed, 16 Dec 2026 15:16:53 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Two major brands’ advertising landing pages were serving iOS exploit code to visitors through a compromised third-party A/B testing script, anti-fraud platform ADEX disclosed on December 16. The pages, belonging to an international fashion retailer a",
+    "created_at": "2026-12-16T15:31:21.893305+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "published": "Wed, 16 Dec 2026 10:28:51 -0500",
+    "source": "BleepingComputer",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [.",
+    "created_at": "2026-12-16T15:31:48.143165+00:00"
   }
 ]
