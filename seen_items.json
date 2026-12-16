@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
-    "title": "New NoisyTCP vulnerability lets attackers crash Linux servers",
-    "link": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
-    "published": "Mon, 16 Nov 2026 04:30:04 -0500",
-    "source": "BleepingComputer",
-    "summary": "An 11-year-old Linux kernel vulnerability, dubbed NoisyTCP, affects almost all Linux distributions and lets attackers crash systems running Nginx, Apache, and SSH servers with default configurations. [...]",
-    "created_at": "2026-11-16T09:31:06.475326+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172225",
-    "title": "Japan Reports Record 233 Cyber Incidents as 185 Million Personal Records Are Put at Risk",
-    "link": "https://cybersecuritynews.com/233-cyber-incidents/",
-    "published": "Mon, 16 Nov 2026 09:39:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Japan recorded 233 publicly disclosed cybersecurity incidents in October 2026, roughly 2.4 times its previous monthly record, according to Trend Micro data reported by TV Asahi. The surge has affected businesses, service providers, and public institu",
-    "created_at": "2026-11-16T10:01:13.095711+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
     "title": "SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity",
     "link": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
@@ -9727,5 +9709,41 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft says AI-powered hackers gained privileged cloud access in under three hours in multiple cases during a campaign that targeted hundreds of organizations. The company’s Detection and Response Team (DART) measured the time from initial targeti",
     "created_at": "2026-12-16T09:01:12.891841+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "published": "Wed, 16 Dec 2026 04:34:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &quot;artificial intelligence-driven cyberattacks.&quot; [...]",
+    "created_at": "2026-12-16T10:01:17.775743+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184176",
+    "title": "Hackers Use QR-Code Christmas Invitations and Fake Greeting Cards to Spread Malware",
+    "link": "https://cybersecuritynews.com/qr-code-christmas-invitations/",
+    "published": "Wed, 16 Dec 2026 09:34:37 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Christmas dinner invitation might ask employees to scan a QR code to RSVP. A holiday greeting might ask them to open a card on a Windows computer. In two campaigns examined in December 2026, those everyday requests led to very different risks: one ",
+    "created_at": "2026-12-16T10:01:37.772146+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184231",
+    "title": "Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1",
+    "link": "https://cybersecuritynews.com/anthropic-claude-ai-agents/",
+    "published": "Wed, 16 Dec 2026 09:35:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic says about 43,000 Claude AI agents were running at any one time on its most-used internal agent platform by October 2026, up from roughly 30,000 in August. The company had about 5,300 employees, putting the ratio at roughly eight agents per",
+    "created_at": "2026-12-16T10:01:51.204044+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184244",
+    "title": "Hackers Hide Remote Access Malware Inside Microsoft-Signed Windows File to Target Ukrainian Agencies",
+    "link": "https://cybersecuritynews.com/remote-access-malware/",
+    "published": "Wed, 16 Dec 2026 09:56:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers targeting Ukrainian government and defense organizations hid a remote access implant inside a Microsoft-signed Windows library. The campaign, active since at least September 2026, used Ukrainian-language phishing emails and official-looking p",
+    "created_at": "2026-12-16T10:02:06.740125+00:00"
   }
 ]
