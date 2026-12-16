@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172239",
-    "title": "Microsoft Reveals How a Hidden Windows Bug Took Down Microsoft 365 Services Worldwide",
-    "link": "https://cybersecuritynews.com/microsoft-outage-incident-report/",
-    "published": "Mon, 16 Nov 2026 08:04:53 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has traced the worldwide Microsoft 365 outage on November 12–13, 2026, to a hidden Windows defect that overwhelmed servers handling cloud connections. Its preliminary incident report, dated November 15, describes how a software change, shif",
-    "created_at": "2026-11-16T09:01:11.793993+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
     "title": "New NoisyTCP vulnerability lets attackers crash Linux servers",
     "link": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
@@ -9727,5 +9718,14 @@
     "source": "BleepingComputer",
     "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
     "created_at": "2026-12-16T08:32:00.599043+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=183919",
+    "title": "Microsoft Warns AI-Powered Hackers Can Gain Privileged Cloud Access in Under 3 Hours",
+    "link": "https://cybersecuritynews.com/cloud-access-in-under-3-hours/",
+    "published": "Wed, 16 Dec 2026 08:51:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft says AI-powered hackers gained privileged cloud access in under three hours in multiple cases during a campaign that targeted hundreds of organizations. The company’s Detection and Response Team (DART) measured the time from initial targeti",
+    "created_at": "2026-12-16T09:01:12.891841+00:00"
   }
 ]
