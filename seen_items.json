@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
-    "title": "Microsoft: Windows Server 2016 reaches end of support in 60 days",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
-    "published": "Mon, 16 Nov 2026 07:53:18 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has reminded customers again that Windows Server 2016 will stop receiving security updates after it reaches the end of support in two months. [...]",
-    "created_at": "2026-11-16T13:01:28.315508+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172283",
-    "title": "Australia’s Supermarket Chain Coles Investigates Cyber Security Incident",
-    "link": "https://cybersecuritynews.com/coles-investigates-cyber-security-incident/",
-    "published": "Mon, 16 Nov 2026 12:54:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Australian supermarket chain Coles is investigating a cybersecurity incident, with outside experts helping secure its systems. The retailer disclosed the incident on November 16, 2026, and said stores and online shopping remain open. Investigators ha",
-    "created_at": "2026-11-16T13:01:40.661976+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-    "title": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
-    "link": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-    "published": "Mon, 16 Nov 2026 18:03:18 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.\n\n&quot;On launch, the NSIS-based installer executable dropped a file named &#x27;7z.dll&#x27; i",
-    "created_at": "2026-11-16T13:31:22.679059+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
-    "title": "Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login",
-    "link": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
-    "published": "Mon, 16 Nov 2026 18:04:21 +0530",
-    "source": "The Hacker News",
-    "summary": "Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week.\n\nNo patch is available, and the researchers say the newes",
-    "created_at": "2026-11-16T13:31:34.870058+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172262",
     "title": "New OWASP Top 10 Exposes Hidden Security Weaknesses in Neocloud and AI Infrastructure",
     "link": "https://cybersecuritynews.com/owasp-top-10-incubator/",
@@ -9763,5 +9727,32 @@
     "source": "CybersecurityNews",
     "summary": "Hackers deployed a new data-wiping tool called RandReaper across multiple computers at an Israeli construction and device manufacturer in late March 2026. Written in Rust, the malware was designed to overwrite storage before Windows starts, leaving a",
     "created_at": "2026-12-16T13:01:06.153681+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "published": "Wed, 16 Dec 2026 08:01:09 -0500",
+    "source": "BleepingComputer",
+    "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+    "created_at": "2026-12-16T13:31:11.689517+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184400",
+    "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
+    "link": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+    "published": "Wed, 16 Dec 2026 13:17:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "NEW YORK CITY, NY, December 16th, 2026, CyberNewswire Vendict expanded its AI-driven evidence analysis and launched trust center and SaaS configuration monitoring for enterprise TPRM teams Vendict, a third-party risk management (TPRM) company, closes",
+    "created_at": "2026-12-16T13:31:24.975223+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184256",
+    "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
+    "link": "https://cybersecuritynews.com/security-guardrails/",
+    "published": "Wed, 16 Dec 2026 13:21:51 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Researchers bypassed conversational security guardrails in about 20 public-facing AI chatbots operated by major brands, prompting each tested system to stray from its intended role at least once. The seven-day study found that some bots would answer ",
+    "created_at": "2026-12-16T13:31:36.358663+00:00"
   }
 ]
