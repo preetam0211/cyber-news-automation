@@ -9709,5 +9709,41 @@
     "source": "CybersecurityNews",
     "summary": "OpenAI says its GPT-6 Cyber model achieved remote code execution in every observed trial against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. A conventional exploit for the same flaw stopped every time under the same con",
     "created_at": "2026-12-16T06:31:15.152048+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "published": "Wed, 16 Dec 2026 11:16:48 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitati",
+    "created_at": "2026-12-16T07:31:09.596420+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "published": "Wed, 16 Dec 2026 11:56:32 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, and Xint, ",
+    "created_at": "2026-12-16T07:31:24.876587+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184164",
+    "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
+    "link": "https://cybersecuritynews.com/new-rust-backdoor/",
+    "published": "Wed, 16 Dec 2026 07:15:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server",
+    "created_at": "2026-12-16T07:31:43.094625+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "published": "Wed, 16 Dec 2026 02:19:18 -0500",
+    "source": "BleepingComputer",
+    "summary": "MetLife, one of the world&#x27;s largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+    "created_at": "2026-12-16T07:31:50.806360+00:00"
   }
 ]
