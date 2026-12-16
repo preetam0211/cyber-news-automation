@@ -9691,5 +9691,14 @@
     "source": "CybersecurityNews",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are exploiting a critical VMware vCenter Server vulnerability that lets them bypass login checks without valid credentials. CISA added CVE-2026-123903 to its K",
     "created_at": "2026-12-16T02:31:15.403175+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "published": "Tue, 15 Dec 2026 11:18:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "created_at": "2026-12-16T05:31:03.332336+00:00"
   }
 ]
