@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172206",
-    "title": "Claude Cracks 32-Year-Old Jeep ECU Using a $3 Arduino and Reverse Engineers Its Engine Computer",
-    "link": "https://cybersecuritynews.com/claude-cracks-32-year-old-jeep-ecu/",
-    "published": "Mon, 16 Nov 2026 02:09:56 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A car owner says an AI coding agent helped him read, copy, and then run code inside the engine computer of a 1994 Jeep Cherokee. The work took about a week. He used a $3 Arduino Nano, and the Jeep passed California’s smog test at the end. Muhammad Zu",
-    "created_at": "2026-11-16T02:31:11.954074+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172209",
     "title": "Tor Releases Emergency Security Update as Ongoing DDoS Attack Overwhelms Network Relays",
     "link": "https://cybersecuritynews.com/tor-ddos-attack/",
@@ -9709,5 +9700,14 @@
     "source": "BleepingComputer",
     "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
     "created_at": "2026-12-15T21:01:15.036704+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184089",
+    "title": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks",
+    "link": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+    "published": "Wed, 16 Dec 2026 02:26:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are exploiting a critical VMware vCenter Server vulnerability that lets them bypass login checks without valid credentials. CISA added CVE-2026-123903 to its K",
+    "created_at": "2026-12-16T02:31:15.403175+00:00"
   }
 ]
