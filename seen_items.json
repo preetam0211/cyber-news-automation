@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172441",
-    "title": "FBI Warns Hackers Abuse Google Search to Spread Gootloader Malware and Launch Ransomware Attacks",
-    "link": "https://cybersecuritynews.com/spread-gootloader-malware/",
-    "published": "Tue, 17 Nov 2026 13:29:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The FBI has warned that cybercriminals are using poisoned search results and compromised WordPress websites to spread Gootloader malware, giving ransomware operators an entry point into business networks. The attacks turn searches for legal documents",
-    "created_at": "2026-11-17T13:31:32.961315+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172439",
-    "title": "Microsoft Windows 11 Secretly Tracks Which AI Coding Agents Developers Use Through Telemetry",
-    "link": "https://cybersecuritynews.com/windows-11-ai-agent-tracking/",
-    "published": "Tue, 17 Nov 2026 13:43:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Windows 11 has a built-in component that notes which AI coding agents and developer tools you run. It sends that data to Microsoft if optional diagnostic data is on. Security researcher Xusheng Li, who works on Binary Ninja, shared the first finding ",
-    "created_at": "2026-11-17T14:01:39.778756+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172461",
-    "title": "EU Accuses Temu of Failing to Stop Illegal Products, Citing Weak Security and Moderation Controls",
-    "link": "https://cybersecuritynews.com/temu-breaching-digital-services-act/",
-    "published": "Tue, 17 Nov 2026 13:56:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The European Commission has preliminarily found Temu in breach of the Digital Services Act (DSA), citing weak product checks, poor content moderation, and ineffective penalties against sellers. Announced on November 17, 2026, the findings question wh",
-    "created_at": "2026-11-17T14:02:07.544628+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172446",
     "title": "Hackers Use Fake Shipment ZIP Files and DLL Side-Loading to Deploy PureLogs and PureRAT Malware",
     "link": "https://cybersecuritynews.com/fake-shipment-zip-files-and-dll-side-loading/",
@@ -9736,5 +9709,32 @@
     "source": "CybersecurityNews",
     "summary": "North Korean hackers posing as recruiters and freelance clients used fake coding tests to steal cryptocurrency wallet credentials, two-factor authentication secrets, and password-manager data. The campaign, dubbed Operation GOLDPAN, targeted develope",
     "created_at": "2026-12-17T13:31:25.944202+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "published": "Thu, 17 Dec 2026 17:00:39 +0530",
+    "source": "The Hacker News",
+    "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount eve",
+    "created_at": "2026-12-17T14:01:15.403293+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "published": "Thu, 17 Dec 2026 18:10:00 +0530",
+    "source": "The Hacker News",
+    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numero",
+    "created_at": "2026-12-17T14:01:56.528765+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "published": "Thu, 17 Dec 2026 18:27:41 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n&quot;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery an",
+    "created_at": "2026-12-17T14:02:08.401234+00:00"
   }
 ]
