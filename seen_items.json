@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172377",
-    "title": "Hackers Actively Exploiting Atlassian Confluence RCE Vulnerability, 1.2M Instances Exposed to the Internet",
-    "link": "https://cybersecuritynews.com/hackers-exploiting-atlassian-confluence-vulnerability/",
-    "published": "Tue, 17 Nov 2026 09:18:11 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are actively exploiting a critical remote code execution (RCE) vulnerability in Atlassian Confluence Data Center that can let them run code without signing in. Rapid7 detected exploitation in a customer environment on November 13, 2026, and i",
-    "created_at": "2026-11-17T09:31:36.018275+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172403",
     "title": "Microsoft Warns of High-Volume Phishing Attack Exploiting Microsoft 365 Service Disruption",
     "link": "https://cybersecuritynews.com/microsoft-365-phishing-attack/",
@@ -9727,5 +9718,14 @@
     "source": "The Hacker News",
     "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n&quot",
     "created_at": "2026-12-17T09:31:23.895276+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+    "created_at": "2026-12-17T10:01:15.578827+00:00"
   }
 ]
