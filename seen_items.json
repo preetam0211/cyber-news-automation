@@ -9745,5 +9745,14 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft will begin disabling Basic Authentication by default for SMTP AUTH in Exchange Online toward the end of January 2027. In a December 16 reminder, the Microsoft 365 Messaging Team said the change will roll out gradually rather than reaching e",
     "created_at": "2026-12-17T10:31:46.957998+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184695",
+    "title": "Microsoft 365 Outage Disrupts Teams and OneDrive Sign-Ins For Users Across Multiple Countries",
+    "link": "https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/",
+    "published": "Thu, 17 Dec 2026 10:43:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft is investigating a Microsoft 365 outage that prevented some users in Europe from signing in to or opening multiple applications on December 17, 2026. Microsoft Teams and OneDrive were among the affected services. Users could encounter repea",
+    "created_at": "2026-12-17T11:01:07.495187+00:00"
   }
 ]
