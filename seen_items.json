@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172362",
-    "title": "Hackers Exploit macOS ß vs ss Filename Trick to Bypass Developer Tool Security Checks",
-    "link": "https://cybersecuritynews.com/macos-s-vs-ss-filename-trick/",
-    "published": "Tue, 17 Nov 2026 08:20:40 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Unicode normalization flaw allows attackers to bypass macOS file exclusion checks, affecting Deno, libarchive, HashiCorp go-slug, and Python setuptools across four CVEs. The flaw comes from two parts of the system disagreeing about what a file name",
-    "created_at": "2026-11-17T08:31:13.107892+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
     "title": "Uber notifies drivers of data breach affecting nearly 150,000 people",
     "link": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
@@ -9736,5 +9727,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers used ARTEX, an AI-powered security testing framework, to map a victim’s internet-facing infrastructure in an incident tied to the Inception extortion operation. The December 15 disclosure links the tool to a group better known for phone-based",
     "created_at": "2026-12-17T08:01:38.880629+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+    "source": "The Hacker News",
+    "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system&#x27;s databases are believed to include em",
+    "created_at": "2026-12-17T08:31:13.810551+00:00"
   }
 ]
