@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-    "title": "New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels",
-    "link": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-    "published": "Tue, 17 Nov 2026 16:50:18 +0530",
-    "source": "The Hacker News",
-    "summary": "Government sectors in Asia and Africa have been targeted by an active cyber intrusion campaign that delivers to previously undocumented backdoors that leverage legitimate services like Microsoft SharePoint and GitHub for command‑and‑control (C2).\n\nTh",
-    "created_at": "2026-11-17T12:01:25.250455+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-    "title": "Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission",
-    "link": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-    "published": "Tue, 17 Nov 2026 17:44:36 +0530",
-    "source": "The Hacker News",
-    "summary": "A now-patched flaw in Apple&#x27;s audio service let apps on iPhones and iPads record audio even after the user tapped &quot;Don&#x27;t Allow&quot; on the microphone prompt.\n\nThe first security updates with the fix came out on August 17. Neither Appl",
-    "created_at": "2026-11-17T12:31:05.825685+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
     "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
     "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
@@ -9736,5 +9718,23 @@
     "source": "CybersecurityNews",
     "summary": "A critical Fortinet FortiWeb flaw, CVE-2026-142383, is being exploited to create hidden administrator accounts and steal passwords. Fortinet disclosed the flaw on December 9, 2026, and rated it 9.8 out of 10. Lava researchers Michael Katchinskiy and ",
     "created_at": "2026-12-17T12:01:22.693625+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184739",
+    "title": "GhostBroker Malware Uses 133 Exploit to Hijack Your Android Devices and Take Complete Control",
+    "link": "https://cybersecuritynews.com/ghostbroker-malware/",
+    "published": "Thu, 17 Dec 2026 12:14:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "GhostBroker, a newly disclosed Android malware family, hides inside a fake cryptocurrency investment app that can give criminals live access to a victim’s phone. Its 133 exploit profiles cover different combinations of phone models, firmware builds, ",
+    "created_at": "2026-12-17T12:31:09.732928+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "published": "Thu, 17 Dec 2026 07:21:42 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+    "created_at": "2026-12-17T12:31:14.322956+00:00"
   }
 ]
