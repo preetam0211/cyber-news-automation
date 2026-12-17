@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
-    "title": "Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool",
-    "link": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
-    "published": "Tue, 17 Nov 2026 11:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Flipper Devices, the company behind the popular Flipper Zero pentesting device, has launched a crowdfunding campaign for Flipper One, a portable Linux computer and networking multi-tool. [...]",
-    "created_at": "2026-11-17T16:31:36.538540+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172494",
-    "title": "Critical Java 17 RCE Vulnerability Puts Servers at Risk as Oracle Releases 11 Security Fixes",
-    "link": "https://cybersecuritynews.com/java-17-rce-vulnerability/",
-    "published": "Tue, 17 Nov 2026 16:11:10 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A remote code execution (RCE) vulnerability in Java 17 has prompted warnings for server admins, especially as Oracle released 11 new Java SE security updates on the same day. The bug is tracked as CVE-2026-114938. Public reports say it needs no login",
-    "created_at": "2026-11-17T16:32:02.702002+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172490",
-    "title": "TheMailer – Self-hosted Phishing Platform that runs on Claude and ChatGPT",
-    "link": "https://cybersecuritynews.com/themailer-ai-phishing-platform/",
-    "published": "Tue, 17 Nov 2026 16:54:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "TheMailer, a self-hosted phishing platform identified by Varonis Threat Labs, brings commercial AI models into almost every stage of an email attack. Rather than only fixing grammar or writing convincing messages, it uses AI to build lures, change te",
-    "created_at": "2026-11-17T17:01:36.240423+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172496",
     "title": "How a Five-Analyst MSSP Increased SOC Capacity by 25% with Threat Intelligence",
     "link": "https://cybersecuritynews.com/mssp-threat-intelligence-soc-capacity/",
@@ -9853,5 +9826,32 @@
     "source": "CybersecurityNews",
     "summary": "A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlled code to run with WeChat’s full app privileges wi",
     "created_at": "2026-12-17T16:31:20.501682+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184878",
+    "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+    "link": "https://cybersecuritynews.com/hackers-for-hire/",
+    "published": "Thu, 17 Dec 2026 16:33:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after government ministries, energy companies, and sovereign in",
+    "created_at": "2026-12-17T17:01:29.998788+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184912",
+    "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+    "link": "https://cybersecuritynews.com/16-coding-extensions/",
+    "published": "Thu, 17 Dec 2026 16:35:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for errors as advertised while quietly installing malwar",
+    "created_at": "2026-12-17T17:01:49.308321+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "published": "Thu, 17 Dec 2026 11:38:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+    "created_at": "2026-12-17T17:02:02.588407+00:00"
   }
 ]
