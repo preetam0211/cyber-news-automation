@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-    "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-    "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-    "published": "Tue, 17 Nov 2026 12:42:13 +0530",
-    "source": "The Hacker News",
-    "summary": "An attacker exploited a flaw in Optimizely Web Experimentation to plant malicious code in some of the scripts that customers&#x27; websites load from the service, Optimizely said early today.\n\nVisitors to sites run by at least 178 organizations, incl",
-    "created_at": "2026-11-17T08:01:12.399237+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172362",
     "title": "Hackers Exploit macOS ß vs ss Filename Trick to Bypass Developer Tool Security Checks",
     "link": "https://cybersecuritynews.com/macos-s-vs-ss-filename-trick/",
@@ -9736,5 +9727,14 @@
     "source": "The Hacker News",
     "summary": "Attackers are exploiting a critical vulnerability in Drupal&#x27;s core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with",
     "created_at": "2026-12-17T07:31:24.922525+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184587",
+    "title": "Hackers Use ARTEX AI to Hunt for Security Flaws in Corporate Networks",
+    "link": "https://cybersecuritynews.com/hackers-use-artex-ai-2/",
+    "published": "Thu, 17 Dec 2026 07:35:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used ARTEX, an AI-powered security testing framework, to map a victim’s internet-facing infrastructure in an incident tied to the Inception extortion operation. The December 15 disclosure links the tool to a group better known for phone-based",
+    "created_at": "2026-12-17T08:01:38.880629+00:00"
   }
 ]
