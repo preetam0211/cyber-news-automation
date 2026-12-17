@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-    "title": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
-    "link": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-    "published": "Mon, 16 Nov 2026 21:12:17 -0500",
-    "source": "BleepingComputer",
-    "summary": "A suspected supply chain attack targeting Optimizely has led to malicious JavaScript being loaded on numerous popular websites, including Zoom, CNN, Fox News, BBC, Salesforce, and GitLab, exposing visitors to scripts designed to steal cryptocurrency ",
-    "created_at": "2026-11-17T04:31:07.187006+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
     "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
     "link": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
@@ -9727,5 +9718,14 @@
     "source": "CybersecurityNews",
     "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to",
     "created_at": "2026-12-17T03:31:24.462659+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184551",
+    "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+    "link": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/",
+    "published": "Thu, 17 Dec 2026 04:18:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Linux kernel vulnerability called Dirty Wrap lets an unprivileged user gain root access on affected systems by changing a protected file in memory without touching the copy on disk. Disclosed on December 16, 2026, CVE-2026-145930 traces back to Lin",
+    "created_at": "2026-12-17T04:31:09.960154+00:00"
   }
 ]
