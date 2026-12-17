@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-    "title": "Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions",
-    "link": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-    "published": "Tue, 17 Nov 2026 10:01:11 -0500",
-    "source": "BleepingComputer",
-    "summary": "Huntress researchers break down how EvilTokens, Knight Office, and Kali365 capture and replay M365 tokens, plus how defenders can detect and contain them.  [...]",
-    "created_at": "2026-11-17T15:31:25.698618+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
     "title": "Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool",
     "link": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
@@ -9763,5 +9754,68 @@
     "source": "CybersecurityNews",
     "summary": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running proc",
     "created_at": "2026-12-17T15:02:02.625759+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "published": "Thu, 17 Dec 2026 19:21:19 +0530",
+    "source": "The Hacker News",
+    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto&#x27;s Citizen Lab reconstruc",
+    "created_at": "2026-12-17T15:31:22.499888+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "published": "Thu, 17 Dec 2026 19:54:20 +0530",
+    "source": "The Hacker News",
+    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his ",
+    "created_at": "2026-12-17T15:31:32.382462+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "published": "Thu, 17 Dec 2026 20:19:19 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need f",
+    "created_at": "2026-12-17T15:31:48.031426+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "published": "Thu, 17 Dec 2026 20:25:00 +0530",
+    "source": "The Hacker News",
+    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP&#x27;s Apache module since 2003 and 2005, according to the advisories published tod",
+    "created_at": "2026-12-17T15:31:51.400566+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "published": "Thu, 17 Dec 2026 10:01:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and l",
+    "created_at": "2026-12-17T15:31:58.910232+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184900",
+    "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+    "link": "https://cybersecuritynews.com/php-releases-security-update/",
+    "published": "Thu, 17 Dec 2026 15:06:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates co",
+    "created_at": "2026-12-17T15:32:14.313588+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "published": "Thu, 17 Dec 2026 10:29:51 -0500",
+    "source": "BleepingComputer",
+    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children&#x27;s Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+    "created_at": "2026-12-17T15:32:27.650371+00:00"
   }
 ]
