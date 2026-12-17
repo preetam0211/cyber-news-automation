@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-    "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-    "link": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-    "published": "Tue, 17 Nov 2026 20:47:28 +0530",
-    "source": "The Hacker News",
-    "summary": "Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram.\n\n&quot;Trigram is a large-scale campaign that impersonates about 50 brands",
-    "created_at": "2026-11-17T19:31:16.696721+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
     "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
     "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
@@ -9826,5 +9817,23 @@
     "source": "BleepingComputer",
     "summary": "Germany&#x27;s Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
     "created_at": "2026-12-17T18:01:11.043803+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+    "source": "The Hacker News",
+    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits",
+    "created_at": "2026-12-17T19:31:17.454433+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+    "source": "BleepingComputer",
+    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "created_at": "2026-12-17T19:31:28.385356+00:00"
   }
 ]
