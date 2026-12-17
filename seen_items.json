@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-    "title": "Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses",
-    "link": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-    "published": "Wed, 18 Nov 2026 01:04:20 +0530",
-    "source": "The Hacker News",
-    "summary": "A malicious widget can bypass the security filter that Telegram added to its Android app last week and run code outside it, according to NebuSec, a security company.\n\nWidgets are small interactive blocks that bots send inside chat messages, and their",
-    "created_at": "2026-11-17T20:31:12.999623+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
-    "title": "Japan takes Fugaku supercomputer offlline after cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
-    "published": "Tue, 17 Nov 2026 15:51:21 -0500",
-    "source": "BleepingComputer",
-    "summary": "The Fugaku supercomputer operated by Japan&#x27;s RIKEN Center for Computational Science has been taken offline following a security breach. [...]",
-    "created_at": "2026-11-17T21:01:19.257242+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
     "title": "Cloud keys leaked in Docker Hub images are stolen within seconds",
     "link": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
@@ -9826,5 +9808,14 @@
     "source": "BleepingComputer",
     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
     "created_at": "2026-12-17T20:31:00.359739+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project&#x27;s security team, went fur",
+    "created_at": "2026-12-17T21:01:21.513243+00:00"
   }
 ]
