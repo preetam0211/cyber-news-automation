@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/",
-    "title": "Tor releases emergency update amid ongoing DDoS attack",
-    "link": "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/",
-    "published": "Tue, 17 Nov 2026 13:04:15 -0500",
-    "source": "BleepingComputer",
-    "summary": "[...]",
-    "created_at": "2026-11-17T18:31:25.361920+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-    "title": "Researchers hijack Hugging Face account for popular Kokoro AI model",
-    "link": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-    "published": "Tue, 17 Nov 2026 13:21:24 -0500",
-    "source": "BleepingComputer",
-    "summary": "A Lack of ownership verification on the Hugging Face platform allowed researchers to take control of Kokoro, a text-to-speech model used in projects from Google, NVIDIA, AMD, Intel, and Amazon Web Services. [...]",
-    "created_at": "2026-11-17T18:31:42.130332+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
     "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
     "link": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
