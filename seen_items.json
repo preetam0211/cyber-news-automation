@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-    "title": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-    "link": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-    "published": "Tue, 17 Nov 2026 11:59:27 +0530",
-    "source": "The Hacker News",
-    "summary": "ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later.\n\nThe company said addi",
-    "created_at": "2026-11-17T07:01:17.395980+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-    "title": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
-    "link": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-    "published": "Tue, 17 Nov 2026 02:25:44 -0500",
-    "source": "BleepingComputer",
-    "summary": "A Kazakh national has been extradited from Italy to face charges alleging he targeted US schools, hospitals, and healthcare entities in ransomware attacks. [...]",
-    "created_at": "2026-11-17T07:31:25.141986+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
     "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
     "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
@@ -9745,5 +9727,14 @@
     "source": "CybersecurityNews",
     "summary": "Commercial SOAR is powerful and, often, expensive. For teams that have the engineering talent and would rather own their automation than rent it, open-source SOAR is a genuine alternative you get transparency, control, no license fees, and the freedo",
     "created_at": "2026-12-17T07:01:09.049648+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal&#x27;s core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with",
+    "created_at": "2026-12-17T07:31:24.922525+00:00"
   }
 ]
