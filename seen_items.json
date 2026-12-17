@@ -1,50 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
-    "title": "Uber notifies drivers of data breach affecting nearly 150,000 people",
-    "link": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
-    "published": "Tue, 17 Nov 2026 03:35:42 -0500",
-    "source": "BleepingComputer",
-    "summary": "Ride-hailing company Uber is notifying nearly 150,000 drivers that attackers stole their data after breaching AI infrastructure provider Fireworks in early October. [...]",
-    "created_at": "2026-11-17T09:01:28.196105+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172369",
-    "title": "Hackers Exploit Exposed AI Vendor Key to Breach 10 Barracuda Cloud Accounts in 44 Hours",
-    "link": "https://cybersecuritynews.com/barracuda-cloud-account-breach/",
-    "published": "Tue, 17 Nov 2026 08:42:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers used a cloud access key exposed through an unnamed AI vendor to enter Barracuda’s cloud environment and reach about 10 accounts in roughly 44 hours. The November 1–2 intrusion crossed cloud services, data analytics, source code, and Kubernete",
-    "created_at": "2026-11-17T09:01:41.137850+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172386",
-    "title": "macOS 27.3 Adds New Security Controls to Stop AI Apps From Accessing All Mac Data",
-    "link": "https://cybersecuritynews.com/macos-27-3-new-security-controls/",
-    "published": "Tue, 17 Nov 2026 08:55:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Apple has introduced new privacy controls in macOS 27.3 beta 2 that make it harder for apps, including AI assistants, to gain broad access to Mac data without clear user approval. Announced on November 16, 2026, the changes add narrower permissions, ",
-    "created_at": "2026-11-17T09:01:53.658370+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172373",
-    "title": "Mozilla Patches 160 Firefox Vulnerabilities, Including Sandbox Escape; Update Now!",
-    "link": "https://cybersecuritynews.com/mozilla-patches-160-firefox-vulnerabilities/",
-    "published": "Tue, 17 Nov 2026 09:03:50 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Mozilla has released Firefox 160 to fix 99 security vulnerabilities, including multiple sandbox escapes, privilege escalation flaws, and memory errors. Published on November 10, 2026, Mozilla Foundation Security Advisory 2026-125 carries an overall h",
-    "created_at": "2026-11-17T09:31:13.742400+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172382",
-    "title": "Russian-Speaking Hackers Use AI-Assisted Malware and ClickFix Attacks to Target Windows Users",
-    "link": "https://cybersecuritynews.com/hackers-use-ai-assisted-malware/",
-    "published": "Tue, 17 Nov 2026 09:05:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Russian-speaking threat actor is running a phishing campaign that uses AI-assisted malware and ClickFix tricks to infect Windows computers. The operation started in August 2026 and is still active. It has sent nearly a thousand personalized fake do",
-    "created_at": "2026-11-17T09:31:24.914135+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172377",
     "title": "Hackers Actively Exploiting Atlassian Confluence RCE Vulnerability, 1.2M Instances Exposed to the Internet",
     "link": "https://cybersecuritynews.com/hackers-exploiting-atlassian-confluence-vulnerability/",
@@ -9745,5 +9700,32 @@
     "source": "CybersecurityNews",
     "summary": "Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the ",
     "created_at": "2026-12-17T09:01:25.239162+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, la",
+    "created_at": "2026-12-17T09:31:14.210007+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization&#x27;s ema",
+    "created_at": "2026-12-17T09:31:21.149250+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+    "source": "The Hacker News",
+    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n&quot",
+    "created_at": "2026-12-17T09:31:23.895276+00:00"
   }
 ]
