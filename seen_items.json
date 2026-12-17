@@ -9718,5 +9718,23 @@
     "source": "BleepingComputer",
     "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
     "created_at": "2026-12-17T02:01:14.437048+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184326",
+    "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+    "link": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+    "published": "Thu, 17 Dec 2026 03:04:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A threat actor used two compromised Redis engineer accounts to target the GitHub systems that build and release Redis software. One account pushed workflows designed to collect credentials across nine repositories, including RediSearch, RedisJSON and",
+    "created_at": "2026-12-17T03:31:11.905655+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184547",
+    "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
+    "link": "https://cybersecuritynews.com/critical-php-security-vulnerabilities/",
+    "published": "Thu, 17 Dec 2026 03:20:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to",
+    "created_at": "2026-12-17T03:31:24.462659+00:00"
   }
 ]
