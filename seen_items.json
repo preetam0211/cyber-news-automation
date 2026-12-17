@@ -9817,5 +9817,32 @@
     "source": "BleepingComputer",
     "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children&#x27;s Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
     "created_at": "2026-12-17T15:32:27.650371+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184744",
+    "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+    "link": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+    "published": "Thu, 17 Dec 2026 15:31:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of device",
+    "created_at": "2026-12-17T16:01:22.760253+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184879",
+    "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+    "link": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+    "published": "Thu, 17 Dec 2026 15:32:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days aft",
+    "created_at": "2026-12-17T16:01:31.110833+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184714",
+    "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+    "link": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+    "published": "Thu, 17 Dec 2026 15:51:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released a fix on November 10, 2026. Onapsis researchers d",
+    "created_at": "2026-12-17T16:01:40.001419+00:00"
   }
 ]
