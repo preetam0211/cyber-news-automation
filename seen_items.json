@@ -9817,5 +9817,14 @@
     "source": "BleepingComputer",
     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
     "created_at": "2026-12-17T19:31:28.385356+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+    "source": "BleepingComputer",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "created_at": "2026-12-17T20:31:00.359739+00:00"
   }
 ]
