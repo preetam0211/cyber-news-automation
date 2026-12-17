@@ -9727,5 +9727,14 @@
     "source": "CybersecurityNews",
     "summary": "A Linux kernel vulnerability called Dirty Wrap lets an unprivileged user gain root access on affected systems by changing a protected file in memory without touching the copy on disk. Disclosed on December 16, 2026, CVE-2026-145930 traces back to Lin",
     "created_at": "2026-12-17T04:31:09.960154+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184555",
+    "title": "Hackers Actively Exploiting Critical Cisco ASA and FTD 0-Day Flaw to Gain Full Root Access",
+    "link": "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/",
+    "published": "Thu, 17 Dec 2026 04:48:00 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Cisco has confirmed that attackers are exploiting a critical VPN vulnerability in Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software. Tracked as CVE-2026-131524, the vulnerability lets a remote a",
+    "created_at": "2026-12-17T05:01:10.964027+00:00"
   }
 ]
