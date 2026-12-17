@@ -9736,5 +9736,14 @@
     "source": "The Hacker News",
     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system&#x27;s databases are believed to include em",
     "created_at": "2026-12-17T08:31:13.810551+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184574",
+    "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
+    "link": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/",
+    "published": "Thu, 17 Dec 2026 08:01:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the ",
+    "created_at": "2026-12-17T09:01:25.239162+00:00"
   }
 ]
