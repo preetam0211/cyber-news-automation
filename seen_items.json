@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172446",
-    "title": "Hackers Use Fake Shipment ZIP Files and DLL Side-Loading to Deploy PureLogs and PureRAT Malware",
-    "link": "https://cybersecuritynews.com/fake-shipment-zip-files-and-dll-side-loading/",
-    "published": "Tue, 17 Nov 2026 13:58:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are using a shipment-themed ZIP archive to launch a Windows malware chain that combines a legitimate signed application, DLL side-loading, and hidden Python code. The attack disguises its components as shipping material, images, documents, an",
-    "created_at": "2026-11-17T14:02:33.277604+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172455",
     "title": "Hackers Exploit Unpatched Microsoft Exchange Servers to Deploy Custom RATs Across Southeast Asia",
     "link": "https://cybersecuritynews.com/microsoft-exchange-servers/",
@@ -9736,5 +9727,32 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n&quot;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery an",
     "created_at": "2026-12-17T14:02:08.401234+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184830",
+    "title": "AI Hacking Tools Found Exposed Online, Leaking Secret Keys and Attack Logs",
+    "link": "https://cybersecuritynews.com/ai-hacking-tools/",
+    "published": "Thu, 17 Dec 2026 13:35:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Internet-facing servers running AI hacking tools exposed API key files, execution logs, and vulnerability reports, giving researchers a rare look at what automated security agents do behind the scenes. The leaks came from several deployments, not a s",
+    "created_at": "2026-12-17T14:31:17.576131+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184800",
+    "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
+    "link": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+    "published": "Thu, 17 Dec 2026 14:01:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shar",
+    "created_at": "2026-12-17T14:31:42.815482+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184772",
+    "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.",
+    "link": "https://cybersecuritynews.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
+    "published": "Thu, 17 Dec 2026 14:30:00 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A new partnership puts Rein Security’s agent protection into E2B’s sandboxes, aimed at the attacks that work through an agent’s legitimate permissions. Sandbox escapes became a real concern for AI security teams this year. In July, according to the C",
+    "created_at": "2026-12-17T14:31:50.519842+00:00"
   }
 ]
