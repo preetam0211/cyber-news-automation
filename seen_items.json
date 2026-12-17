@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172416",
-    "title": "McDonald’s iOS App Hit by Mass Push Notification Attack, Raising ARTEX Security Concerns",
-    "link": "https://cybersecuritynews.com/mcdonald-ios-app-push-notification/",
-    "published": "Tue, 17 Nov 2026 10:53:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "McDonald’s iOS app reportedly received a wave of unusual push notifications on November 17, 2026, raising concerns about possible misuse of its notification system. Blackorbird reported that many users received the alerts around 14:20, mainly on iPho",
-    "created_at": "2026-11-17T11:01:11.105923+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172393",
-    "title": "Claude Code’s Trusted API Could Help Attackers Hide Malicious Commands and Data Theft",
-    "link": "https://cybersecuritynews.com/claude-codes-trusted-api/",
-    "published": "Tue, 17 Nov 2026 11:11:29 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Researchers have shown that attackers can use the trusted Claude API to send hidden commands to AI coding agents and steal data. The traffic looks like normal AI activity, so many security tools would not flag it. This matters because AI agents now r",
-    "created_at": "2026-11-17T11:31:13.312967+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/",
     "title": "Microsoft testing Remote Lock for lost or stolen Windows devices",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/",
@@ -9754,5 +9736,14 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft is investigating a Microsoft 365 outage that prevented some users in Europe from signing in to or opening multiple applications on December 17, 2026. Microsoft Teams and OneDrive were among the affected services. Users could encounter repea",
     "created_at": "2026-12-17T11:01:07.495187+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "published": "Thu, 17 Dec 2026 06:19:46 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+    "created_at": "2026-12-17T11:31:15.947998+00:00"
   }
 ]
