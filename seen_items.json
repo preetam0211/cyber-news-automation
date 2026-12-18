@@ -9799,5 +9799,23 @@
     "source": "CybersecurityNews",
     "summary": "DSPM finds sensitive data you didn’t know you had, classifies it, maps who can reach it, and flags exposure answering “where is our sensitive data, and who can get to it.” Wiz leads on the graph, Cyera on classification depth, and no cloud-security c",
     "created_at": "2026-12-18T14:01:54.028666+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185389",
+    "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+    "link": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
+    "published": "Fri, 18 Dec 2026 14:01:53 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally. The filing lists names, Social Security numbers, dates of bir",
+    "created_at": "2026-12-18T14:31:19.059084+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185268",
+    "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
+    "link": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
+    "published": "Fri, 18 Dec 2026 14:26:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the ever",
+    "created_at": "2026-12-18T14:31:23.887864+00:00"
   }
 ]
