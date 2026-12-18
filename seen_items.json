@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-    "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-    "link": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-    "published": "Wed, 18 Nov 2026 17:58:30 +0530",
-    "source": "The Hacker News",
-    "summary": "On AMD-based PCs and some Intel PCs, the TPM lockout for Windows Hello and BitLocker PINs can be reset by someone who opens the PC&#x27;s case, researchers at Technische Universität Berlin say.\n\nThat leaves short PINs open to guessing. In lab tests, ",
-    "created_at": "2026-11-18T13:31:20.009776+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172629",
-    "title": "Chinese APT Hackers Target Global Banks to Steal Financial Intelligence and Spy on Microsoft 365 Accounts",
-    "link": "https://cybersecuritynews.com/global-banks/",
-    "published": "Wed, 18 Nov 2026 12:37:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Chinese state-linked hacking groups are going after banks around the world, and their goal is intelligence rather than cash. Several of these groups are also reading email in Microsoft 365 accounts, according to new infrastructure research. The shift",
-    "created_at": "2026-11-18T13:31:37.919240+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172655",
-    "title": "The Gentlemen Ransomware Gang Allegedly Claims to Have Breached NVIDIA",
-    "link": "https://cybersecuritynews.com/nvidia-data-breach-claim/",
-    "published": "Wed, 18 Nov 2026 13:37:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Gentlemen ransomware gang listed NVIDIA on its dark web leak site on November 18, 2026, but the post does not prove that the group broke into the chipmaker’s systems. The listing shows a countdown and references ransom talks, but includes no samp",
-    "created_at": "2026-11-18T14:01:21.596333+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172625",
-    "title": "Hackers Steal Exposed AWS Credentials From Docker Hub Images in Just 8 Seconds",
-    "link": "https://cybersecuritynews.com/hackers-steal-exposed-aws-credentials/",
-    "published": "Wed, 18 Nov 2026 13:52:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Automated bots used a decoy Amazon Web Services (AWS) access key just 7.86 seconds after researchers published the Docker Hub image containing it. That was the fastest case in a controlled Stony Brook University study, not the average. Still, the med",
-    "created_at": "2026-11-18T14:01:42.561114+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172636",
     "title": "Microsoft’s AI Uncovers 99 Security Issues in Express, ImageMagick and Other Open-Source Projects",
     "link": "https://cybersecuritynews.com/microsofts-ai-uncovers-99-security-issues/",
@@ -9808,5 +9772,32 @@
     "source": "The Hacker News",
     "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&#x27;s maintainers disclosed today in five secu",
     "created_at": "2026-12-18T13:02:37.316522+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185205",
+    "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages",
+    "link": "https://cybersecuritynews.com/pointe-fisher/",
+    "published": "Fri, 18 Dec 2026 12:52:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A WhatsApp message from a friend asks you to vote for a child in a ballet contest. The page shows two young dancers and a close race. But the vote is fake. The Pointe Fisher phishing campaign uses the contest to trick people into linking an attacker’",
+    "created_at": "2026-12-18T14:01:18.289101+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185368",
+    "title": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System",
+    "link": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
+    "published": "Fri, 18 Dec 2026 13:22:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Some of America’s largest banks are facing a wave of AI-powered cyberattacks that has alarmed executives over the speed and sophistication of the attempts. Several major lenders privately assessed with high confidence that China and other state actor",
+    "created_at": "2026-12-18T14:01:42.775398+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=161756",
+    "title": "Top 10 Best Data Security Posture Management (DSPM) Tools in 2027",
+    "link": "https://cybersecuritynews.com/best-dspm-tools/",
+    "published": "Fri, 18 Dec 2026 13:31:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "DSPM finds sensitive data you didn’t know you had, classifies it, maps who can reach it, and flags exposure answering “where is our sensitive data, and who can get to it.” Wiz leads on the graph, Cyera on classification depth, and no cloud-security c",
+    "created_at": "2026-12-18T14:01:54.028666+00:00"
   }
 ]
