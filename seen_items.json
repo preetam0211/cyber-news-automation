@@ -9727,5 +9727,23 @@
     "source": "BleepingComputer",
     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guar",
     "created_at": "2026-12-18T15:31:21.591578+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+    "source": "The Hacker News",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
+    "created_at": "2026-12-18T18:01:31.073490+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+    "source": "The Hacker News",
+    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n&quot;SUOMIRAT is delivered as a malicious l",
+    "created_at": "2026-12-18T18:01:38.650589+00:00"
   }
 ]
