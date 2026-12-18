@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-    "title": "Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are",
-    "link": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-    "published": "Wed, 18 Nov 2026 16:33:57 +0530",
-    "source": "The Hacker News",
-    "summary": "AI is speeding up how software is built, which means more code, more changes, and more chances for vulnerabilities to reach production. It&#x27;s speeding up how attackers find and exploit them too, with time-to-exploit now down to a single day. Secu",
-    "created_at": "2026-11-18T12:31:18.532662+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-    "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-    "link": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-    "published": "Wed, 18 Nov 2026 17:45:00 +0530",
-    "source": "The Hacker News",
-    "summary": "TL;DR\n\n\n  Attackers move first. On average, exploitation now starts before a patch exists (Mandiant M-Trends 2026). In 1H 2026, 23% of vulnerabilities VulnCheck added to its exploited list were hit on or before disclosure day.\n  AI pentesting vendors",
-    "created_at": "2026-11-18T12:31:26.408933+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172613",
-    "title": "Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage",
-    "link": "https://cybersecuritynews.com/hackers-impersonate-microsoft-exchange/",
-    "published": "Wed, 18 Nov 2026 12:23:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers used a real Microsoft 365 outage to send fake Exchange Online alerts claiming that four emails were being held and would be deleted unless recipients restored them. The messages borrowed a genuine Microsoft incident number and sent users thro",
-    "created_at": "2026-11-18T12:31:31.248180+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
     "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
     "link": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
@@ -9808,5 +9781,32 @@
     "source": "BleepingComputer",
     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
     "created_at": "2026-12-18T12:01:32.570034+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+    "source": "The Hacker News",
+    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven&#x27;t progressed to the ",
+    "created_at": "2026-12-18T13:01:39.768887+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+    "source": "The Hacker News",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt&#x27;s assessed that the goal of the campaign is to target think-tank fel",
+    "created_at": "2026-12-18T13:02:23.226560+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+    "source": "The Hacker News",
+    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&#x27;s maintainers disclosed today in five secu",
+    "created_at": "2026-12-18T13:02:37.316522+00:00"
   }
 ]
