@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172550",
-    "title": "Microsoft’s Agent Framework PyPI Package Hacked to Steal Azure and GitHub Credentials",
-    "link": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/",
-    "published": "Wed, 18 Nov 2026 03:30:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers published two malicious versions of Microsoft’s agent-framework package on the Python Package Index (PyPI) on November 17, 2026. Versions 1.26.1 and 1.26.2 contained a credential stealer that could run during normal Python startup, even if an",
-    "created_at": "2026-11-18T03:31:18.890700+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172513",
     "title": "Flipper Devices Launches Flipper One Linux-based Multi-tool With Advanced Network Security Tools",
     "link": "https://cybersecuritynews.com/flipper-one-linux-multi-tool/",
@@ -9790,5 +9781,23 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project&#x27;s security team, went fur",
     "created_at": "2026-12-17T21:01:21.513243+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185013",
+    "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+    "link": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/",
+    "published": "Fri, 18 Dec 2026 03:00:53 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Node.js project has disclosed a critical memory corruption vulnerability in JSON.parse() that can let an unauthenticated attacker crash a server or, under certain conditions, run code remotely. Tracked as CVE-2026-143945, the vulnerability affect",
+    "created_at": "2026-12-18T04:01:14.266669+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185023",
+    "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+    "link": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
+    "published": "Fri, 18 Dec 2026 03:54:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages. Tracked as CVE-2026-126533, the issue has a",
+    "created_at": "2026-12-18T04:01:27.460676+00:00"
   }
 ]
