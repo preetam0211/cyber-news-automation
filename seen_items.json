@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172513",
-    "title": "Flipper Devices Launches Flipper One Linux-based Multi-tool With Advanced Network Security Tools",
-    "link": "https://cybersecuritynews.com/flipper-one-linux-multi-tool/",
-    "published": "Wed, 18 Nov 2026 03:35:31 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Flipper Devices has launched a Kickstarter campaign for Flipper One, a portable Linux computer built for network testing, hardware projects, and security research. Backing starts at $399, with shipping estimated for July 2027. The campaign runs from ",
-    "created_at": "2026-11-18T04:01:47.057488+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
     "title": "Java4Shell (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak on Java 17+ AVX-512 VBMI Servers",
     "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
@@ -9799,5 +9790,14 @@
     "source": "CybersecurityNews",
     "summary": "Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages. Tracked as CVE-2026-126533, the issue has a",
     "created_at": "2026-12-18T04:01:27.460676+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184809",
+    "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+    "link": "https://cybersecuritynews.com/critical-drupal-flaw-expose/",
+    "published": "Fri, 18 Dec 2026 04:15:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE",
+    "created_at": "2026-12-18T04:31:21.646282+00:00"
   }
 ]
