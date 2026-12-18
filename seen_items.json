@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
-    "title": "British Scattered Spider hacker sentenced to 6 years in prison",
-    "link": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
-    "published": "Wed, 18 Nov 2026 03:24:18 -0500",
-    "source": "BleepingComputer",
-    "summary": "A leader of the Scattered Spider cybercrime collective has been sentenced to six years in prison in the United States for stealing millions in cryptocurrency and conspiring to hack a dozen companies. [...]",
-    "created_at": "2026-11-18T08:31:25.856079+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172601",
     "title": "Hackers Target US Trucking Companies With Fake Freight Portals to Steal Credentials and Deploy Malware",
     "link": "https://cybersecuritynews.com/fake-freight-portals/",
@@ -9826,5 +9817,32 @@
     "source": "CybersecurityNews",
     "summary": "Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and ",
     "created_at": "2026-12-18T08:31:15.841301+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185077",
+    "title": "AI-Powered Hackers Break Into Banks to Manipulate Payment Systems and Steal Money",
+    "link": "https://cybersecuritynews.com/ai-powered-hackers-2/",
+    "published": "Fri, 18 Dec 2026 08:39:01 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A cybercrime operation linked to Storm-3358 used an AI agent to break into financial systems and tamper with payouts at lenders and payment companies. The operators chose the targets and supplied the accounts that would receive the money. The agent h",
+    "created_at": "2026-12-18T09:01:14.751302+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185076",
+    "title": "Critical SonicWall Authentication Bypass  Vulnerability Actively Exploited in Attacks",
+    "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/",
+    "published": "Fri, 18 Dec 2026 08:50:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "SonicWall has warned of suspected attempts to exploit a critical authentication bypass vulnerability in its Secure Mobile Access (SMA) 1000 Series appliances. The flaw, tracked as CVE-2026-152654, has a severity score of 9.8 out of 10. SonicWall has ",
+    "created_at": "2026-12-18T09:01:26.253132+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185089",
+    "title": "Google Chrome Flaw Exposes Users to Remote Code Execution Through Crafted HTML Pages",
+    "link": "https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/",
+    "published": "Fri, 18 Dec 2026 08:57:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google has patched a critical Chrome vulnerability that could let a remote attacker run malicious code outside the browser’s sandbox when a user opens a specially crafted HTML page. The flaw, tracked as CVE-2026-155242, affects desktop Chrome version",
+    "created_at": "2026-12-18T09:01:43.517086+00:00"
   }
 ]
