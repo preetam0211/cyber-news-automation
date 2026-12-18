@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172543",
-    "title": "Critical Java4Shell Flaw Lets Hackers Execute Code Without Authentication on OpenJDK Servers",
-    "link": "https://cybersecuritynews.com/java4shell/",
-    "published": "Wed, 18 Nov 2026 02:26:29 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical flaw in OpenJDK’s Base64 decoder can let a remote attacker run code on an affected server without signing in. The vulnerability, dubbed Java4Shell and tracked as CVE-2026-114938, can also crash the Java Virtual Machine (JVM) or expose sens",
-    "created_at": "2026-11-18T02:31:07.034697+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172550",
     "title": "Microsoft’s Agent Framework PyPI Package Hacked to Steal Azure and GitHub Credentials",
     "link": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/",
