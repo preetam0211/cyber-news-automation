@@ -1,50 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172636",
-    "title": "Microsoft’s AI Uncovers 99 Security Issues in Express, ImageMagick and Other Open-Source Projects",
-    "link": "https://cybersecuritynews.com/microsofts-ai-uncovers-99-security-issues/",
-    "published": "Wed, 18 Nov 2026 14:06:31 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft and GitHub sent 99 verified security reports to six open-source projects, including Express and ImageMagick, after an AI pilot identified thousands of potential vulnerabilities. In its Nov. 17 announcement, GitHub said maintainers had fixed",
-    "created_at": "2026-11-18T14:31:30.352460+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172668",
-    "title": "New Hello Again Attack Bypasses Windows Hello and BitLocker PIN Lockout Protection",
-    "link": "https://cybersecuritynews.com/hello-attack-bypasses-windows-hello-and-bitlocker/",
-    "published": "Wed, 18 Nov 2026 14:16:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Researchers have shown that someone with a laptop and a few cheap parts can guess a Windows Hello PIN in about 40 hours. With the lockout working as designed, the same job would take 69 days. The same trick also cuts the worst-case time to crack a de",
-    "created_at": "2026-11-18T14:31:42.596610+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172664",
-    "title": "Microsoft Unveils Windows Server 2028 With Hundreds of Security Protections Enabled by Default",
-    "link": "https://cybersecuritynews.com/windows-server-2028-security/",
-    "published": "Wed, 18 Nov 2026 14:23:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has released Windows Server 2028 in public preview. The biggest change is that a new server now starts in a locked-down state rather than an open one. Hundreds of security settings are on from the first boot, so admins no longer need to har",
-    "created_at": "2026-11-18T14:31:47.301091+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172661",
-    "title": "OX Security Launches OX Radar and Response Center to Show Companies Which Cyber Threats Actually Affect Them",
-    "link": "https://cybersecuritynews.com/ox-security-ox-radar-response-center/",
-    "published": "Wed, 18 Nov 2026 14:30:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "New York, United States, November 18th, 2026, CyberNewswire New technology monitors critical vulnerabilities and supply chain threats, automatically assessing customer exposure and guiding remediation OX Security, a leader in AI-native application pr",
-    "created_at": "2026-11-18T14:32:06.846499+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-    "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-    "link": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-    "published": "Wed, 18 Nov 2026 19:41:28 +0530",
-    "source": "The Hacker News",
-    "summary": "The suspected Chinese advanced persistent threat (APT) group behind the sophisticated EggStreme malware has rebuilt its toolkit as it continues to target government organizations in the Philippines.\n\n&quot;When attackers are exposed, the cheap respon",
-    "created_at": "2026-11-18T15:01:21.583961+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
     "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
     "link": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
@@ -9817,5 +9772,23 @@
     "source": "CybersecurityNews",
     "summary": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the ever",
     "created_at": "2026-12-18T14:31:23.887864+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185352",
+    "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+    "link": "https://cybersecuritynews.com/self-spreading-xred-malware/",
+    "published": "Fri, 18 Dec 2026 14:57:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spre",
+    "created_at": "2026-12-18T15:01:19.081650+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185446",
+    "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+    "link": "https://cybersecuritynews.com/ai-gateways/",
+    "published": "Fri, 18 Dec 2026 14:57:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the to",
+    "created_at": "2026-12-18T15:01:24.976213+00:00"
   }
 ]
