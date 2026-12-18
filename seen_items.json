@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172593",
-    "title": "Hackers Impersonate Major Defense Companies to Spread GravityRAT Spyware and Steal Sensitive Data",
-    "link": "https://cybersecuritynews.com/spread-gravityrat-spyware/",
-    "published": "Wed, 18 Nov 2026 08:07:47 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are using the logos of major defense and aerospace companies on a fake recruitment website to spread GravityRAT spyware. The site promises connections to overseas employers and offers an Android résumé builder that can steal text messages, lo",
-    "created_at": "2026-11-18T08:31:14.303885+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
     "title": "British Scattered Spider hacker sentenced to 6 years in prison",
     "link": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
@@ -9817,5 +9808,23 @@
     "source": "CybersecurityNews",
     "summary": "Broadcom disclosed 13 VMware vulnerabilities on December 17, 2026, including three critical flaws that could let an attacker with administrator access inside a virtual machine run code on the host. The flaws were reported privately and are covered by",
     "created_at": "2026-12-18T08:01:38.323221+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "title": "1password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+    "source": "BleepingComputer",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer&#x27;s personal computer with malware in a fake job interview. [...]",
+    "created_at": "2026-12-18T08:31:11.194721+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185055",
+    "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
+    "link": "https://cybersecuritynews.com/redis-development-systems-breached/",
+    "published": "Fri, 18 Dec 2026 08:29:09 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Redis has confirmed that an attacker breached its development systems, exposed internal credentials, and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and ",
+    "created_at": "2026-12-18T08:31:15.841301+00:00"
   }
 ]
