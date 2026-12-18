@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-    "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
-    "link": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-    "published": "Wed, 18 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Attackers are using deepfakes, helpdesk impersonation, and fake IT support requests to deceive employees and gain unauthorized access to corporate systems. Specops Software examines real-world attacks and explains how stronger identity verification c",
-    "created_at": "2026-11-18T15:01:48.966677+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172678",
     "title": "Armornet Debuts AI Security for the Code and Vendors Companies Trust",
     "link": "https://cybersecuritynews.com/armornet-ai-software-supply-chain-vendor-security/",
@@ -9790,5 +9781,14 @@
     "source": "CybersecurityNews",
     "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the to",
     "created_at": "2026-12-18T15:01:24.976213+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+    "source": "BleepingComputer",
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guar",
+    "created_at": "2026-12-18T15:31:21.591578+00:00"
   }
 ]
