@@ -1,59 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-    "title": "Hackers Exploiting Critical Puppet RCE Flaw Affecting Enterprise Management Servers",
-    "link": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-    "published": "Wed, 18 Nov 2026 13:54:31 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical security flaw impacting Perforce Puppet, an enterprise infrastructure-as-code (IaC) and configuration management platform, to its Known Exploited Vulnerabili",
-    "created_at": "2026-11-18T10:01:17.175863+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172567",
-    "title": "Researchers Break AMD SEV-SNP Security to Read Encrypted Virtual Machine Memory Using a GPU",
-    "link": "https://cybersecuritynews.com/amd-sev-snp-security-bypassed/",
-    "published": "Wed, 18 Nov 2026 09:34:35 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An attack called Mior uses a graphics card to bypass AMD SEV-SNP, allowing access to confidential virtual machine memory, modification of guest memory, and making altered VMs appear to run trusted software. Tracked as CVE-2026-0462, the flaw carries ",
-    "created_at": "2026-11-18T10:01:28.485893+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172606",
-    "title": "Atlassian Patches 318 Security Vulnerabilities Across Jira, Confluence, Bitbucket and Other Products",
-    "link": "https://cybersecuritynews.com/atlassian-patches-318-security-vulnerabilities/",
-    "published": "Wed, 18 Nov 2026 09:43:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Atlassian’s November 2026 security bulletin lists fixes for 318 vulnerability entries across Jira Software, Jira Service Management, Confluence, Bitbucket, Bamboo, Crowd, Fisheye and Crucible. Published on November 17, the bulletin covers fixes shipp",
-    "created_at": "2026-11-18T10:01:39.587812+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172597",
-    "title": "Tails Released Emergency Tor Browser Update to fix uBlock Origin Flaw",
-    "link": "https://cybersecuritynews.com/tails-tor-browser-update-to-fix-ublock-origin-flaw/",
-    "published": "Wed, 18 Nov 2026 09:45:51 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Tor Project released Tails 7.17.1 on November 17, 2026, to fix a critical security flaw in uBlock Origin, the ad blocker bundled with Tor Browser in Tails. The emergency update temporarily removes the extension. A malicious website could trick a ",
-    "created_at": "2026-11-18T10:01:45.617588+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172428",
-    "title": "Anthropic Reduces Vulnerability Disclosure Deadline from 90 to 30 Days as AI Quickly Identifies Flaws",
-    "link": "https://cybersecuritynews.com/anthropic-cuts-critical-vulnerability-disclosure-deadline/",
-    "published": "Wed, 18 Nov 2026 09:48:45 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic is shrinking the time it gives software makers to fix serious security flaws before the details go public. The company says AI is now finding bugs so fast that the old 90-day window no longer makes sense. In an update to its coordinated vul",
-    "created_at": "2026-11-18T10:01:56.571008+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172407",
-    "title": "Hackers Hijack Old Bitly Links in Burger King, McDonald’s and Trump Posts to Redirect Users",
-    "link": "https://cybersecuritynews.com/hackers-hijack-old-bitly-links/",
-    "published": "Wed, 18 Nov 2026 10:27:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Old Bitly links shared by Burger King, McDonald’s, and other prominent X accounts now redirect users to unrelated websites, videos, and offensive content, exposing long-standing social media posts to link hijacking. According to CNN’s reporting, affe",
-    "created_at": "2026-11-18T10:31:11.670289+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
     "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
     "link": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
@@ -9862,5 +9808,23 @@
     "source": "CybersecurityNews",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity Pin",
     "created_at": "2026-12-18T10:01:07.985170+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "published": "Fri, 18 Dec 2026 05:20:40 -0500",
+    "source": "BleepingComputer",
+    "summary": "Deloitte, one of the world&#x27;s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+    "created_at": "2026-12-18T10:31:10.901561+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185227",
+    "title": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall",
+    "link": "https://cybersecuritynews.com/windows-11-update-fails/",
+    "published": "Fri, 18 Dec 2026 10:29:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft says some Windows 11 PCs can download the December 2026 security update but fail to install it, sometimes after progress reaches 99%. The failure shows error 0x800f081f. According to the updated KB5135566 release notes, affected PCs now sta",
+    "created_at": "2026-12-18T10:31:20.721114+00:00"
   }
 ]
