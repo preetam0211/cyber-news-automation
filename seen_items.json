@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-    "title": "Java4Shell (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak on Java 17+ AVX-512 VBMI Servers",
-    "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-    "published": "Wed, 18 Nov 2026 09:57:41 +0530",
-    "source": "The Hacker News",
-    "summary": "A Java flaw called Java4Shell can let attackers without an account run their own code on Jira, Jenkins, Keycloak, and three other widely used applications, says Calif, the security research firm that disclosed it this week.\n\nThe flaw is present in Ja",
-    "created_at": "2026-11-18T05:31:09.214038+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172560",
-    "title": "Critical Apache HTTP Server RCE Vulnerability Actively Exploited in Attacks",
-    "link": "https://cybersecuritynews.com/apache-http-server-rce-exploitation/",
-    "published": "Wed, 18 Nov 2026 05:06:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Apache’s HTTP/2 module, mod_http2, has a critical flaw tracked as CVE-2026-119618 that reportedly allows unauthenticated remote code execution. Apache released version 2.4.71 on November 11 to fix the flaw, which it rates as critical, while Singapore",
-    "created_at": "2026-11-18T05:31:19.505246+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
     "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
     "link": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
@@ -9808,5 +9790,32 @@
     "source": "CybersecurityNews",
     "summary": "A fake LinkedIn job interview gave an attacker a way into 1Password’s development systems, leading to the theft of names, email addresses, and account details from some customers in its U.S. environment. In its December 17 investigation update, 1Pass",
     "created_at": "2026-12-18T05:01:21.322943+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "published": "Fri, 18 Dec 2026 10:48:19 +0530",
+    "source": "The Hacker News",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe ",
+    "created_at": "2026-12-18T06:01:31.138293+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+    "source": "The Hacker News",
+    "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&#x27;s believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8),",
+    "created_at": "2026-12-18T06:01:42.821323+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "published": "Fri, 18 Dec 2026 10:51:43 +0530",
+    "source": "The Hacker News",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerab",
+    "created_at": "2026-12-18T06:01:54.519537+00:00"
   }
 ]
