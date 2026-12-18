@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172601",
-    "title": "Hackers Target US Trucking Companies With Fake Freight Portals to Steal Credentials and Deploy Malware",
-    "link": "https://cybersecuritynews.com/fake-freight-portals/",
-    "published": "Wed, 18 Nov 2026 09:05:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are targeting US trucking companies with fake freight portals, bogus carrier verification notices, and phony broker paperwork. Some sites collect fleet fuel card passwords and one-time codes. Others disguise malware as routine downloads, turn",
-    "created_at": "2026-11-18T09:31:18.539492+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-    "title": "Microsoft announces Windows Server 2028 with hardened security",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-    "published": "Wed, 18 Nov 2026 04:24:31 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has announced Windows Server 2028, the next major release of its server operating system, at the Ignite 2026 conference on Tuesday. [...]",
-    "created_at": "2026-11-18T09:31:30.405045+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172581",
-    "title": "4-Year-Old NVIDIA Linux GPU Flaw Lets Users Hijack Entire Shared Servers",
-    "link": "https://cybersecuritynews.com/4-year-old-nvidia-linux-gpu-flaw/",
-    "published": "Wed, 18 Nov 2026 09:28:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A four-year-old NVIDIA Linux GPU driver flaw, tracked as CVE-2026-47501 and dubbed ForgePtr, could let users with access to a vulnerable GPU take control of the entire server. The flaw allowed Stealthium researchers to gain root, the highest level of",
-    "created_at": "2026-11-18T09:31:42.020873+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
     "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
     "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
@@ -9844,5 +9817,50 @@
     "source": "CybersecurityNews",
     "summary": "Google has patched a critical Chrome vulnerability that could let a remote attacker run malicious code outside the browser’s sandbox when a user opens a specially crafted HTML page. The flaw, tracked as CVE-2026-155242, affects desktop Chrome version",
     "created_at": "2026-12-18T09:01:43.517086+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evide",
+    "created_at": "2026-12-18T09:31:16.497186+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185062",
+    "title": "Abbott Cancer Diagnostics Breach Reportedly Affects 14.5 Million People",
+    "link": "https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/",
+    "published": "Fri, 18 Dec 2026 09:12:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A data breach at Abbott’s Cancer Diagnostics business, formerly Exact Sciences, reportedly affected nearly 14.5 million people. Abbott began notifying individuals on Dec. 11, 2026, after reviewing the files involved in the incident. The company said ",
+    "created_at": "2026-12-18T09:31:26.442229+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+    "source": "BleepingComputer",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "created_at": "2026-12-18T09:31:32.504580+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185078",
+    "title": "North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds",
+    "link": "https://cybersecuritynews.com/fake-job-interviews-2/",
+    "published": "Fri, 18 Dec 2026 09:17:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "North Korean hackers used a fake blockchain company called CITA Lab to lure cryptocurrency employees into job interviews and turn coding tests into a route to corporate funds. The FBI attributed the campaign to TraderTraitor, a North Korean threat gr",
+    "created_at": "2026-12-18T09:31:41.329246+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185066",
+    "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+    "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+    "published": "Fri, 18 Dec 2026 09:28:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "ServiceNow has fixed a critical vulnerability in its AI Platform that could let attackers run code on an affected instance without signing in. The flaw, tracked as CVE-2026-138442, carries a CVSS 4.0 score of 9.3 out of 10. ServiceNow deployed a fix ",
+    "created_at": "2026-12-18T09:31:49.335412+00:00"
   }
 ]
