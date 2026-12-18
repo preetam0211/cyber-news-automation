@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172575",
-    "title": "Japan Shuts Down Fugaku Supercomputer After Hackers Breach Internal Servers",
-    "link": "https://cybersecuritynews.com/japan-shuts-down-fugaku-supercomputer/",
-    "published": "Wed, 18 Nov 2026 07:59:16 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Japan’s RIKEN research institute suspended operations of its Fugaku supercomputer on November 14, 2026, after an intruder breached the system’s internal operations network and installed malicious software on some servers. The breach may have exposed ",
-    "created_at": "2026-11-18T08:01:12.664584+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172593",
     "title": "Hackers Impersonate Major Defense Companies to Spread GravityRAT Spyware and Steal Sensitive Data",
     "link": "https://cybersecuritynews.com/spread-gravityrat-spyware/",
@@ -9790,5 +9781,41 @@
     "source": "The Hacker News",
     "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password&#x27;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yeste",
     "created_at": "2026-12-18T07:01:27.335399+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184691",
+    "title": "10 Leading Firewall Solutions for Financial Services in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/firewall-solutions-financial-services-2027/",
+    "published": "Fri, 18 Dec 2026 07:33:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Banks, insurers, and fintechs run some of the most relentlessly probed networks anywhere, and the firewall is where that pressure first lands. A financial NGFW must read encrypted traffic at high volume, carve the network into contained zones so an i",
+    "created_at": "2026-12-18T08:01:16.937349+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184723",
+    "title": "10 Leading Free Firewall Solutions to Use in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/free-firewall-solutions-2027/",
+    "published": "Fri, 18 Dec 2026 07:38:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A capable firewall no longer requires a purchase order. In 2027 a mature set of free firewall platforms many fully open-source, some free editions of commercial products delivers genuine next-generation protection at zero licence cost, from stateful ",
+    "created_at": "2026-12-18T08:01:22.614938+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=184942",
+    "title": "10 Leading Cisco Alternatives for 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/cisco-alternatives-2027/",
+    "published": "Fri, 18 Dec 2026 07:44:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Cisco Secure Firewall is a capable platform, and for an organisation deep in the Cisco networking estate it is often the right call. But plenty of teams in 2027 are evaluating alternatives, and the reasons are usually concrete: they are not standardi",
+    "created_at": "2026-12-18T08:01:32.562884+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185044",
+    "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+    "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+    "published": "Fri, 18 Dec 2026 07:59:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Broadcom disclosed 13 VMware vulnerabilities on December 17, 2026, including three critical flaws that could let an attacker with administrator access inside a virtual machine run code on the host. The flaws were reported privately and are covered by",
+    "created_at": "2026-12-18T08:01:38.323221+00:00"
   }
 ]
