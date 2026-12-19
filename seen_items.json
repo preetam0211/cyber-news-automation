@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173004",
-    "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Urges Users to Update",
-    "link": "https://cybersecuritynews.com/php-8-released/",
-    "published": "Thu, 19 Nov 2026 14:42:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The PHP security team has warned of vulnerabilities across all branches covered by its November 19, 2026 security update, with the most severe issues rated critical. The team urged website operators and hosting providers to update promptly. The criti",
-    "created_at": "2026-11-19T15:01:17.512179+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-    "title": "Critical NGINX ‘NGINX2Root’ bugs let attackers hijack servers",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-    "published": "Thu, 19 Nov 2026 09:57:24 -0500",
-    "source": "BleepingComputer",
-    "summary": "Two critical NGINX vulnerabilities dubbed &quot;nginx2root&quot; allow unauthenticated attackers to execute code remotely on vulnerable web servers, with researchers demonstrating how the flaws can be chained with a Linux kernel bug to gain root acce",
-    "created_at": "2026-11-19T15:01:30.804718+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-    "title": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
-    "link": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-    "published": "Thu, 19 Nov 2026 20:03:06 +0530",
-    "source": "The Hacker News",
-    "summary": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site.\n\nThat can lead to a site takeover or remote code execution, and the proje",
-    "created_at": "2026-11-19T15:31:03.909975+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-    "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-    "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-    "published": "Thu, 19 Nov 2026 20:15:06 +0530",
-    "source": "The Hacker News",
-    "summary": "The PHP Foundation has released security updates to address multiple critical security flaws that could be exploited to achieve remote code execution on affected deployments, including CVE-2026-115560.\n\nThe list of vulnerabilities is as follows -\n\n\n ",
-    "created_at": "2026-11-19T15:31:04.823581+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
     "title": "Five warning signs of ransomware breach before encryption or data theft",
     "link": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
@@ -9691,5 +9655,23 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in the Linux kernel&#x27;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw&#x27",
     "created_at": "2026-12-19T09:34:15.612804+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+    "source": "BleepingComputer",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "created_at": "2026-12-19T15:31:19.104769+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+    "source": "BleepingComputer",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&#x27;s Codex and Anthropic&#x27;s Claude Code repositor",
+    "created_at": "2026-12-19T15:31:30.039048+00:00"
   }
 ]
