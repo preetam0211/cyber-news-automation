@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172742",
-    "title": "WordPress 7.1.5 Patches 20 Security Issues, Including Potential RCE and SQL Injection Flaws",
-    "link": "https://cybersecuritynews.com/wordpress-7-1-5-patches-20-security-issues/",
-    "published": "Thu, 19 Nov 2026 02:16:02 +0000",
-    "source": "CybersecurityNews",
-    "summary": "WordPress released version 7.1.5 on November 18, 2026, to address 20 security issues in WordPress Core. The update fixes a flaw that could allow someone without an account to run code on a vulnerable server, two SQL injection flaws, and a weakness th",
-    "created_at": "2026-11-19T03:01:16.229733+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172746",
     "title": "Hackers Exploiting Java4Shell RCE Flaw Using ARTEX Disguise Themselves as Chrome",
     "link": "https://cybersecuritynews.com/java4shell-rce-flaw-exploited/",
@@ -9691,5 +9682,23 @@
     "source": "BleepingComputer",
     "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
     "created_at": "2026-12-18T23:01:12.327341+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185293",
+    "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+    "link": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+    "published": "Sat, 19 Dec 2026 02:40:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentials to last at least three days. The guidance, publ",
+    "created_at": "2026-12-19T03:01:16.981267+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185651",
+    "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+    "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+    "published": "Sat, 19 Dec 2026 02:49:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026. In its preliminary post-incident review, Mi",
+    "created_at": "2026-12-19T03:01:27.989322+00:00"
   }
 ]
