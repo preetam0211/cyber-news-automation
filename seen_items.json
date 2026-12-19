@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-    "title": "Five warning signs of ransomware breach before encryption or data theft",
-    "link": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-    "published": "Thu, 19 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Ransomware attacks often involve credential theft, lateral movement, and attempts to disable security controls long before encryption begins. Acronis examines five warning signs that can help defenders detect intrusions earlier, contain malicious act",
-    "created_at": "2026-11-19T15:31:33.774686+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-    "title": "Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication",
-    "link": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-    "published": "Thu, 19 Nov 2026 20:41:06 +0530",
-    "source": "The Hacker News",
-    "summary": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today.\n\nFixed versions are out for all supported branc",
-    "created_at": "2026-11-19T15:31:56.261084+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172953",
-    "title": "Criminal IP Launches AITEM to Connect Asset Discovery with AI-Powered Exposure Management",
-    "link": "https://cybersecuritynews.com/criminal-ip-launches-aitem-to-connect-asset-discovery-with-ai-powered-exposure-management/",
-    "published": "Thu, 19 Nov 2026 15:03:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Torrance, California, USA, November 19th, 2026, CyberNewswire Criminal IP, a cyber threat intelligence platform developed by AI SPERA, officially launched Criminal IP AITEM (AI-Powered Threat Exposure Management) on November 18, 2026. An evolution of",
-    "created_at": "2026-11-19T16:01:06.844307+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173076",
     "title": "JPMorgan Chase Confirms Third-Party Cyberattack That May Have Exposed Customer Names and Emails",
     "link": "https://cybersecuritynews.com/jpmorgan-third-party-data-breach/",
