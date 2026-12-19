@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-    "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-    "link": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-    "published": "Thu, 19 Nov 2026 13:44:00 +0530",
-    "source": "The Hacker News",
-    "summary": "Low-privilege database accounts that cannot read a single application table can still be used to run code on the database server itself, a researcher has shown, by reaching memory-corruption bugs in the engine code behind ordinary SQL.\n\nThe exploits,",
-    "created_at": "2026-11-19T09:01:13.499872+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172785",
     "title": "Ruby Patches 7 Security Vulnerabilities, Including Buffer Overflow and RCE Flaws",
     "link": "https://cybersecuritynews.com/ruby-patches-7-security-vulnerabilities/",
