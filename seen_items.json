@@ -1,59 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172785",
-    "title": "Ruby Patches 7 Security Vulnerabilities, Including Buffer Overflow and RCE Flaws",
-    "link": "https://cybersecuritynews.com/ruby-patches-7-security-vulnerabilities/",
-    "published": "Thu, 19 Nov 2026 08:32:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Ruby maintainers released Ruby 4.0.10, 3.4.13, and 3.3.14 to fix seven security vulnerabilities in the language’s regular expression engine and string case-conversion code. Several flaws can allow remote code execution (RCE), which means an attacker ",
-    "created_at": "2026-11-19T09:01:22.801955+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172766",
-    "title": "Splunk Patches Critical 9.9 RCE and Authentication Bypass Vulnerabilities in SOAR and Enterprise",
-    "link": "https://cybersecuritynews.com/splunk-patches-vulnerabilities/",
-    "published": "Thu, 19 Nov 2026 08:36:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Splunk has released security updates for Splunk SOAR and Splunk Enterprise to fix a critical remote code execution flaw and a separate authentication bypass. The SOAR flaw, tracked as CVE-2026-131253, scored 9.9 out of 10 and requires an account with",
-    "created_at": "2026-11-19T09:01:36.497321+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172799",
-    "title": "ruby2ßhell: Critical One-Byte Heap Overflow in Ruby Could Allow RCE Attacks",
-    "link": "https://cybersecuritynews.com/ruby2shell-rce/",
-    "published": "Thu, 19 Nov 2026 08:41:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Ruby has patched a critical memory corruption flaw that can allow remote code execution (RCE) on vulnerable servers. Tracked as GHSA-34m4-m9fh-gqp5 and named ruby2ßhell by Veria Labs, the flaw affects Ruby’s string case conversion code. Researchers r",
-    "created_at": "2026-11-19T09:01:50.516662+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-    "title": "Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE",
-    "link": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-    "published": "Thu, 19 Nov 2026 14:12:11 +0530",
-    "source": "The Hacker News",
-    "summary": "Ruby contains seven memory-safety flaws in its regular expression engine and its string case-conversion code. For five of them, its maintainers say, proof-of-concept exploits, or PoCs, have shown that crafted input can run code on the machine.\n\n&quot",
-    "created_at": "2026-11-19T09:01:52.708929+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=172810",
-    "title": "Hackers Deploy Overlord RAT That Survives Windows Resets and Crashes Systems When Terminated",
-    "link": "https://cybersecuritynews.com/hackers-deploy-overlord-rat/",
-    "published": "Thu, 19 Nov 2026 08:51:32 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A financially motivated hacking group is deploying Overlord RAT, a Windows remote access trojan that can return after a victim uses “Reset this PC.” The malware can also trigger a blue screen if a user or security tool forcibly ends its process. The ",
-    "created_at": "2026-11-19T09:02:07.334928+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-    "title": "NVIDIA investigating Gentlemen ransomware breach claims",
-    "link": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-    "published": "Thu, 19 Nov 2026 04:23:21 -0500",
-    "source": "BleepingComputer",
-    "summary": "NVIDIA is investigating claims of a security breach after the Gentlemen ransomware group has added the company to its dark web data leak site. [...]",
-    "created_at": "2026-11-19T09:31:12.158730+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172893",
     "title": "Hackers Target European Commission with ARTEX AI Tool in Major Cyberattack",
     "link": "https://cybersecuritynews.com/european-commission-cyberattack/",
@@ -9664,5 +9610,230 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in the Linux kernel&#x27;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw&#x27",
     "created_at": "2026-12-19T08:31:17.525000+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-1609679286521257051",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "published": "2026-12-17T14:17:35.583+05:30",
+    "source": "The Hacker News",
+    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDAT",
+    "created_at": "2026-12-19T09:31:17.222673+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-1115561674786898530",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "published": "2026-12-17T17:00:39.669+05:30",
+    "source": "The Hacker News",
+    "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount eve",
+    "created_at": "2026-12-19T09:31:24.181560+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-7189505245487974555",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "published": "2026-12-17T18:10:00.000+05:30",
+    "source": "The Hacker News",
+    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numero",
+    "created_at": "2026-12-19T09:31:36.062003+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-6048577683129719216",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "published": "2026-12-17T18:27:41.005+05:30",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n&quot;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery an",
+    "created_at": "2026-12-19T09:31:43.663667+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-532949832265283320",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "published": "2026-12-17T19:21:19.769+05:30",
+    "source": "The Hacker News",
+    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto&#x27;s Citizen Lab reconstruc",
+    "created_at": "2026-12-19T09:31:50.389402+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-4047914434789383479",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "published": "2026-12-17T19:54:20.273+05:30",
+    "source": "The Hacker News",
+    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his ",
+    "created_at": "2026-12-19T09:32:21.829675+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-1576549933351355141",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "published": "2026-12-17T20:19:19.456+05:30",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need f",
+    "created_at": "2026-12-19T09:32:32.774632+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-2388892949540690699",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "published": "2026-12-17T20:25:00.185+05:30",
+    "source": "The Hacker News",
+    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP&#x27;s Apache module since 2003 and 2005, according to the advisories published tod",
+    "created_at": "2026-12-19T09:32:43.670946+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-5377635199656479205",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "published": "2026-12-18T00:25:47.575+05:30",
+    "source": "The Hacker News",
+    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits",
+    "created_at": "2026-12-19T09:32:54.678006+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-8589446155440533610",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "published": "2026-12-18T01:18:21.052+05:30",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project&#x27;s security team, went fur",
+    "created_at": "2026-12-19T09:33:00.427207+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-5861807392135425865",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "published": "2026-12-18T10:48:19.815+05:30",
+    "source": "The Hacker News",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the sys",
+    "created_at": "2026-12-19T09:33:05.013719+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-2568777098477127188",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "published": "2026-12-18T10:51:26.269+05:30",
+    "source": "The Hacker News",
+    "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&#x27;s believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8),",
+    "created_at": "2026-12-19T09:33:14.417233+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-229548552325075814",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "published": "2026-12-18T10:51:43.241+05:30",
+    "source": "The Hacker News",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerab",
+    "created_at": "2026-12-19T09:33:18.938567+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-8033838536390235622",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "published": "2026-12-18T11:30:54.608+05:30",
+    "source": "The Hacker News",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in &quot;limited, targeted attacks,&quot; Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meanin",
+    "created_at": "2026-12-19T09:33:23.664415+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-4709729670481762997",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "published": "2026-12-18T11:34:58.854+05:30",
+    "source": "The Hacker News",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password&#x27;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yeste",
+    "created_at": "2026-12-19T09:33:28.347700+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-2298980832362942417",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "published": "2026-12-18T14:26:08.125+05:30",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evide",
+    "created_at": "2026-12-19T09:33:33.168277+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-2921993311894471510",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "published": "2026-12-18T16:43:35.991+05:30",
+    "source": "The Hacker News",
+    "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the pro",
+    "created_at": "2026-12-19T09:33:37.910543+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-6403185390122929632",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "published": "2026-12-18T16:55:19.070+05:30",
+    "source": "The Hacker News",
+    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven&#x27;t progressed to the ",
+    "created_at": "2026-12-19T09:33:42.513927+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-4952260108760478238",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "published": "2026-12-18T17:07:38.160+05:30",
+    "source": "The Hacker News",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt&#x27;s assessed that the goal of the campaign is to target think-tank fel",
+    "created_at": "2026-12-19T09:33:47.102111+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-4179398559668539011",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "published": "2026-12-18T17:32:23.418+05:30",
+    "source": "The Hacker News",
+    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&#x27;s maintainers disclosed today in five secu",
+    "created_at": "2026-12-19T09:33:51.691352+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-2410060524209445918",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "published": "2026-12-18T23:14:35.598+05:30",
+    "source": "The Hacker News",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
+    "created_at": "2026-12-19T09:33:56.684072+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-8809050163195311840",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "published": "2026-12-18T23:15:31.782+05:30",
+    "source": "The Hacker News",
+    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n&quot;SUOMIRAT is delivered as a malicious l",
+    "created_at": "2026-12-19T09:34:01.368999+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-5783159211944132541",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "published": "2026-12-19T12:19:06.596+05:30",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) ",
+    "created_at": "2026-12-19T09:34:06.302237+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-466844996144204854",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "published": "2026-12-19T12:27:04.290+05:30",
+    "source": "The Hacker News",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&#x27; interests and shopping preferences with Facebook and Instagram.\n\n&quot;This will help personalise your experienc",
+    "created_at": "2026-12-19T09:34:10.956967+00:00"
+  },
+  {
+    "guid": "tag:blogger.com,1999:blog-4802841478634147276.post-4386702420195140998",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "2026-12-19T12:53:54.214+05:30",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Linux kernel&#x27;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw&#x27",
+    "created_at": "2026-12-19T09:34:15.612804+00:00"
   }
 ]
