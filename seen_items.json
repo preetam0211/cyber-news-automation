@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172774",
-    "title": "Chinese Hackers Upgrade EggStreme Malware With Silent Backdoor to Evade Security Detection",
-    "link": "https://cybersecuritynews.com/eggstreme-malware/",
-    "published": "Thu, 19 Nov 2026 07:19:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A suspected Chinese cyberespionage group has rebuilt its EggStreme malware framework, adding a Windows backdoor that waits for an incoming connection instead of calling out to an attacker-controlled server. Bitdefender’s November 18, 2026, report tra",
-    "created_at": "2026-11-19T08:01:14.372471+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
     "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
     "link": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
@@ -9673,5 +9664,14 @@
     "source": "The Hacker News",
     "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&#x27; interests and shopping preferences with Facebook and Instagram.\n\n&quot;This will help personalise your experienc",
     "created_at": "2026-12-19T07:31:22.911839+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Linux kernel&#x27;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw&#x27",
+    "created_at": "2026-12-19T08:31:17.525000+00:00"
   }
 ]
