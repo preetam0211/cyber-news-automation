@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172923",
-    "title": "Hackers Exploit Microsoft 365 Device Code Authentication to Hijack Accounts and Bypass MFA",
-    "link": "https://cybersecuritynews.com/device-code-authentication/",
-    "published": "Thu, 19 Nov 2026 12:26:09 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are targeting Microsoft 365 accounts with fake payment notices and SharePoint documents that lead employees to a genuine Microsoft sign-in page. The November 2026 campaigns turn a routine task, such as checking whether an invoice was paid, in",
-    "created_at": "2026-11-19T12:31:23.551235+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/everything-is-web-application-including.html",
     "title": "Everything Is a Web Application, Including Your Firewall",
     "link": "https://thehackernews.com/2026/11/everything-is-web-application-including.html",
