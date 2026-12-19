@@ -9655,5 +9655,23 @@
     "source": "CybersecurityNews",
     "summary": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026. In its preliminary post-incident review, Mi",
     "created_at": "2026-12-19T03:01:27.989322+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) ",
+    "created_at": "2026-12-19T07:31:13.006110+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+    "source": "The Hacker News",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&#x27; interests and shopping preferences with Facebook and Instagram.\n\n&quot;This will help personalise your experienc",
+    "created_at": "2026-12-19T07:31:22.911839+00:00"
   }
 ]
