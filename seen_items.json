@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172649",
-    "title": "Hackers Abuse CyberPower UPS Software to Execute SYSTEM Commands and Dump Active Directory Data",
-    "link": "https://cybersecuritynews.com/hackers-abuse-cyberpower-ups-software/",
-    "published": "Thu, 19 Nov 2026 04:10:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Exploited CyberPower PowerPanel Business software for managing uninterruptible power supplies (UPS) to gain SYSTEM-level access to a Windows domain controller. Symantec reported on November 18 that the attackers used a built-in scripting feature to c",
-    "created_at": "2026-11-19T04:31:10.720895+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
     "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
     "link": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
