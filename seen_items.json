@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172990",
-    "title": "Critical VMware vCenter Flaws Let Hackers Bypass Authentication and Access Servers",
-    "link": "https://cybersecuritynews.com/vmware-vcenter-authentication-bypass/",
-    "published": "Thu, 19 Nov 2026 16:30:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Broadcom has released fixes for five VMware flaws, and one lets anyone with network access to vCenter skip login. Broadcom published the advisory, VMSA-2026-0009, on November 19, 2026. It covers vCenter, SDDC Manager, and VMware Tools. CVSS scores ra",
-    "created_at": "2026-11-19T17:31:19.183639+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173057",
-    "title": "New phpAfterShell Attack Bypasses PHP2Shell Fix to Enable Remote Code Execution",
-    "link": "https://cybersecuritynews.com/phpaftershell-rce/",
-    "published": "Thu, 19 Nov 2026 16:50:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new PHP attack dubbed phpAfterShell can lead to unauthenticated remote code execution on vulnerable servers, even if they have the October patches for PHP2Shell. Researchers at Depthfirst disclosed the flaw on November 19 and demonstrated how it co",
-    "created_at": "2026-11-19T17:31:40.040740+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-    "title": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
-    "link": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-    "published": "Thu, 19 Nov 2026 22:29:56 +0530",
-    "source": "The Hacker News",
-    "summary": "PHP&#x27;s default file-based session storage can be made to return objects an attacker chose, by cutting off a session write at the right moment. When combined with a second weakness, such as a suitable gadget chain in the app, those objects can all",
-    "created_at": "2026-11-19T18:01:07.164177+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
     "title": "Transport for London breach exposes 265,000 Oyster card users' data",
     "link": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
