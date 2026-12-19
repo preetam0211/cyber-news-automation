@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172935",
-    "title": "Hackers Steal US Bank, IRS and Social Security Login Credentials From Infected Computers",
-    "link": "https://cybersecuritynews.com/hackers-steal-us-bank/",
-    "published": "Thu, 19 Nov 2026 13:43:37 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Russian-speaking cybercrime operation has been stealing logins for US banks, the IRS and Social Security from infected Windows PCs. The victims were ordinary people. Many used a password manager and multi-factor authentication (MFA), and it did not",
-    "created_at": "2026-11-19T14:01:53.241838+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=172941",
     "title": "BADBOX 3.0 Malware Infects Android TV Boxes to Generate 40 Billion Fraudulent Ad Requests Daily",
     "link": "https://cybersecuritynews.com/badbox-3-0-malware/",
