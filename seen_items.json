@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-    "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-    "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-    "published": "Fri, 20 Nov 2026 23:27:20 +0530",
-    "source": "The Hacker News",
-    "summary": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages.\n\nThe vulnerability, tracked as CVE-2026-23871, has been described as a case",
-    "created_at": "2026-11-20T19:31:12.121854+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=35445",
     "title": "14 Best Enterprise Risk Management Tools 2027",
     "link": "https://cybersecuritynews.com/enterprise-risk-management-tools/",
