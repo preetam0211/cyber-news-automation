@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173344",
-    "title": "Over 100 Debian Packages Still Contain Distrusted CA Certificates Despite Security Updates",
-    "link": "https://cybersecuritynews.com/debian-packages-ca-certificates/",
-    "published": "Fri, 20 Nov 2026 16:39:48 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A scan of a Debian package mirror found that more than 100 packages still contained copies of distrusted certificate authority (CA) certificates after Debian removed them from its system trust store. Debian developer Steve McIntyre posted the scan re",
-    "created_at": "2026-11-20T17:01:22.220082+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
     "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
     "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
