@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/",
-    "title": "Still tracking company passwords in spreadsheets? You’re flying blind.",
-    "link": "https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/",
-    "published": "Fri, 20 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Tracking company passwords in spreadsheets can leave IT administrators unaware of weak, reused, or compromised credentials stored and shared outside approved systems. NordPass explains how centralized password management can improve credential visibi",
-    "created_at": "2026-11-20T15:31:29.249638+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-    "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-    "link": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-    "published": "Fri, 20 Nov 2026 10:58:06 -0500",
-    "source": "BleepingComputer",
-    "summary": "J.P. Morgan Chase warned it suffered a data breach after a cyberattack at a third-party service provider exposed customers&#x27; personal information and marketing data. [...]",
-    "created_at": "2026-11-20T16:01:19.350182+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173344",
     "title": "Over 100 Debian Packages Still Contain Distrusted CA Certificates Despite Security Updates",
     "link": "https://cybersecuritynews.com/debian-packages-ca-certificates/",
@@ -9304,5 +9286,14 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement, written by co-founder and ",
     "created_at": "2026-12-20T08:01:13.912385+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+    "source": "BleepingComputer",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+    "created_at": "2026-12-20T16:01:26.247884+00:00"
   }
 ]
