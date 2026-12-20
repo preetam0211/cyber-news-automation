@@ -9295,5 +9295,14 @@
     "source": "BleepingComputer",
     "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
     "created_at": "2026-12-20T16:01:26.247884+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185249",
+    "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+    "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+    "published": "Sun, 20 Dec 2026 16:25:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel &amp; WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher perm",
+    "created_at": "2026-12-20T16:31:35.722150+00:00"
   }
 ]
