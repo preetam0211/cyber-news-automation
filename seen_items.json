@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173180",
-    "title": "Hackers Use AI-Assisted PowerShell Toolkit With 41 Modules to Target African Stock Exchange",
-    "link": "https://cybersecuritynews.com/ai-assisted-powershell/",
-    "published": "Fri, 20 Nov 2026 07:00:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers ran 41 PowerShell modules on a compromised server at a major African stock exchange in just three minutes and 12 seconds. The toolkit searched for passwords, cloud keys, and database credentials, then tested whether it could access the exchan",
-    "created_at": "2026-11-20T07:31:14.215495+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
     "title": "ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs",
     "link": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
@@ -9493,5 +9484,14 @@
     "source": "CybersecurityNews",
     "summary": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The ma",
     "created_at": "2026-12-20T06:31:25.021290+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186030",
+    "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
+    "link": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
+    "published": "Sun, 20 Dec 2026 07:30:11 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement, written by co-founder and ",
+    "created_at": "2026-12-20T08:01:13.912385+00:00"
   }
 ]
