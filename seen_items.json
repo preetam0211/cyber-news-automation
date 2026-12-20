@@ -9304,5 +9304,14 @@
     "source": "CybersecurityNews",
     "summary": "Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel &amp; WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher perm",
     "created_at": "2026-12-20T16:31:35.722150+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186035",
+    "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+    "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+    "published": "Sun, 20 Dec 2026 16:42:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project pu",
+    "created_at": "2026-12-20T17:01:20.028315+00:00"
   }
 ]
