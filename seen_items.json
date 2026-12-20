@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-    "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-    "link": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-    "published": "Fri, 20 Nov 2026 13:51:43 -0500",
-    "source": "BleepingComputer",
-    "summary": "Bell Canada has confirmed that an &quot;agentic&quot; threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]",
-    "created_at": "2026-11-20T19:01:11.687131+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
     "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
     "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
