@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-    "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-    "link": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-    "published": "Fri, 20 Nov 2026 05:57:43 -0500",
-    "source": "BleepingComputer",
-    "summary": "US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]",
-    "created_at": "2026-11-20T11:04:38.915115+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173168",
     "title": "Palo Alto Confirms Java Vulnerability Impacts Privilege Threat Analytics and Remote Access Connector",
     "link": "https://cybersecuritynews.com/palo-alto-confirms-java-vulnerability-impacts/",
