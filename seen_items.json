@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-    "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-    "link": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-    "published": "Fri, 20 Nov 2026 12:03:31 +0530",
-    "source": "The Hacker News",
-    "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026.\n\nThe vulnerability, tracked as CV",
-    "created_at": "2026-11-20T07:01:07.416698+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173147",
     "title": "Wireshark 4.6.10 Released With Patch for 39 Security Vulnerabilities",
     "link": "https://cybersecuritynews.com/wireshark-4-6-10-released/",
