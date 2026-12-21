@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-    "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-    "published": "Sat, 21 Nov 2026 13:01:58 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
-    "created_at": "2026-11-21T18:31:10.159690+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
     "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
     "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
@@ -9493,5 +9484,41 @@
     "source": "CybersecurityNews",
     "summary": "Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day. The",
     "created_at": "2026-12-21T17:31:40.513860+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "published": "Mon, 21 Dec 2026 23:26:57 +0530",
+    "source": "The Hacker News",
+    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group&#x27;s victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in Oc",
+    "created_at": "2026-12-21T19:01:24.065715+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "published": "Mon, 21 Dec 2026 23:39:44 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone&#x27;s owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a",
+    "created_at": "2026-12-21T19:01:41.634022+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+    "source": "The Hacker News",
+    "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group&#x27;s own former members.\n\nThey named the targets for the firs",
+    "created_at": "2026-12-21T19:01:53.064561+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+    "source": "The Hacker News",
+    "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have ",
+    "created_at": "2026-12-21T19:01:59.024259+00:00"
   }
 ]
