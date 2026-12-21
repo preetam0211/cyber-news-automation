@@ -9457,5 +9457,23 @@
     "source": "BleepingComputer",
     "summary": "Coinbase, one of the world&#x27;s largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers&#x27; KYC (Know Your Customer) verification information. [...]",
     "created_at": "2026-12-21T15:31:38.770803+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "published": "Mon, 21 Dec 2026 11:01:21 -0500",
+    "source": "BleepingComputer",
+    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+    "created_at": "2026-12-21T16:31:39.088744+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186096",
+    "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
+    "link": "https://cybersecuritynews.com/macos-syslogd-vulnerability/",
+    "published": "Mon, 21 Dec 2026 16:28:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Apple has fixed a macOS vulnerability that could let an app running under a standard user account gain root privileges without a password prompt. The flaw, tracked as CVE-2026-113929, affects syslogd, a background service that handles system logs. Ap",
+    "created_at": "2026-12-21T16:31:50.355828+00:00"
   }
 ]
