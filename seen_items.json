@@ -9259,5 +9259,14 @@
     "source": "BleepingComputer",
     "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators&#x27; accounts, without knowing their passwords or completing multi-factor a",
     "created_at": "2026-12-21T04:01:33.409838+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186056",
+    "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+    "link": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+    "published": "Mon, 21 Dec 2026 04:15:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Rolex Australia has notified customers that an unknown third party gained unauthorized access to systems run by Swiss watchmaker Rolex SA and copied data that may include their personal information. The Australian notice lists names, phone numbers, p",
+    "created_at": "2026-12-21T04:31:15.901615+00:00"
   }
 ]
