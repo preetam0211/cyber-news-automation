@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173376",
-    "title": "6 Critical F5 BIG-IP Vulnerabilities Could Let Hackers Disrupt Websites and Execute Malicious Code",
-    "link": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
-    "published": "Sat, 21 Nov 2026 03:13:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "F5 released emergency fixes for six critical BIG-IP vulnerabilities that could let remote attackers take websites and other services offline without logging in. The flaws affect specific traffic-handling configurations. An attacker who can reach a vu",
-    "created_at": "2026-11-21T03:31:07.685847+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
     "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
     "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
@@ -9250,5 +9241,23 @@
     "source": "CybersecurityNews",
     "summary": "Eurostar has confirmed a December 17, 2026, security incident involving a supplier’s software application that may have exposed passengers’ personal information and booking details. The high-speed rail operator disclosed the incident on December 20, ",
     "created_at": "2026-12-21T03:01:20.686325+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186052",
+    "title": "GPT-6.3 Astra Reportedly Unlocks BitLocker-Locked Windows PC Without Recovery Key",
+    "link": "https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/",
+    "published": "Mon, 21 Dec 2026 03:46:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A claim that GPT-6.3 Astra helped unlock an ASUS laptop secured with BitLocker has drawn attention, but the technical details remain undisclosed. This report talks about a supposed recovery after resetting the BIOS. It does not show that artificial i",
+    "created_at": "2026-12-21T04:01:18.618904+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "published": "Sun, 20 Dec 2026 22:53:54 -0500",
+    "source": "BleepingComputer",
+    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators&#x27; accounts, without knowing their passwords or completing multi-factor a",
+    "created_at": "2026-12-21T04:01:33.409838+00:00"
   }
 ]
