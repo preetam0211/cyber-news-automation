@@ -9385,5 +9385,32 @@
     "source": "CybersecurityNews",
     "summary": "A WordPress site can pass a malware scan and still give an attacker a way back in. An unauthorized administrator account lives in the database, so removing infected files does not remove the account. If the attacker still has working credentials, the",
     "created_at": "2026-12-21T12:31:56.258197+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186376",
+    "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
+    "link": "https://cybersecuritynews.com/mac-malware/",
+    "published": "Mon, 21 Dec 2026 12:48:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam ima",
+    "created_at": "2026-12-21T13:01:57.256351+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186377",
+    "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
+    "link": "https://cybersecuritynews.com/frontmcp-flaw/",
+    "published": "Mon, 21 Dec 2026 12:48:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A high-severity flaw in FrontMCP could let someone use a valid access token issued for another application to reach protected AI tools and data. The vulnerability, tracked as CVE-2026-67532, affects FrontMCP deployments that use transparent authentic",
+    "created_at": "2026-12-21T13:02:14.911442+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "published": "Mon, 21 Dec 2026 07:56:24 -0500",
+    "source": "BleepingComputer",
+    "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+    "created_at": "2026-12-21T13:02:22.604116+00:00"
   }
 ]
