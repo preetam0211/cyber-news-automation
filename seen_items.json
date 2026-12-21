@@ -9268,5 +9268,23 @@
     "source": "CybersecurityNews",
     "summary": "Rolex Australia has notified customers that an unknown third party gained unauthorized access to systems run by Swiss watchmaker Rolex SA and copied data that may include their personal information. The Australian notice lists names, phone numbers, p",
     "created_at": "2026-12-21T04:31:15.901615+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "published": "Mon, 21 Dec 2026 12:57:23 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) empl",
+    "created_at": "2026-12-21T08:01:18.267429+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186070",
+    "title": "Microsoft Accelerates Quantum-Safe Encryption Plans as AI Raises New Security Risks",
+    "link": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
+    "published": "Mon, 21 Dec 2026 07:39:34 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft is speeding up its move to quantum-safe encryption, citing advances in quantum computing and growing concern that artificial intelligence could help researchers uncover weaknesses in existing cryptography. In a December 18, 2026, update, Pa",
+    "created_at": "2026-12-21T08:01:32.406206+00:00"
   }
 ]
