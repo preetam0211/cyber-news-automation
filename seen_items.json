@@ -9520,5 +9520,23 @@
     "source": "The Hacker News",
     "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have ",
     "created_at": "2026-12-21T19:01:59.024259+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "published": "Mon, 21 Dec 2026 10:26:55 -0500",
+    "source": "BleepingComputer",
+    "summary": "Coinbase, one of the world&#x27;s largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers&#x27; KYC (Know Your Customer) verification information. [...]",
+    "created_at": "2026-12-21T19:31:14.113340+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "published": "Mon, 21 Dec 2026 14:02:59 -0500",
+    "source": "BleepingComputer",
+    "summary": "An operation believed to serve China&#x27;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+    "created_at": "2026-12-21T19:31:21.976059+00:00"
   }
 ]
