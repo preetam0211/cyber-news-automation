@@ -9286,5 +9286,23 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft is speeding up its move to quantum-safe encryption, citing advances in quantum computing and growing concern that artificial intelligence could help researchers uncover weaknesses in existing cryptography. In a December 18, 2026, update, Pa",
     "created_at": "2026-12-21T08:01:32.406206+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186078",
+    "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+    "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+    "published": "Mon, 21 Dec 2026 08:17:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Samba Team released security updates on December 17, 2026, to fix 15 vulnerabilities that could let attackers take over Active Directory domains, run code with root privileges, or steal credentials from server memory. The fixes are included in Sa",
+    "created_at": "2026-12-21T08:31:22.447942+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186115",
+    "title": "Braodo Stealer Uses GitHub-Hosted Python Malware to Steal Browser Passwords and Credit Card Data",
+    "link": "https://cybersecuritynews.com/braodo-stealer/",
+    "published": "Mon, 21 Dec 2026 08:27:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A new wave of Braodo Stealer attacks uses GitHub-hosted archives to deliver Python malware that steals saved browser passwords, session cookies, and stored credit card data from Windows computers. The malware also checks for access to Meta advertisin",
+    "created_at": "2026-12-21T08:31:33.474149+00:00"
   }
 ]
