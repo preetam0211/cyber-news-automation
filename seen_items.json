@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-    "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "published": "Sat, 21 Nov 2026 16:33:17 +0530",
-    "source": "The Hacker News",
-    "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week.\n\nThe flaw allows",
-    "created_at": "2026-11-21T11:31:15.599205+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-    "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-    "link": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-    "published": "Sat, 21 Nov 2026 16:35:53 +0530",
-    "source": "The Hacker News",
-    "summary": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG.\n\nThe GnuPG project warned yesterday that the flaw could be used to steal data from affected ",
-    "created_at": "2026-11-21T11:31:36.800360+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
     "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
     "link": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
@@ -9331,5 +9313,41 @@
     "source": "CybersecurityNews",
     "summary": "Red Hat released a critical security update for its Keycloak build on OpenShift. The update fixes a flaw that could let a remote attacker take over a realm administrator account without the victim’s password or multi-factor authentication (MFA). Trac",
     "created_at": "2026-12-21T10:31:24.075506+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186177",
+    "title": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+    "link": "https://cybersecuritynews.com/password-stealing-malware-fake/",
+    "published": "Mon, 21 Dec 2026 10:30:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers disguised password-stealing Windows malware as improved versions of popular AI coding skills, then used a stolen GitHub token to push malicious changes to 20 legitimate repositories. The campaign, tracked as TrojanPony, distributed MopsSteale",
+    "created_at": "2026-12-21T11:31:23.049125+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186248",
+    "title": "InstallFix Campaign Uses Poisoned Bing Search Results to Spread Password-Stealing Malware",
+    "link": "https://cybersecuritynews.com/installfix-campaign/",
+    "published": "Mon, 21 Dec 2026 11:00:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An InstallFix campaign is using poisoned Bing search results to steer people toward fake installation pages for Claude Code, Codex CLI, Gemini CLI and other popular tools. The pages look like official setup guides, but some replace legitimate instruc",
+    "created_at": "2026-12-21T11:31:29.013331+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186060",
+    "title": "Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules",
+    "link": "https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/",
+    "published": "Mon, 21 Dec 2026 11:27:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft says Windows drivers that skipped its certification tests are reaching consumer PCs through channels outside Windows Update. In its December 18 announcement, the company said new drivers intended for retail Windows devices must pass Hardwar",
+    "created_at": "2026-12-21T11:31:43.148103+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186090",
+    "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+    "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/",
+    "published": "Mon, 21 Dec 2026 11:29:48 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Quantum CatDV Server zero-day was exploited to create unauthorized administrator accounts and access a customer’s media management system. Quantum confirmed the incident involved a customer running CatDV Server 10.8.0. The fix is version 10.8.1 or ",
+    "created_at": "2026-12-21T11:32:00.031461+00:00"
   }
 ]
