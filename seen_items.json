@@ -9475,5 +9475,14 @@
     "source": "CybersecurityNews",
     "summary": "Apple has fixed a macOS vulnerability that could let an app running under a standard user account gain root privileges without a password prompt. The flaw, tracked as CVE-2026-113929, affects syslogd, a background service that handles system logs. Ap",
     "created_at": "2026-12-21T16:31:50.355828+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186742",
+    "title": "IKEA Data Breach Exposes Customers’ Names and Emails in Hack of Review Partner",
+    "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+    "published": "Mon, 21 Dec 2026 16:41:48 +0000",
+    "source": "CybersecurityNews",
+    "summary": "IKEA customers in several countries had their names, nicknames, and email addresses exposed after a cyberattack on Yotpo, the company that manages product reviews and ratings for the retailer. Some customers in Singapore also had order details expose",
+    "created_at": "2026-12-21T17:01:24.302141+00:00"
   }
 ]
