@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173368",
-    "title": "WhatsApp Android Flaws Could Let Hackers Delete Users’ Files and Expose IP Addresses",
-    "link": "https://cybersecuritynews.com/whatsapp-android-flaws/",
-    "published": "Sat, 21 Nov 2026 02:36:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "WhatsApp’s November 2026 security update describes three flaws that could let attackers delete files stored by WhatsApp on Android, expose a user’s IP address, or bypass a security check for Meta AI’s Private Processing service. Of the three, only th",
-    "created_at": "2026-11-21T03:01:07.942796+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173376",
     "title": "6 Critical F5 BIG-IP Vulnerabilities Could Let Hackers Disrupt Websites and Execute Malicious Code",
     "link": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
@@ -9250,5 +9241,14 @@
     "source": "CybersecurityNews",
     "summary": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project pu",
     "created_at": "2026-12-20T17:01:20.028315+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186044",
+    "title": "Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack",
+    "link": "https://cybersecuritynews.com/eurostar-hacked/",
+    "published": "Mon, 21 Dec 2026 02:46:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Eurostar has confirmed a December 17, 2026, security incident involving a supplier’s software application that may have exposed passengers’ personal information and booking details. The high-speed rail operator disclosed the incident on December 20, ",
+    "created_at": "2026-12-21T03:01:20.686325+00:00"
   }
 ]
