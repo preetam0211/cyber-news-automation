@@ -9304,5 +9304,32 @@
     "source": "CybersecurityNews",
     "summary": "A new wave of Braodo Stealer attacks uses GitHub-hosted archives to deliver Python malware that steals saved browser passwords, session cookies, and stored credit card data from Windows computers. The malware also checks for access to Meta advertisin",
     "created_at": "2026-12-21T08:31:33.474149+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186084",
+    "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+    "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/",
+    "published": "Mon, 21 Dec 2026 08:32:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "GitHub Security Lab disclosed five vulnerabilities in 7-Zip ZS that can crash the archive tool, expose data from its memory, or potentially let an attacker run code. The December 18, 2026, disclosure covers a separate version of 7-Zip that adds suppo",
+    "created_at": "2026-12-21T09:31:16.750835+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186199",
+    "title": "Google Gemini Flaw Let Anyone See Other Users’ Private Chat Titles Without Login",
+    "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/",
+    "published": "Mon, 21 Dec 2026 08:45:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google fixed a privacy vulnerability in its Gemini web app that let people see titles from other users’ private chats without signing in. Security researcher Paul Koeck found that Gemini’s live task notifications carried conversation titles across ac",
+    "created_at": "2026-12-21T09:31:28.335662+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186129",
+    "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords and Crypto Wallets",
+    "link": "https://cybersecuritynews.com/crybound-rat/",
+    "published": "Mon, 21 Dec 2026 09:10:24 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A malicious npm campaign hid a Windows installer inside an SVG logo as part of a scheme to deliver CryBound, a remote access trojan built to steal browser passwords, Discord accounts, and cryptocurrency wallet data. The campaign, tracked as CryRaster",
+    "created_at": "2026-12-21T09:31:40.113077+00:00"
   }
 ]
