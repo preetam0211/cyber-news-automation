@@ -9349,5 +9349,23 @@
     "source": "CybersecurityNews",
     "summary": "A Quantum CatDV Server zero-day was exploited to create unauthorized administrator accounts and access a customer’s media management system. Quantum confirmed the incident involved a customer running CatDV Server 10.8.0. The fix is version 10.8.1 or ",
     "created_at": "2026-12-21T11:32:00.031461+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186384",
+    "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+    "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
+    "published": "Mon, 21 Dec 2026 11:34:19 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persis",
+    "created_at": "2026-12-21T12:01:13.394775+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "title": "European railway operator Eurostar discloses data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "published": "Mon, 21 Dec 2026 06:38:02 -0500",
+    "source": "BleepingComputer",
+    "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+    "created_at": "2026-12-21T12:01:19.053094+00:00"
   }
 ]
