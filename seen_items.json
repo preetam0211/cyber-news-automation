@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=172717",
-    "title": "MCP Server Security: How to Stop Rogue AI Agents",
-    "link": "https://cybersecuritynews.com/mcp-server-security/",
-    "published": "Sat, 21 Nov 2026 17:24:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Model Context Protocol (MCP) lets AI applications connect to external tools, APIs, and business data through a standardized interface. But every MCP server adds another entry point that attackers can target. MCP server security is becoming an imp",
-    "created_at": "2026-11-22T06:31:16.264689+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "published": "Sun, 22 Nov 2026 10:33:41 +0530",
-    "source": "The Hacker News",
-    "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program&#x27;s security sandbox and run commands on the server that processes it.\n\nGhostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript f",
-    "created_at": "2026-11-22T06:31:23.095746+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
     "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
     "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
