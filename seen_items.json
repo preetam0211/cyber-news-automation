@@ -9772,5 +9772,32 @@
     "source": "CybersecurityNews",
     "summary": "Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CVE-2026-143945, affects Node.js 26 releases before ",
     "created_at": "2026-12-22T12:01:38.934230+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "published": "Tue, 22 Dec 2026 17:30:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for of",
+    "created_at": "2026-12-22T12:31:19.414737+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "published": "Tue, 22 Dec 2026 17:31:04 +0530",
+    "source": "The Hacker News",
+    "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6,",
+    "created_at": "2026-12-22T12:31:30.576305+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "published": "Tue, 22 Dec 2026 07:17:34 -0500",
+    "source": "BleepingComputer",
+    "summary": "The founder of Archetyp Market, the world&#x27;s largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+    "created_at": "2026-12-22T12:31:45.185151+00:00"
   }
 ]
