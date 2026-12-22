@@ -9880,5 +9880,14 @@
     "source": "BleepingComputer",
     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
     "created_at": "2026-12-22T19:01:34.085505+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "published": "Tue, 22 Dec 2026 16:25:12 -0500",
+    "source": "BleepingComputer",
+    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+    "created_at": "2026-12-22T21:31:19.222911+00:00"
   }
 ]
