@@ -9583,5 +9583,32 @@
     "source": "The Hacker News",
     "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El",
     "created_at": "2026-12-22T08:01:39.799278+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186801",
+    "title": "Google Messages Zero-Click Flaw Could Let Strangers Execute Native Code Through RCS Attachments",
+    "link": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
+    "published": "Tue, 22 Dec 2026 08:04:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google Messages Zero-Click Flaw allowed malicious RCS attachments to exploit multiple flaws and execute native code without any action from the recipient. Google fixed the attachment handling flaw and changed how Messages loads parts of its spam prot",
+    "created_at": "2026-12-22T08:31:20.775676+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186807",
+    "title": "Microsoft Adds GPT-6.3 Astra to Enterprise Copilot With New Cybersecurity Safeguards",
+    "link": "https://cybersecuritynews.com/microsoft-adds-gpt-6-3-astra-to-copilot/",
+    "published": "Tue, 22 Dec 2026 08:14:09 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft added OpenAI’s GPT-6.3 Astra to Microsoft 365 Copilot on December 17, 2026, after reviewing the model for cybersecurity risks. Eligible users can select Astra in Copilot Cowork, Word, Excel, PowerPoint, and Copilot Studio. Microsoft is roll",
+    "created_at": "2026-12-22T08:31:34.029883+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186795",
+    "title": "US Indicts Two Alleged ShinyHunters Members and BreachForums Founders Over Cyberattacks",
+    "link": "https://cybersecuritynews.com/us-indicts-two-shinyhunters-and-breachforums-founders/",
+    "published": "Tue, 22 Dec 2026 08:25:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "U.S. prosecutors have unsealed an indictment charging two French men with taking part in cyberattacks tied to data theft from more than 60 companies and running a version of BreachForums, an online market for stolen information. The Justice Departmen",
+    "created_at": "2026-12-22T08:31:39.958636+00:00"
   }
 ]
