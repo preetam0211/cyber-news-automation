@@ -9835,5 +9835,23 @@
     "source": "CybersecurityNews",
     "summary": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card ",
     "created_at": "2026-12-22T16:31:16.245473+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "published": "Tue, 22 Dec 2026 11:32:08 -0500",
+    "source": "BleepingComputer",
+    "summary": "Threat actors flooded the top of Vercel&#x27;s skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+    "created_at": "2026-12-22T17:01:16.989695+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187325",
+    "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
+    "link": "https://cybersecuritynews.com/att-59-million-settlement/",
+    "published": "Tue, 22 Dec 2026 16:44:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "AT&amp;T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also forces the company to change how it secures data,",
+    "created_at": "2026-12-22T17:01:27.879348+00:00"
   }
 ]
