@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-    "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-    "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-    "published": "Sun, 22 Nov 2026 10:15:25 -0500",
-    "source": "BleepingComputer",
-    "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-    "created_at": "2026-11-22T15:31:11.603908+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-    "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-    "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-    "published": "Sun, 22 Nov 2026 10:43:04 -0500",
-    "source": "BleepingComputer",
-    "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers&#x27; payment card information, including credit card numbers and CVV security codes. [...]",
-    "created_at": "2026-11-22T16:01:18.436205+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173262",
     "title": "VirusTotal’s New Ransomware Detection Catches Malware Missed by All 75 Antivirus Engines",
     "link": "https://cybersecuritynews.com/virustotal-ransomware-detection/",
@@ -9826,5 +9808,23 @@
     "source": "CybersecurityNews",
     "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthoriz",
     "created_at": "2026-12-22T14:31:28.949188+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "published": "Tue, 22 Dec 2026 20:23:38 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&#x27;s open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and Step",
+    "created_at": "2026-12-22T16:01:15.233083+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "published": "Tue, 22 Dec 2026 10:36:47 -0500",
+    "source": "BleepingComputer",
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+    "created_at": "2026-12-22T16:01:26.736401+00:00"
   }
 ]
