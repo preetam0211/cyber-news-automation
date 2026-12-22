@@ -9547,5 +9547,50 @@
     "source": "CybersecurityNews",
     "summary": "Ivanti suspended all of its cloud-hosted IT Service Management (ITSM) environments on December 21, 2026, after suspicious activity appeared in multiple environments and stolen credentials were used against some customers. Microsoft Threat Intelligenc",
     "created_at": "2026-12-22T03:01:16.568544+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "published": "Tue, 22 Dec 2026 07:56:28 +0530",
+    "source": "The Hacker News",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of &quot;unauthorized abuse&quot; of customer application secrets.\n\n&quot;As a precautionary measure, we have temporarily taken our platform off",
+    "created_at": "2026-12-22T03:31:19.777880+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+    "source": "The Hacker News",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&#x27;s service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being ",
+    "created_at": "2026-12-22T03:31:29.001163+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+    "source": "The Hacker News",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow ",
+    "created_at": "2026-12-22T03:31:43.242057+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186271",
+    "title": "GitHub Warns Thousands of Security Flaws Could Go Unnoticed as Vulnerability Reports Surge",
+    "link": "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/",
+    "published": "Tue, 22 Dec 2026 03:11:34 +0000",
+    "source": "CybersecurityNews",
+    "summary": "GitHub has warned that important open-source security flaws could go unnoticed as private vulnerability reports arrive faster than project maintainers can review them. Researchers submitted 85,520 reports from January through August 2026, 8.4 times t",
+    "created_at": "2026-12-22T03:31:57.552346+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186780",
+    "title": "OpenAI’s GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls",
+    "link": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/",
+    "published": "Tue, 22 Dec 2026 03:30:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenAI says its GPT-6.2 Cyber model found vulnerabilities that could let attackers take full control of a popular Wi-Fi router and run commands with the highest level of access on enterprise firewalls. In its December 21 announcement, the company sai",
+    "created_at": "2026-12-22T03:32:09.219896+00:00"
   }
 ]
