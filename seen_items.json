@@ -9754,5 +9754,23 @@
     "source": "CybersecurityNews",
     "summary": "A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affected version, pymilvus 3.0.6, was published to the Py",
     "created_at": "2026-12-22T11:31:32.697814+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186998",
+    "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+    "link": "https://cybersecuritynews.com/defense-suppliers/",
+    "published": "Tue, 22 Dec 2026 11:35:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFrog Artifactory server. The attackers gained adminis",
+    "created_at": "2026-12-22T12:01:24.053974+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187031",
+    "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
+    "link": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
+    "published": "Tue, 22 Dec 2026 11:59:07 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CVE-2026-143945, affects Node.js 26 releases before ",
+    "created_at": "2026-12-22T12:01:38.934230+00:00"
   }
 ]
