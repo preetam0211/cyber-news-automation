@@ -9817,5 +9817,14 @@
     "source": "CybersecurityNews",
     "summary": "Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed the name and logo of Meta’s Muse AI assistant to a",
     "created_at": "2026-12-22T13:01:31.028687+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187143",
+    "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+    "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+    "published": "Tue, 22 Dec 2026 14:13:05 +0000",
+    "source": "CybersecurityNews",
+    "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthoriz",
+    "created_at": "2026-12-22T14:31:28.949188+00:00"
   }
 ]
