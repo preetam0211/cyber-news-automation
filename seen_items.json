@@ -9826,5 +9826,14 @@
     "source": "BleepingComputer",
     "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
     "created_at": "2026-12-22T16:01:26.736401+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187109",
+    "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
+    "link": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+    "published": "Tue, 22 Dec 2026 16:00:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card ",
+    "created_at": "2026-12-22T16:31:16.245473+00:00"
   }
 ]
