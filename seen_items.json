@@ -9583,5 +9583,14 @@
     "source": "CybersecurityNews",
     "summary": "OpenAI says its GPT-6.2 Cyber model found vulnerabilities that could let attackers take full control of a popular Wi-Fi router and run commands with the highest level of access on enterprise firewalls. In its December 21 announcement, the company sai",
     "created_at": "2026-12-22T03:32:09.219896+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186785",
+    "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+    "link": "https://cybersecuritynews.com/iphone-zero-day/",
+    "published": "Tue, 22 Dec 2026 04:06:51 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026, to fix three security vulnerabilities. One of them, an iPhone zero-day in Apple’s MobileBackup component, may have been used against specific individuals running versions of iOS before",
+    "created_at": "2026-12-22T05:01:14.848226+00:00"
   }
 ]
