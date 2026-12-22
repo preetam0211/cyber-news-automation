@@ -9619,5 +9619,59 @@
     "source": "BleepingComputer",
     "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
     "created_at": "2026-12-22T09:31:26.662883+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "published": "Tue, 22 Dec 2026 14:21:20 +0530",
+    "source": "The Hacker News",
+    "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router&#x27;s web interface run commands as root without logging in, the project said.\n\nThe flaw is in uhttpd, the web server enabled by default alongs",
+    "created_at": "2026-12-22T10:01:21.718584+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186911",
+    "title": "USPS Investigating Cyberattack After Hackers Claimed to Have Stolen Internal Databases",
+    "link": "https://cybersecuritynews.com/usps-cyberattack-data-breach/",
+    "published": "Tue, 22 Dec 2026 09:01:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The U.S. Postal Service is investigating a cyberattack after a group calling itself The Cabal claimed it stole internal databases. The claim appeared on the group’s website on December 19, 2026. USPS said it knows about the incident and moved at once",
+    "created_at": "2026-12-22T10:01:33.272998+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186935",
+    "title": "Hackers Use Fake LastPass Alerts to Steal Master Passwords and Bypass MFA in Real Time",
+    "link": "https://cybersecuritynews.com/hackers-use-fake-lastpass-alerts/",
+    "published": "Tue, 22 Dec 2026 09:12:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are impersonating LastPass in fake account security alerts designed to steal master passwords and one-time verification codes. The phishing campaign, tracked as LimoLane, began around December 16, 2026. Its emails claim that someone requested",
+    "created_at": "2026-12-22T10:01:39.264281+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186895",
+    "title": "Yubico Introduces Post-Quantum YubiKey to Prepare for Emerging Encryption Threats",
+    "link": "https://cybersecuritynews.com/yubico-introduces-post-quantum-yubikey/",
+    "published": "Tue, 22 Dec 2026 09:22:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Yubico has launched a public beta of its next-generation YubiKey, supporting two U.S. post-quantum standards and allowing developers to test quantum-resistant passkeys and certificates alongside existing phishing-resistant logins. The Yubico beta pro",
+    "created_at": "2026-12-22T10:01:49.507536+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186958",
+    "title": "CyberStrikeAI-Linked Hackers Access ISP Subscriber Records and Plant Web Shells in 13 Minutes",
+    "link": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
+    "published": "Tue, 22 Dec 2026 09:38:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers who broke into an internet service provider (ISP) queried subscriber records within about seven minutes of the first command investigators recovered. By the 13-minute mark, they had planted malicious PHP scripts on three more servers. The int",
+    "created_at": "2026-12-22T10:01:56.555621+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186820",
+    "title": "Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics",
+    "link": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
+    "published": "Tue, 22 Dec 2026 09:53:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Pre-deployment security testing of enterprise AI systems is exposing a growing blind spot: an AI agent can return a policy-compliant chat reply while quietly leaking secrets or executing unauthorized actions in the background. Two representative pre-",
+    "created_at": "2026-12-22T10:02:04.327939+00:00"
   }
 ]
