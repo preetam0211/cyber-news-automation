@@ -9682,5 +9682,41 @@
     "source": "BleepingComputer",
     "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in &quot;extremely sophisticated&quot; targeted attacks against iOS devices. [...]",
     "created_at": "2026-12-22T10:31:15.673078+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187019",
+    "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files",
+    "link": "https://cybersecuritynews.com/sorry-ransomware/",
+    "published": "Tue, 22 Dec 2026 10:42:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on an internet-facing Windows Server running Microsoft Internet Information Services (IIS). The intrusion unfolded in four waves on December 12 and 13, 2026. The attac",
+    "created_at": "2026-12-22T11:01:13.079615+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185340",
+    "title": "10 Firewall Solutions Compared on Pricing & Value in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/",
+    "published": "Tue, 22 Dec 2026 10:48:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Firewall pricing resists a clean comparison. Vendors bundle the appliance with multi-year security-service subscriptions intrusion prevention, web filtering, threat intelligence, sandboxing and the licensing stack, not the hardware, is usually where ",
+    "created_at": "2026-12-22T11:01:30.636647+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185348",
+    "title": "10 Leading Firewall Solutions for Indian Businesses in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/firewall-solutions-for-indian-businesses/",
+    "published": "Tue, 22 Dec 2026 10:53:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Indian businesses buy firewalls under conditions that shape the decision. CERT-In directions expect organisations to log and monitor network activity and report incidents within tight windows; the Digital Personal Data Protection (DPDP) Act influence",
+    "created_at": "2026-12-22T11:01:36.826166+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185396",
+    "title": "WAF Solutions for Small Businesses: 10 Leading Options in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/waf-solutions-for-small-businesses/",
+    "published": "Tue, 22 Dec 2026 10:57:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A web application firewall (WAF) sits in front of a small business’s websites and APIs, filtering out the SQL injection, cross-site scripting, bot abuse, and application-layer attacks that ordinary network firewalls never see. In 2027, with so much o",
+    "created_at": "2026-12-22T11:01:41.461281+00:00"
   }
 ]
