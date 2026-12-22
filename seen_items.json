@@ -9853,5 +9853,32 @@
     "source": "CybersecurityNews",
     "summary": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named Leader",
     "created_at": "2026-12-22T18:01:11.663474+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "published": "Tue, 22 Dec 2026 23:01:20 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that&#x27;s used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enable",
+    "created_at": "2026-12-22T18:31:27.786596+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "published": "Tue, 22 Dec 2026 23:12:41 +0530",
+    "source": "The Hacker News",
+    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said y",
+    "created_at": "2026-12-22T18:31:45.628061+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187232",
+    "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+    "link": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+    "published": "Tue, 22 Dec 2026 18:26:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between individual statistics often reveal more than the number",
+    "created_at": "2026-12-22T18:31:56.749341+00:00"
   }
 ]
