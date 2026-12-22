@@ -9565,5 +9565,23 @@
     "source": "CybersecurityNews",
     "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026, to fix three security vulnerabilities. One of them, an iPhone zero-day in Apple’s MobileBackup component, may have been used against specific individuals running versions of iOS before",
     "created_at": "2026-12-22T05:01:14.848226+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186139",
+    "title": "From AI prototype to production: what NIX United discovers when auditing products created with the help of AI",
+    "link": "https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/",
+    "published": "Tue, 22 Dec 2026 01:39:00 +0000",
+    "source": "CybersecurityNews",
+    "summary": "You can create an MVP using Lovable, Cursor, or Claude Code today in a few weeks. But a working prototype doesn’t guarantee the product will withstand real load. Is it ready to process customer data, handle payments, and grow the audience? Will there",
+    "created_at": "2026-12-22T08:01:23.650723+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El",
+    "created_at": "2026-12-22T08:01:39.799278+00:00"
   }
 ]
