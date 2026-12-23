@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-    "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-    "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-    "published": "Mon, 23 Nov 2026 20:40:48 +0530",
-    "source": "The Hacker News",
-    "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That&#x27;s partly why they work. Attackers don&#x27;t always need to break down a door. Sometimes they just use one that&#x27;s alread",
-    "created_at": "2026-11-23T16:31:21.452369+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/",
     "title": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
     "link": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/",
@@ -9970,5 +9961,23 @@
     "source": "The Hacker News",
     "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and &quot;could be used to execute arbitrary code as the Grafana process,&quot; the company said in an advisory yesterday.\n",
     "created_at": "2026-12-23T16:01:23.494757+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "published": "Wed, 23 Dec 2026 21:39:00 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console&#x27;s most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-202",
+    "created_at": "2026-12-23T17:01:23.514199+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "published": "Wed, 23 Dec 2026 22:20:51 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n&quot;Via a single corrupted agent, a single or small grou",
+    "created_at": "2026-12-23T17:01:30.752388+00:00"
   }
 ]
