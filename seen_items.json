@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-    "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-    "published": "Mon, 23 Nov 2026 23:15:15 +0530",
-    "source": "The Hacker News",
-    "summary": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to ",
-    "created_at": "2026-11-23T18:01:23.503508+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
     "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
     "link": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
@@ -9988,5 +9979,14 @@
     "source": "BleepingComputer",
     "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert&#x27;s checkout page. [...]",
     "created_at": "2026-12-23T18:01:12.337140+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187867",
+    "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
+    "link": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
+    "published": "Wed, 23 Dec 2026 18:10:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Financial fraud detections more than tripled in banking and finance in 2026. Surveillance became the leading attack objective in government in the fourth quarter. In technology, ransom-related detections jumped nearly 79% in a single month. ANY.RUN’s",
+    "created_at": "2026-12-23T18:31:26.340721+00:00"
   }
 ]
