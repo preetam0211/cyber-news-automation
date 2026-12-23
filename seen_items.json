@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173487",
-    "title": "Hackers Secretly Spy on Bulgarian Government for Five Years and Steal 62 Million Pages of Documents",
-    "link": "https://cybersecuritynews.com/bulgarian-government/",
-    "published": "Mon, 23 Nov 2026 08:01:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Bulgaria has disrupted a cyberespionage operation that gave hackers covert access to state administration networks for five years. Innovation and Digital Transformation Minister Ivan Vasilev said on November 18 that the intruders illegally downloaded",
-    "created_at": "2026-11-23T08:31:11.562615+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
     "title": "AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
     "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
@@ -9934,5 +9925,32 @@
     "source": "CybersecurityNews",
     "summary": "India’s web-security market has its own character. A fast-digitising economy has put more applications online than ever fintech, e-commerce, SaaS, government services while CERT-In’s reporting expectations and the DPDP Act’s data-protection duties ra",
     "created_at": "2026-12-23T08:02:09.389907+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "published": "Wed, 23 Dec 2026 13:36:55 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers who gained access to customers&#x27; Microsoft environments using credentials stolen from Ivanti&#x27;s cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing",
+    "created_at": "2026-12-23T08:31:33.366168+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "published": "Wed, 23 Dec 2026 13:51:46 +0530",
+    "source": "The Hacker News",
+    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withs",
+    "created_at": "2026-12-23T08:31:45.281728+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "published": "Wed, 23 Dec 2026 03:30:49 -0500",
+    "source": "BleepingComputer",
+    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+    "created_at": "2026-12-23T08:31:52.633184+00:00"
   }
 ]
