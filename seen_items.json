@@ -1,59 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-    "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "published": "Mon, 23 Nov 2026 17:58:09 +0530",
-    "source": "The Hacker News",
-    "summary": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers.\n\nThe bug, tracked as CVE-2026-134624, is a server-si",
-    "created_at": "2026-11-23T13:01:13.810405+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "published": "Mon, 23 Nov 2026 18:11:04 +0530",
-    "source": "The Hacker News",
-    "summary": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers.\n\nThe activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a",
-    "created_at": "2026-11-23T13:01:25.784911+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173663",
-    "title": "CrowdStrike to Acquire Zscaler in Massive $43.9 Billion Cybersecurity Deal",
-    "link": "https://cybersecuritynews.com/crowdstrike-acquire-zscaler/",
-    "published": "Mon, 23 Nov 2026 12:44:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "CrowdStrike has agreed to acquire Zscaler in a $43.9 billion all-stock deal that would bring cloud network security to its Falcon platform. The agreement, announced on November 23, 2026, would give CrowdStrike control over both the devices where user",
-    "created_at": "2026-11-23T13:01:37.913801+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173633",
-    "title": "Jailbroken AI Agent Helps Hacker Steal Customer Data and 8.6GB of European Government Files",
-    "link": "https://cybersecuritynews.com/jailbroken-ai-agent/",
-    "published": "Mon, 23 Nov 2026 12:44:59 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A low-skilled hacker used a jailbroken AI agent to steal an insurer’s customer database and about 8.6GB of files from European municipalities. The operator, known as BabidiGhost, worked for nine days in November 2026. He typed plain, misspelled Frenc",
-    "created_at": "2026-11-23T13:01:49.399265+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173623",
-    "title": "iTerm2 Remote Code Execution Flaw Lets Hackers Run Malicious Commands by Displaying Crafted Files",
-    "link": "https://cybersecuritynews.com/iterm2-remote-code-execution-flaw/",
-    "published": "Mon, 23 Nov 2026 12:57:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A security flaw in iTerm2, a macOS terminal emulator, lets attackers run commands when a user displays a specially crafted file in a vulnerable terminal session. The user does not have to run the file as a script or paste a command supplied by the at",
-    "created_at": "2026-11-23T13:02:01.192448+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/",
-    "title": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/",
-    "published": "Mon, 23 Nov 2026 08:28:45 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]",
-    "created_at": "2026-11-23T13:31:12.402314+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
     "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
     "link": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
@@ -9997,5 +9943,41 @@
     "source": "CybersecurityNews",
     "summary": "Fidelity International has confirmed a data breach affecting some customers of its UK Personal Investing business. An unauthorized third party obtained names, email addresses, dates of birth and postcodes through a platform the company uses to send c",
     "created_at": "2026-12-23T12:31:58.261962+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "published": "Wed, 23 Dec 2026 17:39:21 +0530",
+    "source": "The Hacker News",
+    "summary": "Credentials exposed in last week&#x27;s breach of Redis&#x27;s development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials",
+    "created_at": "2026-12-23T13:31:15.070666+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "published": "Wed, 23 Dec 2026 17:46:48 +0530",
+    "source": "The Hacker News",
+    "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on syste",
+    "created_at": "2026-12-23T13:31:26.509203+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187774",
+    "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request",
+    "link": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/",
+    "published": "Wed, 23 Dec 2026 12:54:45 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical Node.js vulnerability allows remote attackers to crash affected server processes by sending malicious JSON to an application. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 release before 26.15.1. The Node.js security team a",
+    "created_at": "2026-12-23T13:31:32.795895+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "published": "Wed, 23 Dec 2026 18:26:04 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain o",
+    "created_at": "2026-12-23T13:31:39.583583+00:00"
   }
 ]
