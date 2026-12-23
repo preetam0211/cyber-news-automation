@@ -9889,5 +9889,14 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic’s AI-powered OSS Scanner sent 85,077 reports to open-source maintainers by December 15, 2026, after 594 projects signed up for the free service. Maintainers patched 21,337 reported issues, about one in four, according to Anthropic’s Decembe",
     "created_at": "2026-12-23T04:31:15.800714+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187403",
+    "title": "Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach",
+    "link": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
+    "published": "Wed, 23 Dec 2026 05:22:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Dicker Data’s Microsoft Cloud Solution Provider (CSP) management systems were breached on December 19 and 20, 2026, using stolen credentials and Microsoft Temporary Access Passes to bypass the distributor’s multi-factor authentication (MFA) controls.",
+    "created_at": "2026-12-23T05:31:13.914251+00:00"
   }
 ]
