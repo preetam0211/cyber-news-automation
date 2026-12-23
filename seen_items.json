@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-    "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-    "link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-    "published": "Mon, 23 Nov 2026 15:54:51 -0500",
-    "source": "BleepingComputer",
-    "summary": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]",
-    "created_at": "2026-11-23T21:01:27.079882+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173846",
     "title": "OpenAI and Cisco Launch Shirudo AI Security Tool to Block Exploits on Linux Servers Without Restarts",
     "link": "https://cybersecuritynews.com/openai-and-cisco-launch-shirudo/",
@@ -9979,5 +9970,23 @@
     "source": "BleepingComputer",
     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
     "created_at": "2026-12-23T20:31:27.371656+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "published": "Thu, 24 Dec 2026 01:06:16 +0530",
+    "source": "The Hacker News",
+    "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is es",
+    "created_at": "2026-12-23T21:01:25.712122+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "published": "Wed, 23 Dec 2026 15:56:29 -0500",
+    "source": "BleepingComputer",
+    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "created_at": "2026-12-23T21:01:37.136403+00:00"
   }
 ]
