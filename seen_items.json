@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "published": "Mon, 23 Nov 2026 14:41:56 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (&quot;Idunno.AntiCsrf.dll&quot;) following the discovery of a critical vulnerability that has been exploited in the wild.\n\nThe v",
-    "created_at": "2026-11-23T10:31:40.210196+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173614",
-    "title": "Critical ASP.NET AntiCsrf Flaw Under Attack, Allowing Hackers to Execute Code Without Login",
-    "link": "https://cybersecuritynews.com/asp-net-anticsrf-flaw-under-attack/",
-    "published": "Mon, 23 Nov 2026 10:25:17 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers are exploiting a critical flaw in Idunno.AntiCsrf, a third-party library used by older ASP.NET WebForms applications. Mandiant confirmed active exploitation in its November 18 advisory and said the flaw lets remote attackers run code on aff",
-    "created_at": "2026-11-23T10:31:49.843353+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173529",
-    "title": "Hackers Use Autonomous AI to Breach 10 Organizations and Access Over 1 Million Personal Records",
-    "link": "https://cybersecuritynews.com/hackers-use-autonomous-ai/",
-    "published": "Mon, 23 Nov 2026 10:27:37 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A group of Chinese-speaking hackers used an open-source AI testing tool to run attacks with very little human help. Between August and September 2026, they broke into 10 organizations and exposed personal data. More than one million records came from",
-    "created_at": "2026-11-23T10:32:17.226245+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173484",
     "title": "Hackers Exploit GL.iNet Cloud Flaw to Install Malware and Backdoors on Routers and KVM Devices",
     "link": "https://cybersecuritynews.com/hackers-exploit-gl-inet-cloud-flaw/",
@@ -9952,5 +9925,50 @@
     "source": "CybersecurityNews",
     "summary": "An operator using the AI-powered ARTEX framework tracked credential collection much like a production line. A progress script checked how many tasks were running, how many findings had arrived in the past hour, and how many credentials the system had",
     "created_at": "2026-12-23T09:02:08.311441+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187480",
+    "title": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
+    "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+    "published": "Wed, 23 Dec 2026 09:25:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers broke into French banking group Crédit Mutuel Arkéa through an outside IT services provider. They diverted funds in early November, according to French business daily Les Echos. The Paris public prosecutor’s office told Reuters it had given t",
+    "created_at": "2026-12-23T11:01:18.163802+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "published": "Wed, 23 Dec 2026 04:34:17 -0500",
+    "source": "BleepingComputer",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "created_at": "2026-12-23T11:01:29.127423+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "published": "Wed, 23 Dec 2026 15:30:46 +0530",
+    "source": "The Hacker News",
+    "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to inves",
+    "created_at": "2026-12-23T11:01:40.198963+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "published": "Wed, 23 Dec 2026 05:40:05 -0500",
+    "source": "BleepingComputer",
+    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+    "created_at": "2026-12-23T11:01:51.759677+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187466",
+    "title": "Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI",
+    "link": "https://cybersecuritynews.com/game-download-sites/",
+    "published": "Wed, 23 Dec 2026 10:56:04 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Russian-speaking operator hijacked download links on five gaming and software websites, turning familiar download buttons into delivery points for Windows malware. The campaign affected Vimm’s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2",
+    "created_at": "2026-12-23T11:02:02.707953+00:00"
   }
 ]
