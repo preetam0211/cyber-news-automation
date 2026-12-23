@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173502",
-    "title": "Hackers Exploit Critical Cisco Expressway Flaw to Gain Root Access and Infiltrate Internal Networks",
-    "link": "https://cybersecuritynews.com/hackers-exploit-critical-cisco-expressway-flaw/",
-    "published": "Mon, 23 Nov 2026 12:02:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers are now using a critical Cisco Expressway bug, CVE-2026-76466, to take full control of devices and move deeper into company networks. Researchers at F6 say the first known case happened soon after a public proof-of-concept (PoC) exploit app",
-    "created_at": "2026-11-23T12:31:21.151667+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/",
-    "title": "Call center operator gets 8 years for helping scam 30,000 Americans",
-    "link": "https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/",
-    "published": "Mon, 23 Nov 2026 07:02:23 -0500",
-    "source": "BleepingComputer",
-    "summary": "A Peruvian call center operator was sentenced to eight years in prison for stealing millions of dollars from over 30,000 Spanish-speaking US residents in a years-long government-impersonation fraud scheme. [...]",
-    "created_at": "2026-11-23T12:31:31.573282+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173659",
-    "title": "Indian Cyber Crime Coordination Center Urges Users Not to Share Confidential Data on WhatsApp Web",
-    "link": "https://cybersecuritynews.com/whatsapp-web-confidential-data/",
-    "published": "Mon, 23 Nov 2026 12:19:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Indian Cyber Crime Coordination Center (I4C) has urged users not to share confidential data on WhatsApp Web and to log out manually after every session. In a November 18, 2026, security advisory, the National Cybercrime Threat Analytics Unit warn",
-    "created_at": "2026-11-23T12:31:42.813162+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
     "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
     "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
@@ -9979,5 +9952,50 @@
     "source": "CybersecurityNews",
     "summary": "A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that ",
     "created_at": "2026-12-23T12:01:09.517964+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "published": "Wed, 23 Dec 2026 17:11:17 +0530",
+    "source": "The Hacker News",
+    "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (&quot;khaleejtimes[.]com&quot;), one of the",
+    "created_at": "2026-12-23T12:31:15.551001+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "published": "Wed, 23 Dec 2026 17:13:04 +0530",
+    "source": "The Hacker News",
+    "summary": "A Teams message arrives from &quot;IT Service Desk.&quot; Teams marks the sender as external, but the request sounds routine. There&#x27;s a problem with the employee&#x27;s mailbox, and IT needs a quick remote session to fix it. Could they open Quic",
+    "created_at": "2026-12-23T12:31:27.915543+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187743",
+    "title": "ValleyRAT Hackers Abuse ManageEngine Endpoint Central to Deploy Browser Data Stealers",
+    "link": "https://cybersecuritynews.com/valleyrat-hackers/",
+    "published": "Wed, 23 Dec 2026 12:05:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are installing ManageEngine Endpoint Central on Windows computers already infected with ValleyRAT, then using the legitimate software to carry out further activity. In some cases, researchers found that additional malware was downloaded and r",
+    "created_at": "2026-12-23T12:31:40.560161+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187716",
+    "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks",
+    "link": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/",
+    "published": "Wed, 23 Dec 2026 12:08:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Meta has begun rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and the web. The upgrade aims to keep private messages safe from future quantum computers, even if someone records encrypted traffic today. In its December 21 ",
+    "created_at": "2026-12-23T12:31:46.852890+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187752",
+    "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+    "link": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+    "published": "Wed, 23 Dec 2026 12:16:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Fidelity International has confirmed a data breach affecting some customers of its UK Personal Investing business. An unauthorized third party obtained names, email addresses, dates of birth and postcodes through a platform the company uses to send c",
+    "created_at": "2026-12-23T12:31:58.261962+00:00"
   }
 ]
