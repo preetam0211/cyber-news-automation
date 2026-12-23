@@ -9898,5 +9898,14 @@
     "source": "BleepingComputer",
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
     "created_at": "2026-12-22T23:01:14.754550+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187378",
+    "title": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
+    "link": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+    "published": "Wed, 23 Dec 2026 02:25:23 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account password hashes and accessing sensitive records. The intrusion lasted about 32 hours across D",
+    "created_at": "2026-12-23T02:31:14.624909+00:00"
   }
 ]
