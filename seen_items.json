@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173472",
-    "title": "Hackers Use 480+ Malicious Ad Domains to Target iPhones and Steal Crypto Wallet Recovery Phrases",
-    "link": "https://cybersecuritynews.com/malicious-ad-domains-target-iphones/",
-    "published": "Mon, 23 Nov 2026 07:32:52 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are using a large network of malicious ads to break into vulnerable iPhones and steal cryptocurrency wallet recovery phrases, passwords, messages, and photos. Researchers tracking the operation, named MoldyRoost, identified more than 480 adve",
-    "created_at": "2026-11-23T08:01:15.094310+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-    "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-    "published": "Mon, 23 Nov 2026 02:44:19 -0500",
-    "source": "BleepingComputer",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]",
-    "created_at": "2026-11-23T08:01:26.490180+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173487",
     "title": "Hackers Secretly Spy on Bulgarian Government for Five Years and Steal 62 Million Pages of Documents",
     "link": "https://cybersecuritynews.com/bulgarian-government/",
@@ -9907,5 +9889,50 @@
     "source": "CybersecurityNews",
     "summary": "Healthcare has gone online patient portals, telehealth, scheduling and billing apps, and a thickening mesh of healthcare APIs trading clinical data. Every one is exposed, handles protected health information, and draws attackers. A web application fi",
     "created_at": "2026-12-23T07:31:15.186785+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185751",
+    "title": "WAF for Financial Services in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/waf-for-financial-services/",
+    "published": "Wed, 23 Dec 2026 07:31:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Scarcely any web estate draws fire like a bank’s. Internet and mobile banking, card-payment flows, trading front ends, and the open-banking interfaces regulators now require all live in public view, carrying money and personal financial data that cri",
+    "created_at": "2026-12-23T08:01:25.823666+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187422",
+    "title": "Hackers Use Stolen Ivanti Credentials to Read Microsoft 365 Emails and Access Azure Keys",
+    "link": "https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/",
+    "published": "Wed, 23 Dec 2026 07:37:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used stolen Ivanti integration credentials to read selected Microsoft 365 emails and retrieve Azure storage account keys and Kubernetes administrator credentials from some customer environments. The attackers signed in as trusted applications",
+    "created_at": "2026-12-23T08:01:36.622395+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=185920",
+    "title": "10 Imperva Alternatives, Power-Ranked for 2027",
+    "link": "https://cybersecuritynews.com/imperva-alternatives/",
+    "published": "Wed, 23 Dec 2026 07:39:50 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Imperva is one of the most complete application-security platforms on the market, which is exactly why teams looking past it tend to know precisely what they want instead. Some are chasing a lighter, cloud-native delivery; some want protection folded",
+    "created_at": "2026-12-23T08:01:51.095581+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186370",
+    "title": "WAF Pricing and Value in 2027: 10 Solutions Ranked",
+    "link": "https://cybersecuritynews.com/waf-pricing-comparison/",
+    "published": "Wed, 23 Dec 2026 07:44:39 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WAF pricing hides more than it shows. Vendors charge by requests, by protected applications, by bandwidth, by rule count, or by flat subscription, and the headline figure rarely captures what a WAF actually costs to own the overage charges when traff",
+    "created_at": "2026-12-23T08:02:03.635136+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=186527",
+    "title": "The Best WAF for Indian Businesses in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/waf-solutions-in-india/",
+    "published": "Wed, 23 Dec 2026 07:48:35 +0000",
+    "source": "CybersecurityNews",
+    "summary": "India’s web-security market has its own character. A fast-digitising economy has put more applications online than ever fintech, e-commerce, SaaS, government services while CERT-In’s reporting expectations and the DPDP Act’s data-protection duties ra",
+    "created_at": "2026-12-23T08:02:09.389907+00:00"
   }
 ]
