@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-    "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "published": "Mon, 23 Nov 2026 14:34:08 +0530",
-    "source": "The Hacker News",
-    "summary": "Hackers exploited a vulnerability in GL.iNet&#x27;s GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today.\n\n",
-    "created_at": "2026-11-23T10:31:14.643517+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
     "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
     "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
