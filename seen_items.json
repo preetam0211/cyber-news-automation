@@ -9979,5 +9979,14 @@
     "source": "CybersecurityNews",
     "summary": "The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. The first day’s notices covered networking, file system",
     "created_at": "2026-12-23T17:31:16.203578+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "published": "Wed, 23 Dec 2026 12:40:49 -0500",
+    "source": "BleepingComputer",
+    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert&#x27;s checkout page. [...]",
+    "created_at": "2026-12-23T18:01:12.337140+00:00"
   }
 ]
