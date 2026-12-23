@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-    "title": "Microsoft confirms Windows printing issues affecting Forcepoint users",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-    "published": "Mon, 23 Nov 2026 04:11:15 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft confirmed printing issues on systems running Forcepoint DLP software after installing the KB5132043 November 2026 Windows 11 hotpatch. [...]",
-    "created_at": "2026-11-23T09:31:11.169167+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
     "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
     "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
