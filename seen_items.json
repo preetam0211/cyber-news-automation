@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173484",
-    "title": "Hackers Exploit GL.iNet Cloud Flaw to Install Malware and Backdoors on Routers and KVM Devices",
-    "link": "https://cybersecuritynews.com/hackers-exploit-gl-inet-cloud-flaw/",
-    "published": "Mon, 23 Nov 2026 10:45:32 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A flaw in GL.iNet’s cloud remote management services allowed unauthorized access to routers and KVM devices, enabling malicious software installation. Identified on November 20, 2026, the issue has been fixed, but infected devices still require a sec",
-    "created_at": "2026-11-23T11:31:11.995804+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173622",
     "title": "Hackers Use AI to Discover Zero-Day in 11 Minutes, Then Take Full Control of Server",
     "link": "https://cybersecuritynews.com/hackers-use-ai/",
@@ -9970,5 +9961,23 @@
     "source": "CybersecurityNews",
     "summary": "A Russian-speaking operator hijacked download links on five gaming and software websites, turning familiar download buttons into delivery points for Windows malware. The campaign affected Vimm’s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2",
     "created_at": "2026-12-23T11:02:02.707953+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187076",
+    "title": "OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password",
+    "link": "https://cybersecuritynews.com/openwrt-router-vulnerability/",
+    "published": "Wed, 23 Dec 2026 11:17:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "OpenWrt has fixed a critical flaw that could let someone take full control of a vulnerable router without knowing its administrator password. The attacker must be able to reach the router’s web management service, but does not need an account or help",
+    "created_at": "2026-12-23T11:31:12.066446+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187713",
+    "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+    "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+    "published": "Wed, 23 Dec 2026 11:25:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "ServiceNow confirmed that attackers exploited a critical vulnerability in its AI Platform before the company fixed it. The vulnerability, tracked as CVE-2026-138442, lets an attacker run code on an affected ServiceNow instance without signing in. The",
+    "created_at": "2026-12-23T11:31:16.769519+00:00"
   }
 ]
