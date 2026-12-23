@@ -9898,5 +9898,14 @@
     "source": "CybersecurityNews",
     "summary": "An attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account password hashes and accessing sensitive records. The intrusion lasted about 32 hours across D",
     "created_at": "2026-12-23T02:31:14.624909+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187384",
+    "title": "Hackers Target DigiCert, Gap, Lowe’s and Barnes & Noble in Widespread Payment Card Attacks",
+    "link": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+    "published": "Wed, 23 Dec 2026 03:58:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers linked to the QuickFetch payment card skimming campaign targeted DigiCert, Gap, Lowe’s and Barnes &amp; Noble in December 2026. In its December 22 report, e-commerce security firm Sansec said it found code designed to steal card details on Di",
+    "created_at": "2026-12-23T04:01:16.075946+00:00"
   }
 ]
