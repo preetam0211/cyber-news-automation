@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173253",
-    "title": "OpenAI’s GPT-6.2 Astra Discovers 0-Day Vulnerabilities Enabling Mobile OS Security Bypass and RCE",
-    "link": "https://cybersecuritynews.com/openai-gpt-6-2-astra-0-day-vulnerabilities/",
-    "published": "Mon, 23 Nov 2026 03:06:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenAI’s GPT-6.2 Astra has found and exploited zero-day vulnerabilities affecting a popular mobile operating system and a widely hosted network service, according to the company’s latest system card. The findings include a permission bypass that expo",
-    "created_at": "2026-11-23T04:01:21.136773+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173231",
-    "title": "Researchers Hack Volkswagen Cars via Bluetooth to Spy on Conversations and Track GPS Locations",
-    "link": "https://cybersecuritynews.com/hack-volkswagen-cars-via-bluetooth/",
-    "published": "Mon, 23 Nov 2026 03:09:11 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Bluetooth flaws in Volkswagen cars could expose private conversations, reveal GPS locations, and allow unauthorized control of cabin features. The findings highlight a lengthy patch rollout, with some vehicles remaining exposed roughly 16 months afte",
-    "created_at": "2026-11-23T04:01:33.025893+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173460",
-    "title": "Hackers Allegedly Claiming Exploit for VMware vCenter 0-day Vulnerability",
-    "link": "https://cybersecuritynews.com/alleged-vmware-vcenter-0-day-exploit/",
-    "published": "Mon, 23 Nov 2026 04:30:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A forum seller using the name Matilda is asking $30,000 for a claimed exploit targeting CVE-2026-123890, a critical VMware vCenter Server vulnerability. A screenshot shared by Dark Web Informer shows the seller claiming that the tool can create a new",
-    "created_at": "2026-11-23T04:31:11.747108+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173464",
     "title": "Palo Alto Confirms NGINX RCE Vulnerabilities Impact PAN-OS and Releases Workarounds",
     "link": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
@@ -9907,5 +9880,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers linked to the QuickFetch payment card skimming campaign targeted DigiCert, Gap, Lowe’s and Barnes &amp; Noble in December 2026. In its December 22 report, e-commerce security firm Sansec said it found code designed to steal card details on Di",
     "created_at": "2026-12-23T04:01:16.075946+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187394",
+    "title": "Anthropic’s AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects",
+    "link": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+    "published": "Wed, 23 Dec 2026 04:22:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic’s AI-powered OSS Scanner sent 85,077 reports to open-source maintainers by December 15, 2026, after 594 projects signed up for the free service. Maintainers patched 21,337 reported issues, about one in four, according to Anthropic’s Decembe",
+    "created_at": "2026-12-23T04:31:15.800714+00:00"
   }
 ]
