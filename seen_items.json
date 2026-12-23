@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-    "title": "AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-    "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-    "published": "Mon, 23 Nov 2026 13:54:15 +0530",
-    "source": "The Hacker News",
-    "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country.\n\nThis unsanctione",
-    "created_at": "2026-11-23T09:01:19.604087+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173556",
-    "title": "Samsung Securities Data Breach Exposes 8,241 Customers’ Personal and Account Details",
-    "link": "https://cybersecuritynews.com/samsung-securities-data-breach/",
-    "published": "Mon, 23 Nov 2026 08:53:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Samsung Securities confirmed on November 23 that a data breach exposed personal information belonging to 8,241 customers. The South Korean brokerage detected unauthorized access on Saturday, November 21, in its Voice of Customer (VOC) system, a websi",
-    "created_at": "2026-11-23T09:01:30.575753+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
     "title": "Microsoft confirms Windows printing issues affecting Forcepoint users",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
@@ -9952,5 +9934,41 @@
     "source": "BleepingComputer",
     "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
     "created_at": "2026-12-23T08:31:52.633184+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187412",
+    "title": "Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances",
+    "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
+    "published": "Wed, 23 Dec 2026 08:06:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Trellix has confirmed that hackers exploited a zero-day vulnerability in its HX security appliances before a fix was available. The company said the flaw could let an attacker take control of an internet-facing appliance without logging in. Trellix c",
+    "created_at": "2026-12-23T09:01:24.683329+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187481",
+    "title": "Meta’s Muse AI on WhatsApp Can Access Other People’s Private Emails",
+    "link": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
+    "published": "Wed, 23 Dec 2026 08:10:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Meta’s Muse AI can read private emails that friends, relatives, and colleagues send to someone who connects their inbox to the assistant. The senders do not need to use Muse themselves. That is the central finding of a December 22 review by Dutch con",
+    "created_at": "2026-12-23T09:01:42.567054+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187455",
+    "title": "Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites",
+    "link": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
+    "published": "Wed, 23 Dec 2026 08:23:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Cloudflare is warning that attackers are using AI tools to target staging, development, test and quality assurance sites that lack the protections of production systems. These environments may sit outside normal monitoring and patching routines, yet ",
+    "created_at": "2026-12-23T09:02:00.920341+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187430",
+    "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
+    "link": "https://cybersecuritynews.com/artex-credential-theft/",
+    "published": "Wed, 23 Dec 2026 08:49:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An operator using the AI-powered ARTEX framework tracked credential collection much like a production line. A progress script checked how many tasks were running, how many findings had arrived in the past hour, and how many credentials the system had",
+    "created_at": "2026-12-23T09:02:08.311441+00:00"
   }
 ]
