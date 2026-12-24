@@ -9988,5 +9988,14 @@
     "source": "BleepingComputer",
     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
     "created_at": "2026-12-23T21:01:37.136403+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187941",
+    "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+    "link": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+    "published": "Thu, 24 Dec 2026 02:53:01 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Casio Computer Co. says 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, a vendor that supports product reviews and marketing data collection for its online stores. The December 22 discl",
+    "created_at": "2026-12-24T03:01:11.258042+00:00"
   }
 ]
