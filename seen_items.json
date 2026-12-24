@@ -1,50 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-    "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-    "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-    "published": "Tue, 24 Nov 2026 18:58:21 +0530",
-    "source": "The Hacker News",
-    "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta&#x27;s Threat Intelligence team.\n\nThe cluster, dubbed O-UNC-05",
-    "created_at": "2026-11-24T14:01:33.163186+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-    "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "published": "Tue, 24 Nov 2026 18:58:26 +0530",
-    "source": "The Hacker News",
-    "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication.\n\nThe critical vulnerability, tracked as CV",
-    "created_at": "2026-11-24T14:01:38.477447+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-    "link": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "published": "Tue, 24 Nov 2026 08:34:23 -0500",
-    "source": "BleepingComputer",
-    "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-    "created_at": "2026-11-24T14:02:27.728563+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174210",
-    "title": "Hackers Deploy ZQAgent Backdoor to Run Malicious Commands and Access Files on Linux Servers",
-    "link": "https://cybersecuritynews.com/hackers-deploy-zqagent-backdoor/",
-    "published": "Tue, 24 Nov 2026 13:35:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A new Linux backdoor called ZQAgent is giving attackers a long-term foothold on compromised servers. It can run commands, move through folders, read files and open network tunnels. It also hides itself to look like a normal system process. The malwar",
-    "created_at": "2026-11-24T14:02:35.264475+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-    "title": "McDonald's Japan data breach exposes customer location information",
-    "link": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-    "published": "Tue, 24 Nov 2026 09:09:37 -0500",
-    "source": "BleepingComputer",
-    "summary": "McDonald&#x27;s Japan, the fast-food giant&#x27;s Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company&#x27;s official smartphone app. [...]",
-    "created_at": "2026-11-24T14:31:17.395028+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174259",
     "title": "Critical VMware ESX Flaws Let Remote Attackers Execute Malicious Code on Virtualization Hosts",
     "link": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
@@ -9916,5 +9871,23 @@
     "source": "BleepingComputer",
     "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
     "created_at": "2026-12-24T14:01:28.466012+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+    "source": "The Hacker News",
+    "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom&#x27;s confidential tip line seem to have kept regular office hours, too. For several w",
+    "created_at": "2026-12-24T14:31:16.373795+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+    "source": "The Hacker News",
+    "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&#x27;s part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Lab",
+    "created_at": "2026-12-24T14:31:22.289619+00:00"
   }
 ]
