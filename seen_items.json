@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173994",
-    "title": "Windows Remote Access API Flaw Could Let Hackers Gain Full SYSTEM Control of PCs",
-    "link": "https://cybersecuritynews.com/windows-remote-access-api-flaw/",
-    "published": "Tue, 24 Nov 2026 09:12:12 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A vulnerability in the Windows Remote Access API lets an attacker with limited access to a computer run code with SYSTEM privileges. Microsoft fixed CVE-2026-119853 on November 10 as part of its November 2026 Patch Tuesday updates. The company rated ",
-    "created_at": "2026-11-24T09:31:07.731888+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174044",
     "title": "Anthropic Unveils Claude That Review Pull Requests Work Fixes and Approves it",
     "link": "https://cybersecuritynews.com/claude-that-review-pull-requests-work-fixes-and-approves-it/",
@@ -9943,5 +9934,14 @@
     "source": "CybersecurityNews",
     "summary": "At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited centrally; and the whole thing increasingly sits in",
     "created_at": "2026-12-24T08:01:38.796346+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188008",
+    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+    "link": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
+    "published": "Thu, 24 Dec 2026 09:26:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. U",
+    "created_at": "2026-12-24T09:31:14.546605+00:00"
   }
 ]
