@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173922",
-    "title": "Hackers Bypass MFA Through Phone Scams to Access Microsoft 365, OneDrive and SharePoint Data",
-    "link": "https://cybersecuritynews.com/bypass-mfa-through-phone-scams/",
-    "published": "Tue, 24 Nov 2026 10:48:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Cybercriminals posing as corporate IT support are calling employees and tricking them into handing over access to Microsoft 365 accounts, even when multifactor authentication (MFA) is enabled. The attackers have used compromised accounts to steal ema",
-    "created_at": "2026-11-24T11:01:18.888330+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174199",
     "title": "Hackers Bypass Alpine Linux SSH Authentication Using Just a 257-Byte Password",
     "link": "https://cybersecuritynews.com/hackers-bypass-alpine-linux-ssh-authentication/",
