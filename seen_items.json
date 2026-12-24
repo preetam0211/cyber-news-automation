@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173876",
-    "title": "Critical Node.js simple-git Library Vulnerability Enables Remote Code Execution Attacks",
-    "link": "https://cybersecuritynews.com/node-js-simple-git-library-flaw/",
-    "published": "Tue, 24 Nov 2026 05:55:37 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical flaw in simple-git, a popular Node.js library for running Git commands, can let attackers run their own commands on a server. The issue is tracked as CVE-2026-134815. It affects apps that pass untrusted input into Git arguments. The Nation",
-    "created_at": "2026-11-24T06:01:13.373065+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173842",
-    "title": "SplitSecure Launches New Access Control Architecture for Humans and AI Agents",
-    "link": "https://cybersecuritynews.com/splitsecure-launches-new-access-control-architecture-for-humans-and-ai-agents/",
-    "published": "Tue, 24 Nov 2026 06:07:23 +0000",
-    "source": "CybersecurityNews",
-    "summary": "San Francisco, United States, November 23rd, 2026, CyberNewswire SplitSecure, the cybersecurity technology provider, today unveiled a new access control platform based on secret splitting technology. The platform is intended to replace traditional ac",
-    "created_at": "2026-11-24T06:31:14.431565+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
     "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
     "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
@@ -10006,5 +9988,14 @@
     "source": "CybersecurityNews",
     "summary": "FUJIFILM Business Innovation confirmed that a third party gained unauthorized access to the systems that handle authentication for its cloud services. In a December 23, 2026, update, the company said 15,761 authentication tokens and 684 client secret",
     "created_at": "2026-12-24T04:01:35.679476+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploit",
+    "created_at": "2026-12-24T06:31:22.778623+00:00"
   }
 ]
