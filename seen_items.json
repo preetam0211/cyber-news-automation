@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-    "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "published": "Tue, 24 Nov 2026 14:04:20 +0530",
-    "source": "The Hacker News",
-    "summary": "A flaw in WHMCS&#x27;s shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation&#",
-    "created_at": "2026-11-24T10:31:17.268385+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173655",
-    "title": "CISA Warns of VMware vCenter, SAP NetWeaver, Cisco Expressway, and Apache Roller Flaws Exploited in Attacks",
-    "link": "https://cybersecuritynews.com/cisa-warns-vmware-sap-cisco-apache-roller-flaws-exploited/",
-    "published": "Tue, 24 Nov 2026 10:00:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting VMware vCenter, SAP NetWeaver, Cisco Expressway, and Apache Roller to its Known Exploited Vulnerabilities (KEV) Catalog on November 20, 2026. In its",
-    "created_at": "2026-11-24T10:31:30.755955+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-    "link": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "published": "Tue, 24 Nov 2026 16:14:49 +0530",
-    "source": "The Hacker News",
-    "summary": "Norway&#x27;s National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft&#x27;s Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor an",
-    "created_at": "2026-11-24T11:01:10.497093+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173922",
     "title": "Hackers Bypass MFA Through Phone Scams to Access Microsoft 365, OneDrive and SharePoint Data",
     "link": "https://cybersecuritynews.com/bypass-mfa-through-phone-scams/",
@@ -9961,5 +9934,14 @@
     "source": "CybersecurityNews",
     "summary": "WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve othe",
     "created_at": "2026-12-24T10:01:59.880675+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+    "created_at": "2026-12-24T11:01:15.108587+00:00"
   }
 ]
