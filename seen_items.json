@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174259",
-    "title": "Critical VMware ESX Flaws Let Remote Attackers Execute Malicious Code on Virtualization Hosts",
-    "link": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
-    "published": "Tue, 24 Nov 2026 14:11:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Broadcom has disclosed 23 VMware vulnerabilities, including two critical flaws that could let attackers run code directly on ESX hosts and a third that could let them access vCenter without signing in. The Broadcom security advisory, VMSA-2026-0011, ",
-    "created_at": "2026-11-24T14:31:23.669474+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
     "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
     "link": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
@@ -9889,5 +9880,23 @@
     "source": "The Hacker News",
     "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&#x27;s part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Lab",
     "created_at": "2026-12-24T14:31:22.289619+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188241",
+    "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+    "link": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
+    "published": "Thu, 24 Dec 2026 14:32:16 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python Package Index (PyPI), where two malicious versions",
+    "created_at": "2026-12-24T15:01:17.763587+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188251",
+    "title": "Fake Cloudflare Check Tricks Windows Users Into Running Malware on Site Hosting Coruna iPhone Exploits",
+    "link": "https://cybersecuritynews.com/fake-cloudflare-check/",
+    "published": "Thu, 24 Dec 2026 14:54:38 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A compromised website displayed a fake Cloudflare verification check that tried to get Windows visitors to run malware. The same site hosted traces of Coruna, an exploit kit designed to attack vulnerable iPhones. The findings put two threats on one w",
+    "created_at": "2026-12-24T15:01:26.134037+00:00"
   }
 ]
