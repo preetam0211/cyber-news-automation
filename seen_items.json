@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174044",
-    "title": "Anthropic Unveils Claude That Review Pull Requests Work Fixes and Approves it",
-    "link": "https://cybersecuritynews.com/claude-that-review-pull-requests-work-fixes-and-approves-it/",
-    "published": "Tue, 24 Nov 2026 09:21:23 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic has launched Claude Ship in beta, letting Claude Code review GitHub pull requests, push fixes, and approve changes when a team’s policy allows it. A pull request, or PR, proposes merging code changes. Claude’s approval does not merge the co",
-    "created_at": "2026-11-24T09:31:19.091383+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174051",
-    "title": "Suzlon Energy Cyberattack – Company Confirms Critical Infrastructure Operational",
-    "link": "https://cybersecuritynews.com/suzlon-energy-cyberattack/",
-    "published": "Tue, 24 Nov 2026 09:28:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Suzlon Energy disclosed a cyber incident on November 23, 2026. It said it had seen no impact on its business-critical applications at the time of reporting. In a filing with India’s stock exchanges, the wind turbine maker said it took immediate steps",
-    "created_at": "2026-11-24T09:31:30.232187+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174073",
-    "title": "Critical Google Chrome Flaw Could Let Hackers Execute Malicious Code Outside Browser Sandbox",
-    "link": "https://cybersecuritynews.com/critical-google-chrome-flaw/",
-    "published": "Tue, 24 Nov 2026 09:37:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Google released a desktop Chrome security update on November 23, 2026, to fix CVE-2026-134401. This critical flaw could let a remote attacker run malicious code outside the browser sandbox. The Stable update covers Windows, macOS, and Linux. It conta",
-    "created_at": "2026-11-24T10:01:12.408209+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
     "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
     "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
@@ -9943,5 +9916,50 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. U",
     "created_at": "2026-12-24T09:31:14.546605+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+    "source": "The Hacker News",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) -",
+    "created_at": "2026-12-24T10:01:15.540761+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that&#x27;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves mo",
+    "created_at": "2026-12-24T10:01:32.042269+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187957",
+    "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
+    "link": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
+    "published": "Thu, 24 Dec 2026 09:49:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing into Cortex, Palo Alto Networks’ security operati",
+    "created_at": "2026-12-24T10:01:43.139261+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+    "source": "BleepingComputer",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "created_at": "2026-12-24T10:01:47.557643+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=187966",
+    "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+    "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+    "published": "Thu, 24 Dec 2026 09:52:07 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve othe",
+    "created_at": "2026-12-24T10:01:59.880675+00:00"
   }
 ]
