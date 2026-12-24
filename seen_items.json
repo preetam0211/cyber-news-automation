@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=173972",
-    "title": "Microsoft 365 Copilot Flaw Lets Attackers Gain Elevated Privileges Without User Interaction",
-    "link": "https://cybersecuritynews.com/microsoft-365-copilot-flaw/",
-    "published": "Tue, 24 Nov 2026 08:28:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft disclosed a critical Microsoft 365 Copilot vulnerability that could let an attacker with limited privileges gain higher permissions over a network without any action from another user. The flaw, tracked as CVE-2026-50691, was released on No",
-    "created_at": "2026-11-24T08:31:19.873042+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=173994",
     "title": "Windows Remote Access API Flaw Could Let Hackers Gain Full SYSTEM Control of PCs",
     "link": "https://cybersecuritynews.com/windows-remote-access-api-flaw/",
