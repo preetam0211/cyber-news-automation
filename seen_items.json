@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-    "title": "Radware discloses breach exposing customer cloud access keys",
-    "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-    "published": "Tue, 24 Nov 2026 12:49:05 -0500",
-    "source": "BleepingComputer",
-    "summary": "Cybersecurity company Radware says attackers gained access to some of its customers&#x27; account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
-    "created_at": "2026-11-24T18:01:18.296433+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
     "title": "Turnitin discloses cyberattack affecting customer-facing systems",
     "link": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
@@ -9862,5 +9853,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exch",
     "created_at": "2026-12-24T16:31:27.132794+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188295",
+    "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
+    "link": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
+    "published": "Thu, 24 Dec 2026 17:33:56 +0000",
+    "source": "CybersecurityNews",
+    "summary": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services afte",
+    "created_at": "2026-12-24T18:31:24.354325+00:00"
   }
 ]
