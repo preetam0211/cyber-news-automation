@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-    "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-    "published": "Wed, 25 Nov 2026 17:05:09 -0500",
-    "source": "BleepingComputer",
-    "summary": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
-    "created_at": "2026-11-25T22:31:09.341194+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175085",
     "title": "1Password Hacked – Attackers Breach Backend Systems and Steal Customer Data",
     "link": "https://cybersecuritynews.com/1password-hacked-2/",
@@ -9529,5 +9520,14 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&#x27;s network as attack infrastructure to target WordPress websites.\n\n&quot;The addresses 103.69",
     "created_at": "2026-12-25T19:01:24.518217+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+    "source": "The Hacker News",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECH",
+    "created_at": "2026-12-25T23:01:17.340400+00:00"
   }
 ]
