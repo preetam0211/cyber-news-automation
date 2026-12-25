@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-    "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "published": "Wed, 25 Nov 2026 12:07:06 +0530",
-    "source": "The Hacker News",
-    "summary": "Palo Alto Networks Unit 42 has disclosed that it&#x27;s tracking and has responded to &quot;numerous waves of vishing attacks&quot; orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts.\n\nTh",
-    "created_at": "2026-11-25T07:31:10.226405+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174466",
     "title": "Remus Stealer Silently Installs Fake Google Sheets Extension to Steal Gmail Messages",
     "link": "https://cybersecuritynews.com/remus-stealer/",
@@ -9844,5 +9835,14 @@
     "source": "The Hacker News",
     "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&#x27;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The alter",
     "created_at": "2026-12-25T06:31:24.196813+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "published": "Fri, 25 Dec 2026 12:23:34 +0530",
+    "source": "The Hacker News",
+    "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone&#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tra",
+    "created_at": "2026-12-25T07:31:13.624753+00:00"
   }
 ]
