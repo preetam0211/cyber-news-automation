@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-    "title": "Microsoft confirms authentication issues after November updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-    "published": "Wed, 25 Nov 2026 04:02:57 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-    "created_at": "2026-11-25T09:31:12.496072+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
     "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
     "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
