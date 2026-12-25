@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174745",
-    "title": "Hackers Use Hugging Face AI to Build Fake Microsoft and Google Login Pages to Steal Passwords",
-    "link": "https://cybersecuritynews.com/hugging-face-ai-phishing-pages/",
-    "published": "Wed, 25 Nov 2026 14:13:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Attackers used Hugging Face’s DeepSite AI website builder to create fake sign-in pages and hosted them on the same platform developers use to share AI demos. Aikido Security identified 42 pages on Hugging Face Spaces that impersonated 28 brands, incl",
-    "created_at": "2026-11-25T14:31:12.366008+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174621",
-    "title": "Critical Adobe Vulnerabilities Let Hackers Execute Malicious Code on Servers",
-    "link": "https://cybersecuritynews.com/critical-adobe-vulnerabilities/",
-    "published": "Wed, 25 Nov 2026 14:28:30 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Adobe published security updates on November 24, 2026, to fix critical vulnerabilities in Adobe Experience Manager and Adobe Campaign Classic. Some of the flaws could let attackers run malicious code on affected servers. Others could allow attackers ",
-    "created_at": "2026-11-25T14:31:23.913946+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174791",
     "title": "Hackers Are Exploiting a Critical Drupal Flaw to Target Websites Without Needing a Password",
     "link": "https://cybersecuritynews.com/drupal-critical-security-flaw/",
