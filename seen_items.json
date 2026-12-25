@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174466",
-    "title": "Remus Stealer Silently Installs Fake Google Sheets Extension to Steal Gmail Messages",
-    "link": "https://cybersecuritynews.com/remus-stealer/",
-    "published": "Wed, 25 Nov 2026 06:48:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Remus Stealer is silently installing a fake Google Sheets extension in Google Chrome to steal Gmail messages from signed-in users. The extension runs in the background on compromised Windows computers, reading new emails and sending their contents to",
-    "created_at": "2026-11-25T07:31:20.438270+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-    "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "published": "Wed, 25 Nov 2026 12:20:19 +0530",
-    "source": "The Hacker News",
-    "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.\n\nThe intrusion activity, tracked by Gr",
-    "created_at": "2026-11-25T07:31:26.393012+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173758",
-    "title": "Top 10 Best Penetration Testing as a Service (PTaaS) Platforms in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-ptaas-platforms/",
-    "published": "Wed, 25 Nov 2026 07:22:12 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The annual pentest was built for a world that shipped software once a year. PTaaS fits the world that ships weekly: a platform that delivers human testing on demand, pipes findings into the tools developers already live in, and retests fixes in days ",
-    "created_at": "2026-11-25T07:31:36.423672+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174004",
-    "title": "Top 10 Best Red Team & Adversary Emulation Services in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-red-team-services/",
-    "published": "Wed, 25 Nov 2026 07:28:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A penetration test asks “what’s vulnerable?” A red team asks a harder question: “if a real adversary targeted you, would you detect and stop them before they reached the crown jewels?” These engagements emulate specific threat actors end to end initi",
-    "created_at": "2026-11-25T07:31:47.649975+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174110",
     "title": "Top 10 Best Managed Vulnerability Scanning Services in 2026 [Ranked & Scored]",
     "link": "https://cybersecuritynews.com/best-managed-vulnerability-scanning/",
