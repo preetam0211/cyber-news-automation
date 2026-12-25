@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174654",
-    "title": "Hackers Abuse Microsoft and Mozilla Trusted Signing to Deploy Malware That Steals Browser Passwords",
-    "link": "https://cybersecuritynews.com/microsoft-and-mozilla-trusted-signing/",
-    "published": "Wed, 25 Nov 2026 11:35:09 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Windows installer named HardwareInfo.msi delivers browser-stealing malware that uses signed Windows components and a signed Firefox add-on to look less suspicious. The toolkit targets saved passwords, session cookies, and other browser data. Its co",
-    "created_at": "2026-11-25T12:01:16.409267+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174662",
-    "title": "Fake Minecraft Mod Steals Players’ Session Tokens and Deploys Python Infostealer",
-    "link": "https://cybersecuritynews.com/fake-minecraft-mod-2/",
-    "published": "Wed, 25 Nov 2026 11:45:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A fake Minecraft mod named Farmutils-Loader.jar steals players’ active Minecraft session tokens and delivers a Python infostealer on Windows. The Java archive poses as a library for Fabric, a popular Minecraft mod loader. When the game loads it, the ",
-    "created_at": "2026-11-25T12:01:35.064810+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174671",
-    "title": "Iran-Linked Volant Manticore Hackers Target Airlines and Hospitals With New KuboShell Backdoor",
-    "link": "https://cybersecuritynews.com/iran-linked-volant-manticore-hackers/",
-    "published": "Wed, 25 Nov 2026 11:54:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An Iran-linked cyberespionage group called Volant Manticore used a fake résumé to target a Cyprus-based airline and later turned to healthcare-themed phishing in Saudi Arabia. Both campaigns delivered KuboShell, a newly documented Windows backdoor th",
-    "created_at": "2026-11-25T12:01:41.677853+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-    "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "published": "Wed, 25 Nov 2026 16:53:26 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026.\n\nThe vulnerab",
-    "created_at": "2026-11-25T12:31:07.738585+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
     "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
     "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
