@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-    "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-    "published": "Wed, 25 Nov 2026 11:13:40 -0500",
-    "source": "BleepingComputer",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
-    "created_at": "2026-11-25T16:31:18.514231+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175003",
-    "title": "Task Management App Todoist Hacked, Attackers Breach Production Systems",
-    "link": "https://cybersecuritynews.com/todoist-production-system-breach/",
-    "published": "Wed, 25 Nov 2026 16:39:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Task management app Todoist said an attacker breached its production systems on November 23, 2026, and downloaded account records for about 6% of its users. The records contained email addresses, account creation dates, and older password hashes, not",
-    "created_at": "2026-11-25T17:01:11.329507+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174820",
-    "title": "Beyond Holiday Scams: 5 Thanksgiving and Black Friday Cyberattacks Targeting Users and Businesses",
-    "link": "https://cybersecuritynews.com/beyond-holiday-scams-5-thankssgiving-and-black-friday-cyberattacks-targeting-users-and-businesses/",
-    "published": "Wed, 25 Nov 2026 16:42:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Thanksgiving invitation, a Black Friday discount, or a holiday greeting may look harmless. But behind these familiar messages, cybercriminals are hiding threats that could expose corporate credentials, compromise endpoints, and put sensitive data a",
-    "created_at": "2026-11-25T17:01:23.391481+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174644",
-    "title": "CISA Warns of Drupal Core RCE, Idunno AntiCsrf and Optimizely Flaws Exploited in Attacks",
-    "link": "https://cybersecuritynews.com/drupal-idunno-anticsrf-optimizely-flaws-exploited/",
-    "published": "Wed, 25 Nov 2026 16:57:24 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three flaws affecting Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation to its Known Exploited Vulnerabilities (KEV) Catalog on November 24, 2026. CISA cited eviden",
-    "created_at": "2026-11-25T17:01:29.544169+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175058",
     "title": "U.S. Treasury’s FinCEN Confirms Cyberattack, Takes Systems Offline After Unauthorized Access",
     "link": "https://cybersecuritynews.com/fincen-confirms-cyberattack/",
@@ -9556,5 +9520,14 @@
     "source": "CybersecurityNews",
     "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. ",
     "created_at": "2026-12-25T15:31:26.903387+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+    "source": "The Hacker News",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool&#x27;s PostgreSQL connection code. Its maint",
+    "created_at": "2026-12-25T17:01:36.964619+00:00"
   }
 ]
