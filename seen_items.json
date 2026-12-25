@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174791",
-    "title": "Hackers Are Exploiting a Critical Drupal Flaw to Target Websites Without Needing a Password",
-    "link": "https://cybersecuritynews.com/drupal-critical-security-flaw/",
-    "published": "Wed, 25 Nov 2026 14:51:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers are exploiting CVE-2026-132165, a critical flaw in Drupal core that can let them take over a website or run code on its server without a password. The Drupal Security Team’s advisory says attacks against live sites were reported as early as N",
-    "created_at": "2026-11-25T15:01:22.607098+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-    "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-    "published": "Wed, 25 Nov 2026 10:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Eclypsium&#x27;s November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vend",
-    "created_at": "2026-11-25T15:31:10.750217+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-    "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-    "link": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-    "published": "Wed, 25 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client d",
-    "created_at": "2026-11-25T15:31:22.473399+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174777",
     "title": "Hackers Exploit Fortinet Flaws to Breach Commercial Ships and Access Control Networks",
     "link": "https://cybersecuritynews.com/fortinet-flaws-to-breach-commercial-ships/",
@@ -9601,5 +9574,23 @@
     "source": "CybersecurityNews",
     "summary": "Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 mill",
     "created_at": "2026-12-25T13:01:14.293776+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+    "source": "BleepingComputer",
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian&#x27;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "created_at": "2026-12-25T15:31:10.968061+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188326",
+    "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
+    "link": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+    "published": "Fri, 25 Dec 2026 15:23:10 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. ",
+    "created_at": "2026-12-25T15:31:26.903387+00:00"
   }
 ]
