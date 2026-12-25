@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-    "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-    "published": "Wed, 25 Nov 2026 05:10:20 -0500",
-    "source": "BleepingComputer",
-    "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
-    "created_at": "2026-11-25T10:31:19.123345+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174473",
-    "title": "Critical 9.9 Dell Enterprise SONiC Flaw Could Let Hackers Execute Malicious Commands on Network Switches",
-    "link": "https://cybersecuritynews.com/critical-dell-enterprise-sonic-flaw/",
-    "published": "Wed, 25 Nov 2026 10:20:51 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Dell Technologies has patched a critical flaw in Dell Enterprise SONiC Distribution that could let a remote attacker with limited privileges run commands of their choice on an affected network switch. The vulnerability, tracked as CVE-2026-103782, co",
-    "created_at": "2026-11-25T10:31:30.431312+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174604",
-    "title": "Hisense Smart TV Found Tracking What Users Watch Even With Personalized Ads Turned Off",
-    "link": "https://cybersecuritynews.com/hisense-smart-tv-tracking-users/",
-    "published": "Wed, 25 Nov 2026 10:36:34 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Hisense smart TV continued sending audio fingerprints to advertising firm Nexxen even with personalized ads disabled, while a separate Enhanced Viewing Service setting kept viewing tracking active. Testing a Hisense 55U65QEVS running VIDAA U09.60 r",
-    "created_at": "2026-11-25T11:01:14.423773+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
     "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
     "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
@@ -9727,5 +9700,23 @@
     "source": "The Hacker News",
     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone&#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tra",
     "created_at": "2026-12-25T07:31:13.624753+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "published": "Fri, 25 Dec 2026 14:45:38 +0530",
+    "source": "The Hacker News",
+    "summary": "An nginx server that rejected a client&#x27;s certificate accepted the same client&#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security resear",
+    "created_at": "2026-12-25T11:01:20.585460+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "published": "Fri, 25 Dec 2026 15:31:01 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n&quot;It keeps the comman",
+    "created_at": "2026-12-25T11:01:39.460014+00:00"
   }
 ]
