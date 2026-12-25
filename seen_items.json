@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174416",
-    "title": "CIA and ODNI Reportedly Suffer Cyberattack Exposing Unclassified U.S. Intelligence Information",
-    "link": "https://cybersecuritynews.com/cia-and-odni-suffer-cyberattack/",
-    "published": "Wed, 25 Nov 2026 02:32:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Central Intelligence Agency (CIA) and the Office of the Director of National Intelligence (ODNI) recently discovered a cyberattack that exposed some unclassified U.S. intelligence information. The intrusion affected a shared network used to analy",
-    "created_at": "2026-11-25T03:01:13.040258+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174433",
     "title": "Microsoft Declares Code Red After Historic 24-Hour Outage Disrupts Outlook, Teams and Copilot",
     "link": "https://cybersecuritynews.com/microsoft-declares-code-red/",
@@ -9844,5 +9835,14 @@
     "source": "BleepingComputer",
     "summary": "Singapore&#x27;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&#x27;s health minister indicating that threat actors may have used AI tools in the attack. [...]",
     "created_at": "2026-12-24T21:01:17.774049+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188301",
+    "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
+    "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
+    "published": "Fri, 25 Dec 2026 02:41:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific",
+    "created_at": "2026-12-25T03:01:21.372762+00:00"
   }
 ]
