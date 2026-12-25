@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174672",
-    "title": "Hackers Exploit Critical Hex.pm Vulnerability to Execute Commands on Six Servers",
-    "link": "https://cybersecuritynews.com/hackers-exploit-critical-hex-pm-vulnerability/",
-    "published": "Wed, 25 Nov 2026 14:05:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical Hex.pm vulnerability was exploited on November 23, 2026, allowing attackers to execute operating system commands on six web servers. The flaw, tracked as CVE-2026-129514, carries a maximum severity score of 10.0 and required no account. He",
-    "created_at": "2026-11-25T14:31:06.360326+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174745",
     "title": "Hackers Use Hugging Face AI to Build Fake Microsoft and Google Login Pages to Steal Passwords",
     "link": "https://cybersecuritynews.com/hugging-face-ai-phishing-pages/",
