@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-    "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-    "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-    "published": "Wed, 25 Nov 2026 17:21:48 +0530",
-    "source": "The Hacker News",
-    "summary": "TL;DR\n\n\n  More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break.\n  Validity-only triage mi",
-    "created_at": "2026-11-25T12:31:13.960828+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174676",
-    "title": "Hackers Use Autonomous AI Agents to Steal Credentials and Breach Corporate Networks",
-    "link": "https://cybersecuritynews.com/hackers-use-autonomous-ai-agents-2/",
-    "published": "Wed, 25 Nov 2026 12:11:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers used autonomous AI agents to steal credentials, move between corporate servers, and probe cloud systems in more than 10 campaigns tracked from July through September 2026. The activity targeted government, logistics, hospitality, manufacturin",
-    "created_at": "2026-11-25T12:31:23.639571+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174686",
-    "title": "Fake WordPress Plugin Lets Hackers Bypass 2FA and Run Malicious Scripts on Visitors",
-    "link": "https://cybersecuritynews.com/fake-wordpress-plugin/",
-    "published": "Wed, 25 Nov 2026 12:14:08 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A fake WordPress plugin gives attackers two ways to abuse a compromised website: it lets them sign in without completing two-factor authentication (2FA), and it runs attacker-controlled JavaScript in the browsers of visitors who are not logged in. Th",
-    "created_at": "2026-11-25T12:31:31.541267+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
     "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
     "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
@@ -9664,5 +9637,14 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n&quot;It keeps the comman",
     "created_at": "2026-12-25T11:01:39.460014+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188322",
+    "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+    "link": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+    "published": "Fri, 25 Dec 2026 12:45:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 mill",
+    "created_at": "2026-12-25T13:01:14.293776+00:00"
   }
 ]
