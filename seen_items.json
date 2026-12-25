@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-    "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "published": "Wed, 25 Nov 2026 11:51:12 +0530",
-    "source": "The Hacker News",
-    "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer&#x27;s accoun",
-    "created_at": "2026-11-25T06:31:05.849806+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174463",
-    "title": "Vinci RAT Linked to Microsoft Store Raises Risk of Hackers Remotely Controlling Windows PCs",
-    "link": "https://cybersecuritynews.com/vinci-rat-linked-to-microsoft-store/",
-    "published": "Wed, 25 Nov 2026 06:30:10 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Windows user searching for a screenshot tool was redirected to a fake download site and given a Microsoft-signed installer. But instead of installing the Snipping Tool, the installer led to a Microsoft Store app called Setup Assistant. That app ope",
-    "created_at": "2026-11-25T06:31:16.003658+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
     "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
     "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
@@ -9844,5 +9826,23 @@
     "source": "CybersecurityNews",
     "summary": "A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did ",
     "created_at": "2026-12-25T04:01:17.091269+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&#x27;s anacron that&#x27;s capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affect",
+    "created_at": "2026-12-25T06:31:13.645660+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+    "source": "The Hacker News",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&#x27;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The alter",
+    "created_at": "2026-12-25T06:31:24.196813+00:00"
   }
 ]
