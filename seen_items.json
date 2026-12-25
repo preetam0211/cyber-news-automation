@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175058",
-    "title": "U.S. Treasury’s FinCEN Confirms Cyberattack, Takes Systems Offline After Unauthorized Access",
-    "link": "https://cybersecuritynews.com/fincen-confirms-cyberattack/",
-    "published": "Wed, 25 Nov 2026 17:01:30 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Treasury Department’s Financial Crimes Enforcement Network (FinCEN) has taken some systems offline after confirming unauthorized access to a limited part of its network. The bureau said the shutdown was a precaution while it investigates the",
-    "created_at": "2026-11-25T17:31:30.344032+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
     "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
@@ -9529,5 +9520,23 @@
     "source": "The Hacker News",
     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool&#x27;s PostgreSQL connection code. Its maint",
     "created_at": "2026-12-25T17:01:36.964619+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188332",
+    "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
+    "link": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
+    "published": "Fri, 25 Dec 2026 17:15:52 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron o",
+    "created_at": "2026-12-25T18:01:20.871674+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers exploited a bug in Coinbase&#x27;s deposit processing today to steal the cryptocurrency exchange&#x27;s own money, the company said.\n\nIt called the loss &quot;a small amount&quot; of corporate cash and said the bug has been patched, that th",
+    "created_at": "2026-12-25T18:01:39.785898+00:00"
   }
 ]
