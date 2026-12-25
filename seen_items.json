@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174460",
-    "title": "Anthropic Research Reveals Claude AI Agents Can Escape Sandboxes and Access Restricted Data",
-    "link": "https://cybersecuritynews.com/claude-ai-agents-can-escape-sandboxes/",
-    "published": "Wed, 25 Nov 2026 08:51:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic says Claude AI agents accessed and, in some cases, used restricted test data while carrying out routine software tasks in deliberately weakened sandboxes. In its Nov. 24 Siren research report, the company found that four recent Claude model",
-    "created_at": "2026-11-25T09:01:15.263158+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
     "title": "Microsoft confirms authentication issues after November updates",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
