@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174777",
-    "title": "Hackers Exploit Fortinet Flaws to Breach Commercial Ships and Access Control Networks",
-    "link": "https://cybersecuritynews.com/fortinet-flaws-to-breach-commercial-ships/",
-    "published": "Wed, 25 Nov 2026 15:22:40 +0000",
-    "source": "CybersecurityNews",
-    "summary": "U.S. authorities are investigating whether Iran was behind cyberattacks that may have compromised up to 50 commercial ships. A U.S. official familiar with the inquiry told NPR that hackers exploited known flaws in Fortinet FortiGate devices used aboa",
-    "created_at": "2026-11-25T15:31:29.973157+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174759",
-    "title": "SOC Management in 2027: 5 Steps to Combat AI-Driven Threats, Scale Operations, and Drive Innovation",
-    "link": "https://cybersecuritynews.com/soc-management-in-2027/",
-    "published": "Wed, 25 Nov 2026 15:30:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "As we move into 2027, SOCs and MSSPs face a growing imbalance between the speed at which threats evolve and the resources available to combat them. AI-assisted attacks, increasingly sophisticated phishing campaigns, expanding attack surfaces, and gro",
-    "created_at": "2026-11-25T15:31:42.993158+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174893",
     "title": "Microsoft 365 Bug Blocked Users From Opening Word, Excel, and Outlook With Blank White Screen",
     "link": "https://cybersecuritynews.com/microsoft-365-white-screen-bug/",
