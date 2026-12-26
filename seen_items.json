@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174713",
-    "title": "Critical SolarWinds Serv-U Flaws Could Let Hackers Gain Root Access and Take Control of Servers",
-    "link": "https://cybersecuritynews.com/critical-solarwinds-serv-u-flaws/",
-    "published": "Thu, 26 Nov 2026 06:00:51 +0000",
-    "source": "CybersecurityNews",
-    "summary": "SolarWinds released Serv-U 2026.4 on November 24, 2026, fixing 18 vulnerabilities, including nine critical flaws, two of which could grant attackers root access on Linux servers, while the risk is lower on Windows. However, the same update also fixes",
-    "created_at": "2026-11-26T06:01:19.234186+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174697",
-    "title": "Roundcube Webmail Flaws Could Let Hackers Execute Malicious Code and Expose Sensitive Data",
-    "link": "https://cybersecuritynews.com/roundcube-webmail-flaws/",
-    "published": "Thu, 26 Nov 2026 06:05:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Roundcube released Webmail versions 1.6.22 and 1.7.7 on November 23, 2026, to address 12 security flaws. The updates fix weaknesses in how the browser-based email client handles attachments, displays messages, and connects to mail servers. The releas",
-    "created_at": "2026-11-26T06:31:11.362650+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175100",
     "title": "4,000+ Servers Running AI Hacking Agents Are Exposed to the Internet and Actively Attacking",
     "link": "https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed/",
