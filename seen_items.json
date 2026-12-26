@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175596",
-    "title": "Standard Chartered’s Zodia Custody Hacked, Client and Employee Data Exposed",
-    "link": "https://cybersecuritynews.com/zodia-custody-data-breach/",
-    "published": "Thu, 26 Nov 2026 14:01:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Standard Chartered’s cryptocurrency custody unit, Zodia Custody, suffered a security breach that exposed information about some clients and employees. Chief Executive Richard Clark told Reuters on November 26 that the company detected attempts to pro",
-    "created_at": "2026-11-26T14:31:27.260619+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175154",
-    "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
-    "link": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/",
-    "published": "Thu, 26 Nov 2026 14:09:18 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added 10 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog on November 25, 2026, after finding evidence of active exploitation. Five affect Mitel MiCollab, three affe",
-    "created_at": "2026-11-26T14:31:34.921202+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175539",
-    "title": "Bithumb Hacked for 15 Days, Customer Passport Numbers, Bank Details and Wallet Addresses Stolen",
-    "link": "https://cybersecuritynews.com/bithumb-hacked-for-15-days/",
-    "published": "Thu, 26 Nov 2026 14:09:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "South Korean cryptocurrency exchange Bithumb says hackers stole passport numbers, bank account numbers, and crypto wallet addresses after gaining access to an internal system for more than 15 days. In a November 25 update, the company said its invest",
-    "created_at": "2026-11-26T14:31:46.457692+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175595",
-    "title": "Hackers Hide Password-Stealing Malware in GitHub Code, Putting Software Downloads at Risk",
-    "link": "https://cybersecuritynews.com/password-stealing-malware/",
-    "published": "Thu, 26 Nov 2026 14:50:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers slipped password-stealing malware into open GitHub pull requests at AsyncAPI Generator, CircuitVerse and Open Food Facts. At CircuitVerse, the code ran in the automated release workflow that built desktop software for Windows, Linux and macOS",
-    "created_at": "2026-11-26T15:01:13.996396+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
     "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
     "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
@@ -9358,5 +9322,14 @@
     "source": "CybersecurityNews",
     "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of ",
     "created_at": "2026-12-26T14:01:15.121223+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+    "source": "BleepingComputer",
+    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+    "created_at": "2026-12-26T15:01:27.056080+00:00"
   }
 ]
