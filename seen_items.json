@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174347",
-    "title": "Moving Beyond Static Cookie Banners: Implementing Zero-Leakage Real-Time Consent Management",
-    "link": "https://cybersecuritynews.com/moving-beyond-static-cookie-banners-implementing-zero-leakage-real-time-consent-management/",
-    "published": "Thu, 26 Nov 2026 15:47:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A cookie banner is a user interface requirement, not a control. Many sites display a cookie consent banner giving you options to opt-in or opt-out while the tag manager has already loaded analytics, advertising pixels and session replay, so personal ",
-    "created_at": "2026-11-26T16:31:12.969456+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
     "title": "Fake paid expert interviews impersonate brands to steal Google logins",
     "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
@@ -9322,5 +9313,14 @@
     "source": "BleepingComputer",
     "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
     "created_at": "2026-12-26T16:01:12.073551+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+    "source": "BleepingComputer",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "created_at": "2026-12-26T17:01:16.242099+00:00"
   }
 ]
