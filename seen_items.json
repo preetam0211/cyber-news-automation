@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175304",
-    "title": "Drupal Warns of Active Attacks Exploiting New Critical Website Takeover Vulnerability",
-    "link": "https://cybersecuritynews.com/drupal-website-takeover-flaw/",
-    "published": "Thu, 26 Nov 2026 09:06:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Drupal has warned that attackers are actively exploiting CVE-2026-136716, a highly critical access bypass that can let them take over vulnerable websites without signing in. The Drupal Security Team confirmed the attacks in its November 25 security a",
-    "created_at": "2026-11-26T09:31:28.455319+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175440",
     "title": "Microsoft Confirms Windows November Updates Can Break SSO and Third-Party App Logins",
     "link": "https://cybersecuritynews.com/november-update-breaks-authentication/",
@@ -9394,5 +9385,14 @@
     "source": "The Hacker News",
     "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was prese",
     "created_at": "2026-12-26T07:01:21.376966+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+    "source": "The Hacker News",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a &quot;limited number&quot; of customers.\n\nThe incident, which it detected on De",
+    "created_at": "2026-12-26T10:01:19.470899+00:00"
   }
 ]
