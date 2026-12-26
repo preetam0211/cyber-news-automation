@@ -1,50 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=174603",
-    "title": "Top 10 Best Security Awareness Training Platforms in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-security-awareness-training/",
-    "published": "Thu, 26 Nov 2026 07:38:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The annual compliance video is security theater it ticks a box and changes nothing. The platforms worth buying are measured on two numbers that move over quarters: click rate down, report rate up. That takes realistic simulations, per-person risk sco",
-    "created_at": "2026-11-26T08:31:28.262866+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175128",
-    "title": "Microsoft Warns State-Backed Hackers Are Using ARTEX AI Agents to Steal Credentials and Breach Networks",
-    "link": "https://cybersecuritynews.com/artex-ai-agents-2/",
-    "published": "Thu, 26 Nov 2026 07:39:00 +0000",
-    "source": "CybersecurityNews",
-    "summary": "State-backed hackers and financially motivated groups are using ARTEX, an AI-powered penetration testing framework, to find exposed systems, steal credentials, and break into enterprise networks and cloud environments. In a November 25 report, Micros",
-    "created_at": "2026-11-26T08:31:33.080815+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174653",
-    "title": "Top 10 Best Phishing Simulation Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-phishing-simulation-tools/",
-    "published": "Thu, 26 Nov 2026 07:40:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A phishing simulation program is working only if two figures move the right way over quarters: clicks down, reports up. Template counts and leaderboards are just scaffolding around that one outcome. The tools below separate on behavioral scoring (per",
-    "created_at": "2026-11-26T08:31:41.011714+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174732",
-    "title": "Top 10 Best Insider Threat Management Solutions in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-insider-threat-management/",
-    "published": "Thu, 26 Nov 2026 07:42:01 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Nothing in security is trickier than insider risk, because the person triggering it is already logged in, already permitted, and often acting in good faith the resignee copying files and the sloppy uploader set off identical alarms. The solutions bel",
-    "created_at": "2026-11-26T08:31:50.728883+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175117",
-    "title": "FIFA Alleged Breach – Hackers Claim Access to 12.2 GB of Sensitive Internal Documents",
-    "link": "https://cybersecuritynews.com/fifa-alleged-breach/",
-    "published": "Thu, 26 Nov 2026 08:07:35 +0000",
-    "source": "CybersecurityNews",
-    "summary": "FIFA has confirmed that hackers gained unauthorized access to a limited set of personal and business information. The Switzerland-based world football governing body has not confirmed a claim by the Handsome Boy Hacking Club (HBHC) that it obtained a",
-    "created_at": "2026-11-26T08:32:04.360570+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175110",
     "title": "Critical Danfoss Refrigeration Controller Flaw Could Allow Remote Code Execution Without Authentication",
     "link": "https://cybersecuritynews.com/danfoss-refrigeration-controller-flaw/",
