@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175558",
-    "title": "Silver Fox Hackers Use Fake Software Downloads to Spread Gh0stRAT Malware That Can Spy on PCs",
-    "link": "https://cybersecuritynews.com/silver-fox-hackers/",
-    "published": "Thu, 26 Nov 2026 13:35:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Windows user searching for the oCam screen recorder downloaded an installer that delivered exactly what it promised: a working copy of the app. But the same package quietly launched a second installer. Endpoint security stopped that part of the att",
-    "created_at": "2026-11-26T14:01:08.858147+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175596",
     "title": "Standard Chartered’s Zodia Custody Hacked, Client and Employee Data Exposed",
     "link": "https://cybersecuritynews.com/zodia-custody-data-breach/",
@@ -9358,5 +9349,14 @@
     "source": "The Hacker News",
     "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a &quot;limited number&quot; of customers.\n\nThe incident, which it detected on De",
     "created_at": "2026-12-26T10:01:19.470899+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188591",
+    "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+    "link": "https://cybersecuritynews.com/nexi-data-breach/",
+    "published": "Sat, 26 Dec 2026 13:22:23 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of ",
+    "created_at": "2026-12-26T14:01:15.121223+00:00"
   }
 ]
