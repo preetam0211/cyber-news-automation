@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "published": "Thu, 26 Nov 2026 12:14:46 +0530",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week.\n\nThe Mi",
-    "created_at": "2026-11-26T08:01:16.945441+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "published": "Thu, 26 Nov 2026 12:32:34 +0530",
-    "source": "The Hacker News",
-    "summary": "Drupal has warned of a new &quot;highly critical&quot; security flaw impacting Drupal core that it said has been exploited in the wild.\n\nThe vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checkin",
-    "created_at": "2026-11-26T08:01:25.099817+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=174507",
-    "title": "Top 10 Best Anti-Phishing Solutions in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-anti-phishing/",
-    "published": "Thu, 26 Nov 2026 07:31:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The grammar-mistake era of phishing is over. AI now writes flawless lures, clones brands pixel-perfect, and personalizes at scale so anti-phishing has shifted from spotting typos to modeling behavior, verifying sender identity, and killing the malici",
-    "created_at": "2026-11-26T08:31:14.498479+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=173700",
-    "title": "Top 10 Best Penetration Testing Companies in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-penetration-testing-companies/",
-    "published": "Thu, 26 Nov 2026 07:35:19 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A pentest is only worth what you do with the report, and the report is only worth the testers who wrote it. The firms below separate on the things that survive the sales deck: the depth of the people on your engagement, whether findings come with a r",
-    "created_at": "2026-11-26T08:31:23.686601+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=174603",
     "title": "Top 10 Best Security Awareness Training Platforms in 2026 [Ranked & Scored]",
     "link": "https://cybersecuritynews.com/best-security-awareness-training/",
