@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176104",
-    "title": "Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data",
-    "link": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/",
-    "published": "Fri, 27 Nov 2026 14:01:11 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers broke into Cloud One, the U.S. Air Force’s main cloud computing platform, putting sensitive military, personnel, and logistics data at risk. Three people familiar with the breach told Reuters about the intrusion. Two said it was discovered du",
-    "created_at": "2026-11-27T15:01:16.563374+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176143",
-    "title": "12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password",
-    "link": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
-    "published": "Fri, 27 Nov 2026 14:48:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in. The vulnerability, tracked as CVE-2026-99362, affects the Linux kernel’s NFS server when NFSv4.1",
-    "created_at": "2026-11-27T15:01:22.426887+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176155",
-    "title": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-    "link": "https://cybersecuritynews.com/freezer-control-cyberattack/",
-    "published": "Fri, 27 Nov 2026 14:52:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers changed a freezer chamber’s temperature setting to 100°C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia. When a service technician tried to sign in to the cooling control system, his access was blocked. Instead of the contr",
-    "created_at": "2026-11-27T15:01:32.788855+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
     "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
     "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
