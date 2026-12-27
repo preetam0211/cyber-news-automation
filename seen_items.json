@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-    "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-    "published": "Fri, 27 Nov 2026 04:08:16 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month&#x27;s security hotpatch update (KB5131077). [...]",
-    "created_at": "2026-11-27T09:31:17.977432+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175868",
-    "title": "Tor Browser Flaw Could Reveal Users’ Real IP Addresses With Just One Click on Malicious Websites",
-    "link": "https://cybersecuritynews.com/tor-browser-flaw/",
-    "published": "Fri, 27 Nov 2026 09:09:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A malicious website could expose a Tor Browser user’s public IP address with a single click, according to research published by security firm Calif on November 26, 2026. Researcher Carlos Roque demonstrated the attack against Tor Browser 15.0.22 on L",
-    "created_at": "2026-11-27T09:31:29.962577+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175927",
-    "title": "3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns",
-    "link": "https://cybersecuritynews.com/telegram-job-posts/",
-    "published": "Fri, 27 Nov 2026 09:22:53 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Telegram account offered readers in a Hebrew-language sports group 1,500 shekels for one night’s work. The same ad appeared at precisely 9:43:01 p.m. on 51 days. The account later promoted what looked like a part-time job with a U.S. environmental ",
-    "created_at": "2026-11-27T09:31:41.523181+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176014",
-    "title": "Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’",
-    "link": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
-    "published": "Fri, 27 Nov 2026 09:28:51 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Black Friday 2026 has arrived, bringing massive discounts, exclusive offers, and limited-time deals across e-commerce platforms worldwide. However, behind the excitement of discounted smartphones, laptops, gaming consoles, and luxury products lies a ",
-    "created_at": "2026-11-27T09:31:52.814392+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
     "title": "SAP confirms security incident after suspicious GitHub activity",
     "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
