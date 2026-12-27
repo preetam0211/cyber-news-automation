@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "published": "Fri, 27 Nov 2026 16:02:18 +0530",
-    "source": "The Hacker News",
-    "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually ha",
-    "created_at": "2026-11-27T11:31:13.715537+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "title": "Microsoft removes WSUS server role in Windows Server 2028",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-    "created_at": "2026-11-27T11:31:24.772664+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=176015",
     "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
     "link": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/",
