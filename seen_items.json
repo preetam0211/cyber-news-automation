@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175875",
-    "title": "Hackers Breach Military and Government Networks Across Southeast Asia, Stealing Sensitive Documents",
-    "link": "https://cybersecuritynews.com/military-and-government-networks/",
-    "published": "Fri, 27 Nov 2026 06:35:33 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers stole gigabytes of sensitive documents and exposed government credentials in a cyber espionage campaign that breached military, government and legislative organizations in Thailand and the Philippines. The operation, called RedOps, ran from A",
-    "created_at": "2026-11-27T07:31:13.389750+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175896",
     "title": "Hackers Test Malware Against Microsoft Defender Until It Runs Without Triggering an Alert",
     "link": "https://cybersecuritynews.com/malware-against-microsoft-defender/",
@@ -9232,5 +9223,14 @@
     "source": "CybersecurityNews",
     "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouz",
     "created_at": "2026-12-27T06:01:14.524664+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188764",
+    "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
+    "link": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+    "published": "Sun, 27 Dec 2026 07:24:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 2",
+    "created_at": "2026-12-27T07:31:16.915496+00:00"
   }
 ]
