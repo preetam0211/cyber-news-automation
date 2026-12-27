@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175830",
-    "title": "Bitcoin Privacy Flaw Could Let Hackers Trace Wallet Addresses to IP Addresses for Just 35 Cents",
-    "link": "https://cybersecuritynews.com/bitcoin-privacy-flaw/",
-    "published": "Fri, 27 Nov 2026 03:23:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A privacy flaw in Bitcoin Core could let an observer link a public Bitcoin address to the IP address of a node that tracks it. Bitcoin Core contributor Abubakar Sadiq Ismail reported on November 25 that the link could be made with a payment costing l",
-    "created_at": "2026-11-27T04:01:12.269421+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175834",
-    "title": "SAP Confirms Security Incident as Hackers Reportedly Steal GitHub Tokens and Alter Code",
-    "link": "https://cybersecuritynews.com/sap-security-incident/",
-    "published": "Fri, 27 Nov 2026 03:39:12 +0000",
-    "source": "CybersecurityNews",
-    "summary": "SAP has confirmed an IT security incident after detecting suspicious activity. DER SPIEGEL reported that attackers stole authentication tokens belonging to SAP employees and used them to alter and copy source code on GitHub. The German software maker",
-    "created_at": "2026-11-27T04:01:23.200947+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175705",
     "title": "Three Judging Appointments in Six Days Put Inky Ganbold on the Other Side of the Hackathon Table",
     "link": "https://cybersecuritynews.com/three-judging-appointments-in-six-days-put-inky-ganbold-on-the-other-side-of-the-hackathon-table/",
