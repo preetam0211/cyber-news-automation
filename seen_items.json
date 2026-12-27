@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-    "source": "BleepingComputer",
-    "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation",
-    "created_at": "2026-11-27T15:31:15.812255+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "published": "Fri, 27 Nov 2026 10:09:40 -0500",
-    "source": "BleepingComputer",
-    "summary": "Hackers have reportedly breached the US Air Force&#x27;s Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-    "created_at": "2026-11-27T15:31:21.790809+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
     "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
@@ -9016,5 +8998,14 @@
     "source": "CybersecurityNews",
     "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 2",
     "created_at": "2026-12-27T07:31:16.915496+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "published": "Sun, 27 Dec 2026 10:37:46 -0500",
+    "source": "BleepingComputer",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "created_at": "2026-12-27T16:01:18.461494+00:00"
   }
 ]
