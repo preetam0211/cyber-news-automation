@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "title": "SAP confirms security incident after suspicious GitHub activity",
-    "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "published": "Fri, 27 Nov 2026 04:56:36 -0500",
-    "source": "BleepingComputer",
-    "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-    "created_at": "2026-11-27T10:01:08.892147+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "title": "Drupal warns of new site takeover flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-    "source": "BleepingComputer",
-    "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-    "created_at": "2026-11-27T10:31:06.206756+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
     "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
     "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
