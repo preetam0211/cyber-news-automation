@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175705",
-    "title": "Three Judging Appointments in Six Days Put Inky Ganbold on the Other Side of the Hackathon Table",
-    "link": "https://cybersecuritynews.com/three-judging-appointments-in-six-days-put-inky-ganbold-on-the-other-side-of-the-hackathon-table/",
-    "published": "Thu, 26 Nov 2026 14:35:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "In October 2026, Inky Ganbold was selected to judge three technology competitions across six calendar days, including events focused on physical AI and neurotechnology. The appointments build on years spent entering hackathons himself and mark a shif",
-    "created_at": "2026-11-27T05:31:20.598711+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175867",
-    "title": "Hackers Hide PolinRider Malware in 375 GitHub Repositories to Execute Malicious Code",
-    "link": "https://cybersecuritynews.com/hackers-hide-polinrider-malware/",
-    "published": "Fri, 27 Nov 2026 05:39:50 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers planted PolinRider malware in 375 GitHub repositories, hiding a Python loader in ordinary-looking project files. The loader retrieves JavaScript stored in an Ethereum transaction and runs it through Node.js. In some projects, running tests is",
-    "created_at": "2026-11-27T06:01:05.766203+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175852",
-    "title": "Cacti 4HTTP2ROOT Zero-Day Lets Hackers Execute Commands on Network Monitoring Servers Without Login",
-    "link": "https://cybersecuritynews.com/cacti-4http2root-zero-day/",
-    "published": "Fri, 27 Nov 2026 05:47:56 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A zero-day vulnerability in Cacti, an open-source network monitoring tool, lets attackers run operating system commands without logging in if guest access is enabled. Security researcher ek0ms savi0r disclosed the flaw, dubbed 4HTTP2ROOT, on November",
-    "created_at": "2026-11-27T06:01:15.598545+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
     "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
@@ -9268,5 +9241,14 @@
     "source": "CybersecurityNews",
     "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from L",
     "created_at": "2026-12-27T02:31:13.059998+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188159",
+    "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+    "link": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "published": "Sun, 27 Dec 2026 05:50:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouz",
+    "created_at": "2026-12-27T06:01:14.524664+00:00"
   }
 ]
