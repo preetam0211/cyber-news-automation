@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "published": "Fri, 27 Nov 2026 22:06:11 +0530",
-    "source": "The Hacker News",
-    "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undo",
-    "created_at": "2026-11-27T17:01:08.704569+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
     "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
@@ -9007,5 +8998,14 @@
     "source": "BleepingComputer",
     "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
     "created_at": "2026-12-27T16:01:18.461494+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+    "source": "BleepingComputer",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "created_at": "2026-12-27T17:01:16.666485+00:00"
   }
 ]
