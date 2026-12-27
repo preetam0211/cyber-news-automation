@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "published": "Fri, 27 Nov 2026 14:59:30 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n&quot;Evidence indicates that malicious files were gene",
-    "created_at": "2026-11-27T11:31:03.826837+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
     "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
     "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
