@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175818",
-    "title": "Node.js 27 Alpha Adds HTTP Security Protections and Deprecates TLS 1.2 Renegotiation",
-    "link": "https://cybersecuritynews.com/node-js-27-alpha/",
-    "published": "Fri, 27 Nov 2026 01:57:14 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Node.js project released a version 27.0.0-alpha.0.2.0 on November 26, 2026, bringing security fixes for reused HTTP connections and new controls for TLS 1.2 renegotiation. The official release notes also list changes to HTTP/2 memory limits and H",
-    "created_at": "2026-11-27T02:01:10.727799+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175830",
     "title": "Bitcoin Privacy Flaw Could Let Hackers Trace Wallet Addresses to IP Addresses for Just 35 Cents",
     "link": "https://cybersecuritynews.com/bitcoin-privacy-flaw/",
@@ -9286,5 +9277,14 @@
     "source": "BleepingComputer",
     "summary": "Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
     "created_at": "2026-12-26T17:01:16.242099+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188754",
+    "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+    "link": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+    "published": "Sun, 27 Dec 2026 02:25:06 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from L",
+    "created_at": "2026-12-27T02:31:13.059998+00:00"
   }
 ]
