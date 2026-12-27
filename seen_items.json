@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176015",
-    "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-    "link": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/",
-    "published": "Fri, 27 Nov 2026 12:19:36 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers using Remus Stealer can read unread Gmail messages without stealing the victim’s Google password. The Windows malware installs a Chrome extension disguised as Google Sheets, then uses the Gmail session already open in the browser. The victim ",
-    "created_at": "2026-11-27T12:31:08.303495+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176077",
-    "title": "New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data",
-    "link": "https://cybersecuritynews.com/new-sys010-malware/",
-    "published": "Fri, 27 Nov 2026 12:29:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Fake Facebook ads offering free animated Windows wallpapers are spreading SYS010, an information stealer that targets Meta Business accounts and webmail. The download delivers a working wallpaper app, but it also runs malware in the background. On se",
-    "created_at": "2026-11-27T12:31:13.038509+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
     "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
     "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
