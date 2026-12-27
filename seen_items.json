@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-    "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "published": "Fri, 27 Nov 2026 03:06:58 -0500",
-    "source": "BleepingComputer",
-    "summary": "​A 12-year-old critical vulnerability in the Linux kernel&#x27;s Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-    "created_at": "2026-11-27T08:31:10.172189+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
     "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
     "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
