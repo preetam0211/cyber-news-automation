@@ -9133,5 +9133,68 @@
     "source": "BleepingComputer",
     "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
     "created_at": "2026-12-28T12:31:29.670623+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189032",
+    "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+    "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
+    "published": "Mon, 28 Dec 2026 12:31:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Security researcher Hyunwoo Kim demonstrated that two previously patched Linux kernel vulnerabilities can be chained to achieve remote code execution (RCE) with root privileges on an older Debian server without logging in. In research published Decem",
+    "created_at": "2026-12-28T14:01:47.809977+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188991",
+    "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes",
+    "link": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
+    "published": "Mon, 28 Dec 2026 12:38:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A newly identified Android malware sample poses as a File Manager app but can access a phone’s front and rear cameras, watch its screen, and read text messages. The malicious installer, CoreServices.apk, contains a remote access trojan (RAT), a progr",
+    "created_at": "2026-12-28T14:01:55.825521+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188934",
+    "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+    "link": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
+    "published": "Mon, 28 Dec 2026 12:54:49 +0000",
+    "source": "CybersecurityNews",
+    "summary": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a re",
+    "created_at": "2026-12-28T14:02:07.434565+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189011",
+    "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
+    "link": "https://cybersecuritynews.com/silver-fox-hackers-2/",
+    "published": "Mon, 28 Dec 2026 13:07:48 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious Windows shortcut. Running that shortcut set off a series of ",
+    "created_at": "2026-12-28T14:02:19.924020+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company&#x27;s security requirements. [...]",
+    "created_at": "2026-12-28T14:02:33.060750+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189072",
+    "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
+    "link": "https://cybersecuritynews.com/ai-hacking-agents/",
+    "published": "Mon, 28 Dec 2026 13:54:41 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other b",
+    "created_at": "2026-12-28T14:02:35.735645+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189078",
+    "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+    "link": "https://cybersecuritynews.com/fake-teams-meetings/",
+    "published": "Mon, 28 Dec 2026 13:57:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cloverworm and also known as BlueNoroff, stole nearl",
+    "created_at": "2026-12-28T14:02:56.268106+00:00"
   }
 ]
