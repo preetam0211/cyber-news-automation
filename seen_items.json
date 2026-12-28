@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176205",
-    "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
-    "link": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
-    "published": "Sat, 28 Nov 2026 04:48:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Telegram is sending security alerts to iPhone users running older versions of iOS, CEO Pavel Durov said on November 27. In a post on X, Durov said iPhone users were being hacked “on a massive scale” and warned that opening a website could be enough t",
-    "created_at": "2026-11-28T05:01:14.705341+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
     "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -9016,5 +9007,32 @@
     "source": "The Hacker News",
     "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor&#x27;s strict modeline setting, which limit",
     "created_at": "2026-12-28T03:31:21.837304+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nH",
+    "created_at": "2026-12-28T05:31:20.870639+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out wh",
+    "created_at": "2026-12-28T05:31:33.627239+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+    "source": "The Hacker News",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding an",
+    "created_at": "2026-12-28T05:31:46.058048+00:00"
   }
 ]
