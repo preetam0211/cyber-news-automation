@@ -9097,5 +9097,14 @@
     "source": "CybersecurityNews",
     "summary": "The typical enterprise did not choose to adopt AI coding agents. Its developers did, one install at a time, and by the time leadership asked the question, agents were already committing code. That bottom-up arrival explains why the most important buy",
     "created_at": "2026-12-28T07:32:15.754841+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188810",
+    "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+    "link": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/",
+    "published": "Mon, 28 Dec 2026 07:55:44 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A zero-day exploit called Halo2Shell can give an attacker control of a vulnerable HaloPSA server without a username or password. Security researcher Sean Bales published a working proof of concept on December 27, 2026, after demonstrating remote code",
+    "created_at": "2026-12-28T08:01:15.531437+00:00"
   }
 ]
