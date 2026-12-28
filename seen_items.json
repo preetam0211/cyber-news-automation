@@ -9034,5 +9034,14 @@
     "source": "The Hacker News",
     "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding an",
     "created_at": "2026-12-28T05:31:46.058048+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested fi",
+    "created_at": "2026-12-28T06:31:14.123243+00:00"
   }
 ]
