@@ -9007,5 +9007,14 @@
     "source": "CybersecurityNews",
     "summary": "Vodafone UK has confirmed a data breach affecting fewer than 25,000 customers after someone gained unauthorised access to parts of its systems on 22 December 2026. Bank account numbers, sort codes and partial payment card details may have been expose",
     "created_at": "2026-12-28T03:01:14.548026+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "published": "Mon, 28 Dec 2026 08:34:29 +0530",
+    "source": "The Hacker News",
+    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor&#x27;s strict modeline setting, which limit",
+    "created_at": "2026-12-28T03:31:21.837304+00:00"
   }
 ]
