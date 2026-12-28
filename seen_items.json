@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175906",
-    "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
-    "link": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
-    "published": "Sat, 28 Nov 2026 10:09:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical Erlang/OTP flaw, CVE-2026-124286 (CVSS 9.1), disclosed on November 24, 2026, allows attackers to impersonate trusted servers and intercept or modify TLS-protected traffic. The flaw affects TLS 1.2 clients, even those with server identity v",
-    "created_at": "2026-11-28T10:31:13.348314+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
     "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
@@ -9115,5 +9106,14 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic says it has switched off a Claude Desktop experiment that checked computers used by some account holders for signs of abuse. A researcher who examined the app found that the Windows version could gather hardware identifiers, check whether M",
     "created_at": "2026-12-28T10:31:11.162808+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188880",
+    "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+    "link": "https://cybersecuritynews.com/new-windows-malware/",
+    "published": "Mon, 28 Dec 2026 10:51:32 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment de",
+    "created_at": "2026-12-28T11:01:19.657111+00:00"
   }
 ]
