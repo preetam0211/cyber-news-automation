@@ -9115,5 +9115,23 @@
     "source": "CybersecurityNews",
     "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment de",
     "created_at": "2026-12-28T11:01:19.657111+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188888",
+    "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+    "link": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+    "published": "Mon, 28 Dec 2026 12:07:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 site",
+    "created_at": "2026-12-28T12:31:18.320402+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+    "source": "BleepingComputer",
+    "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+    "created_at": "2026-12-28T12:31:29.670623+00:00"
   }
 ]
