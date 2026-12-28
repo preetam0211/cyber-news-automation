@@ -9043,5 +9043,59 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested fi",
     "created_at": "2026-12-28T06:31:14.123243+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188806",
+    "title": "Vim Flaw Lets Hackers Execute Commands Just by Opening a Malicious Text File",
+    "link": "https://cybersecuritynews.com/vim-command-execution-flaw/",
+    "published": "Mon, 28 Dec 2026 07:05:18 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Vim project has patched a high-severity flaw that lets attackers run operating system commands when someone opens a malicious text file in the editor’s terminal version. The vulnerability, tracked as CVE-2026-160591, affects Vim versions before 9",
+    "created_at": "2026-12-28T07:31:13.937352+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188245",
+    "title": "10 Business VPNs Startups Should Rank in 2027",
+    "link": "https://cybersecuritynews.com/best-business-vpn-for-startups/",
+    "published": "Mon, 28 Dec 2026 07:07:33 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A startup’s secure-access needs are shaped by how startups actually work: cloud-native from day one, remote or hybrid by default, engineering-heavy, and allergic to anything that slows the team or demands a dedicated network hire. The old idea of a V",
+    "created_at": "2026-12-28T07:31:23.966022+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188364",
+    "title": "Business VPN for Healthcare in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/business-vpn-for-healthcare/",
+    "published": "Mon, 28 Dec 2026 07:14:40 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Healthcare’s workforce has gone remote in ways that would have been unthinkable a decade ago. Clinicians review records from home, telehealth staff connect from anywhere, billing and administrative teams work hybrid, and contractors and partners need",
+    "created_at": "2026-12-28T07:31:37.294271+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188567",
+    "title": "Business VPN for Financial Services in 2027: 10 Power-Ranked",
+    "link": "https://cybersecuritynews.com/business-vpn-for-financial-services/",
+    "published": "Mon, 28 Dec 2026 07:18:08 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Remote access inside a bank answers to the regulator as much as to the user. Dealing-desk staff, risk analysts, and back-office teams log in to trading venues, core-banking platforms, and market-data feeds from branches and from home; outside counsel",
+    "created_at": "2026-12-28T07:31:50.680241+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188813",
+    "title": "New ZR Agent Malware Lets Hackers Spy on Screens and Remotely Control Windows PCs",
+    "link": "https://cybersecuritynews.com/new-zr-agent-malware/",
+    "published": "Mon, 28 Dec 2026 07:21:03 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A newly documented Windows remote access trojan called ZR Agent can capture screenshots, move the mouse, type into applications, and run commands on an infected PC. It also reports the title of the active window without waiting for an operator to ask",
+    "created_at": "2026-12-28T07:32:02.086465+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188624",
+    "title": "10 Leading AI Coding Agents in 2027: Power Rankings",
+    "link": "https://cybersecuritynews.com/ai-coding-agents/",
+    "published": "Mon, 28 Dec 2026 07:22:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The typical enterprise did not choose to adopt AI coding agents. Its developers did, one install at a time, and by the time leadership asked the question, agents were already committing code. That bottom-up arrival explains why the most important buy",
+    "created_at": "2026-12-28T07:32:15.754841+00:00"
   }
 ]
