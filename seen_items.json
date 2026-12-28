@@ -9214,5 +9214,41 @@
     "source": "BleepingComputer",
     "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
     "created_at": "2026-12-28T16:01:13.079580+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+    "source": "The Hacker News",
+    "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo th",
+    "created_at": "2026-12-28T16:32:05.662294+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is sp",
+    "created_at": "2026-12-28T16:32:25.840573+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+    "source": "The Hacker News",
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, inv",
+    "created_at": "2026-12-28T16:32:51.798090+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud acc",
+    "created_at": "2026-12-28T16:33:07.462310+00:00"
   }
 ]
