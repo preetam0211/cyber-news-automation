@@ -9259,5 +9259,14 @@
     "source": "BleepingComputer",
     "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
     "created_at": "2026-12-28T20:01:20.224902+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+    "source": "BleepingComputer",
+    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "created_at": "2026-12-28T22:01:19.266400+00:00"
   }
 ]
