@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176679",
-    "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-    "link": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
-    "published": "Sun, 29 Nov 2026 16:47:04 +0000",
-    "source": "CybersecurityNews",
-    "summary": "New Balance Japan says up to 3.74 million customer records from its official online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company PLAID. In its November 26 breach notice, the reta",
-    "created_at": "2026-11-29T17:01:09.133303+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175974",
     "title": "Qualified E-Signature Certified a Plaintext Leak: 830-Page GDPR Export Exposes 905,672 Characters Under 1,044 Black Bars",
     "link": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
@@ -9511,5 +9502,50 @@
     "source": "BleepingComputer",
     "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
     "created_at": "2026-12-29T15:01:12.404280+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+    "source": "The Hacker News",
+    "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights ",
+    "created_at": "2026-12-29T17:01:09.598526+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+    "source": "The Hacker News",
+    "summary": "Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intell",
+    "created_at": "2026-12-29T17:01:23.964291+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+    "source": "The Hacker News",
+    "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25",
+    "created_at": "2026-12-29T17:01:24.879640+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+    "source": "BleepingComputer",
+    "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+    "created_at": "2026-12-29T17:01:30.776203+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189608",
+    "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+    "link": "https://cybersecuritynews.com/google-gemini-hacked/",
+    "published": "Tue, 29 Dec 2026 16:36:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that customer, user, or training data was accessed. The brea",
+    "created_at": "2026-12-29T17:01:54.121988+00:00"
   }
 ]
