@@ -9448,5 +9448,14 @@
     "source": "CybersecurityNews",
     "summary": "Privacy stopped being a policy problem and became a data-engineering problem: you cannot fulfill a deletion request against data you cannot find, and in 2027 more US states, deeper AI-governance rules, and shrinking DSAR deadlines punish teams still ",
     "created_at": "2026-12-29T10:31:18.827750+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "published": "Tue, 29 Dec 2026 05:56:50 -0500",
+    "source": "BleepingComputer",
+    "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+    "created_at": "2026-12-29T11:01:29.467399+00:00"
   }
 ]
