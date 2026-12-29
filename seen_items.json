@@ -9412,5 +9412,14 @@
     "source": "CybersecurityNews",
     "summary": "In a mature software organisation, the pull request is the last checkpoint before code becomes someone else’s problem. It is where a colleague asks whether the change is correct, whether it is safe, and whether it belongs. That checkpoint is under st",
     "created_at": "2026-12-29T08:31:52.828929+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189246",
+    "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+    "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
+    "published": "Tue, 29 Dec 2026 08:56:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The BunkerBuster flaw (CVE-2026-157642) exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls. Researchers demonstrated the bypass on Ubuntu and Arch Linux, showing that a service could be reached ov",
+    "created_at": "2026-12-29T09:01:25.605063+00:00"
   }
 ]
