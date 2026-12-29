@@ -9277,5 +9277,14 @@
     "source": "The Hacker News",
     "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the ",
     "created_at": "2026-12-29T03:31:21.855564+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189045",
+    "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+    "link": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+    "published": "Tue, 29 Dec 2026 03:33:17 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system said it took select systems offline on the evenin",
+    "created_at": "2026-12-29T04:01:16.626480+00:00"
   }
 ]
