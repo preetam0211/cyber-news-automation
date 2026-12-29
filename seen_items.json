@@ -9268,5 +9268,14 @@
     "source": "BleepingComputer",
     "summary": "Japan&#x27;s Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
     "created_at": "2026-12-28T23:01:16.284554+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "published": "Tue, 29 Dec 2026 08:31:25 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the ",
+    "created_at": "2026-12-29T03:31:21.855564+00:00"
   }
 ]
