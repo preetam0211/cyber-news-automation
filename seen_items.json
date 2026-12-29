@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-    "published": "Sun, 29 Nov 2026 09:20:29 -0500",
-    "source": "BleepingComputer",
-    "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pa",
-    "created_at": "2026-11-29T14:31:12.090860+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
     "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -9511,5 +9502,23 @@
     "source": "The Hacker News",
     "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&#x27;s own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and",
     "created_at": "2026-12-29T13:02:12.804001+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "published": "Tue, 29 Dec 2026 09:43:10 -0500",
+    "source": "BleepingComputer",
+    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "created_at": "2026-12-29T15:01:10.536748+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "published": "Tue, 29 Dec 2026 10:00:16 -0500",
+    "source": "BleepingComputer",
+    "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "created_at": "2026-12-29T15:01:12.404280+00:00"
   }
 ]
