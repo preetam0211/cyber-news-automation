@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176675",
-    "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
-    "link": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
-    "published": "Sun, 29 Nov 2026 11:07:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "College Board, the nonprofit that administers the SAT, disclosed a cyberattack that exposed users’ names and email addresses and allowed hackers to initiate password resets for some accounts. The attackers reached systems used to create new accounts ",
-    "created_at": "2026-11-29T11:31:04.464765+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
