@@ -9448,5 +9448,23 @@
     "source": "BleepingComputer",
     "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
     "created_at": "2026-12-29T11:01:29.467399+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189273",
+    "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+    "link": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
+    "published": "Tue, 29 Dec 2026 10:31:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Halo Service Solutions confirmed on December 28, 2026, that attackers had exploited the Halo2Shell zero-day vulnerability on some unpatched, self-hosted Halo instances. The flaw affects Halo’s ticket creation API and can let attackers gain administra",
+    "created_at": "2026-12-29T12:01:10.007394+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188941",
+    "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+    "link": "https://cybersecuritynews.com/apache-activemq-flaw/",
+    "published": "Tue, 29 Dec 2026 11:14:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket ",
+    "created_at": "2026-12-29T12:01:14.863107+00:00"
   }
 ]
