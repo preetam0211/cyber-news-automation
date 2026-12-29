@@ -9475,5 +9475,41 @@
     "source": "BleepingComputer",
     "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
     "created_at": "2026-12-29T12:31:15.390674+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "published": "Tue, 29 Dec 2026 17:33:05 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ",
+    "created_at": "2026-12-29T13:01:48.274033+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "published": "Tue, 29 Dec 2026 17:45:11 +0530",
+    "source": "The Hacker News",
+    "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and ni",
+    "created_at": "2026-12-29T13:01:59.377366+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "published": "Tue, 29 Dec 2026 18:01:15 +0530",
+    "source": "The Hacker News",
+    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub",
+    "created_at": "2026-12-29T13:02:09.933019+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "published": "Tue, 29 Dec 2026 18:16:39 +0530",
+    "source": "The Hacker News",
+    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&#x27;s own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and",
+    "created_at": "2026-12-29T13:02:12.804001+00:00"
   }
 ]
