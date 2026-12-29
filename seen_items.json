@@ -9286,5 +9286,14 @@
     "source": "CybersecurityNews",
     "summary": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system said it took select systems offline on the evenin",
     "created_at": "2026-12-29T04:01:16.626480+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189162",
+    "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+    "link": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/",
+    "published": "Tue, 29 Dec 2026 04:25:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. The protection is on by default and stops an entire message from rea",
+    "created_at": "2026-12-29T04:31:12.039662+00:00"
   }
 ]
