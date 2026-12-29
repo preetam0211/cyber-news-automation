@@ -9295,5 +9295,68 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. The protection is on by default and stops an entire message from rea",
     "created_at": "2026-12-29T04:31:12.039662+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "published": "Tue, 29 Dec 2026 08:47:05 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the ",
+    "created_at": "2026-12-29T05:01:33.681236+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "published": "Tue, 29 Dec 2026 08:48:00 +0530",
+    "source": "The Hacker News",
+    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it&#x27;s inside, and nobody on the attacking si",
+    "created_at": "2026-12-29T05:01:45.531539+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "published": "Tue, 29 Dec 2026 09:06:54 +0530",
+    "source": "The Hacker News",
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went o",
+    "created_at": "2026-12-29T05:01:59.011685+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "published": "Tue, 29 Dec 2026 09:18:40 +0530",
+    "source": "The Hacker News",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of th",
+    "created_at": "2026-12-29T05:02:06.504836+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "published": "Tue, 29 Dec 2026 09:37:44 +0530",
+    "source": "The Hacker News",
+    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker",
+    "created_at": "2026-12-29T05:02:18.744328+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "published": "Tue, 29 Dec 2026 09:48:04 +0530",
+    "source": "The Hacker News",
+    "summary": "Halo has disclosed that it&#x27;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n&quot;Exploitation of the zero-day vulnerability published yesterd",
+    "created_at": "2026-12-29T05:02:25.125588+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189234",
+    "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+    "link": "https://cybersecuritynews.com/citrix-cloud-breach/",
+    "published": "Tue, 29 Dec 2026 04:54:25 +0000",
+    "source": "CybersecurityNews",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices. Citrix says it cut off the attacker’s access, rebuilt the service on new s",
+    "created_at": "2026-12-29T05:02:30.037770+00:00"
   }
 ]
