@@ -9421,5 +9421,23 @@
     "source": "CybersecurityNews",
     "summary": "The BunkerBuster flaw (CVE-2026-157642) exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls. Researchers demonstrated the bypass on Ubuntu and Arch Linux, showing that a service could be reached ov",
     "created_at": "2026-12-29T09:01:25.605063+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "published": "Tue, 29 Dec 2026 04:16:32 -0500",
+    "source": "BleepingComputer",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+    "created_at": "2026-12-29T09:31:36.064511+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189240",
+    "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
+    "link": "https://cybersecuritynews.com/citrix-xenmobile-flaw/",
+    "published": "Tue, 29 Dec 2026 09:22:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Citrix has confirmed that attackers are exploiting a critical flaw in Citrix Endpoint Management XenMobile Server, the software businesses run on their own servers to manage employee devices. The flaw, tracked as CVE-2026-90436, can let a remote atta",
+    "created_at": "2026-12-29T09:32:10.318029+00:00"
   }
 ]
