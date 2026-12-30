@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176694",
-    "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and More",
-    "link": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
-    "published": "Mon, 30 Nov 2026 02:43:55 +0000",
-    "source": "CybersecurityNews",
-    "summary": "An intrusion into the U.S. Air Force’s Cloud One platform, SAP confirmed a security incident amid reports of unauthorized GitHub activity, and 1Password disclosed the theft of customer account records but said its vaults were not accessed. The distin",
-    "created_at": "2026-11-30T03:01:14.687680+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=176714",
     "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses",
     "link": "https://cybersecuritynews.com/decathlon-data-breach/",
@@ -9556,5 +9547,14 @@
     "source": "BleepingComputer",
     "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
     "created_at": "2026-12-29T21:01:14.955270+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189628",
+    "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+    "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+    "published": "Wed, 30 Dec 2026 02:33:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained ro",
+    "created_at": "2026-12-30T03:01:14.757469+00:00"
   }
 ]
