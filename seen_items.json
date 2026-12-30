@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176770",
-    "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets",
-    "link": "https://cybersecuritynews.com/runescape-data-breach/",
-    "published": "Mon, 30 Nov 2026 08:07:17 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Jagex temporarily shut down login servers for RuneScape and Old School RuneScape on November 28, 2026, after detecting unauthorized access to some of its systems. The developer said it contained the breach, restored game access, and reset all authent",
-    "created_at": "2026-11-30T08:31:13.487306+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=175453",
     "title": "Top 10 Best Zero Trust Network Access (ZTNA) Solutions in 2026 [Ranked & Scored]",
     "link": "https://cybersecuritynews.com/best-ztna-solutions-2/",
@@ -9583,5 +9574,41 @@
     "source": "CybersecurityNews",
     "summary": "The Apache Software Foundation (ASF) disclosed that someone gained unauthorized access to parts of its internal infrastructure through a public Apache Syncope demo. The foundation detected the intrusion on December 8, 2026, and disclosed it in a Dece",
     "created_at": "2026-12-30T07:31:18.328368+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+    "source": "The Hacker News",
+    "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+    "created_at": "2026-12-30T08:31:19.099210+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189682",
+    "title": "Hackers Use Fake Microsoft Updates to Install Browser Malware That Steals Banking Passwords",
+    "link": "https://cybersecuritynews.com/fake-microsoft-updates/",
+    "published": "Wed, 30 Dec 2026 08:09:47 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are disguising malicious Windows scripts as Microsoft updates to install a browser extension that can steal banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer, but it can monitor what p",
+    "created_at": "2026-12-30T08:31:39.674182+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "published": "Wed, 30 Dec 2026 03:14:11 -0500",
+    "source": "BleepingComputer",
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+    "created_at": "2026-12-30T08:31:55.871494+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189669",
+    "title": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes",
+    "link": "https://cybersecuritynews.com/jio-payments-bank-cyber-incident/",
+    "published": "Wed, 30 Dec 2026 08:19:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Jio Financial Services confirmed on December 30 that a cyber incident affected a vendor system used by its wholly owned subsidiary, Jio Payments Bank. The bank detected the incident on December 19 and shut down the affected system within 32 minutes. ",
+    "created_at": "2026-12-30T08:32:05.979924+00:00"
   }
 ]
