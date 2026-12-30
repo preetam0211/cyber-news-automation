@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176881",
-    "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fix",
-    "link": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
-    "published": "Mon, 30 Nov 2026 12:46:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenAI has unveiled its Daybreak plugin for Codex, giving security teams a single place to scan code, investigate complex vulnerabilities, and review proposed fixes. The plugin can bring findings from existing security tools into Codex, where teams c",
-    "created_at": "2026-11-30T13:02:10.023656+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176951",
-    "title": "Hackers Build 818 Fake Bank Websites to Trick Customers Into Giving Up Their Passwords",
-    "link": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
-    "published": "Mon, 30 Nov 2026 12:56:49 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A phishing operation built 818 fake bank websites to steal online banking passwords from customers of more than 170 U.S. banks and credit unions. Many of the sites copied regional and community lenders, and most used the .icu domain ending. The campa",
-    "created_at": "2026-11-30T13:02:19.961420+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "published": "Mon, 30 Nov 2026 17:53:02 +0530",
-    "source": "The Hacker News",
-    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin&#x27;s OAuth2 login.\n\nThe maintainers disclosed",
-    "created_at": "2026-11-30T13:31:11.207695+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
     "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
     "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
@@ -9610,5 +9583,14 @@
     "source": "BleepingComputer",
     "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
     "created_at": "2026-12-30T13:01:35.782450+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "published": "Wed, 30 Dec 2026 08:10:18 -0500",
+    "source": "BleepingComputer",
+    "summary": "Attackers don&#x27;t always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+    "created_at": "2026-12-30T13:31:17.714461+00:00"
   }
 ]
