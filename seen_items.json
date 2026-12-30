@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-    "title": "RuneScape dev discloses breach, warns players to change passwords",
-    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-    "published": "Mon, 30 Nov 2026 05:10:14 -0500",
-    "source": "BleepingComputer",
-    "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-    "created_at": "2026-11-30T10:31:10.603466+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
     "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
@@ -9565,5 +9556,50 @@
     "source": "CybersecurityNews",
     "summary": "A Linux kernel vulnerability dubbed ConfusedTCP lets a remote attacker crash an unpatched server without logging in. In a cloud test, a server running Nginx on a default Ubuntu 24.04 setup suffered a kernel panic after 48 minutes, researcher Juan Agu",
     "created_at": "2026-12-30T10:01:14.013340+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189720",
+    "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+    "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+    "published": "Wed, 30 Dec 2026 10:09:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers exploited zero-day flaws in PaperCut NG and MF to run code on business print servers exposed to the internet. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, after confirming a small number of attacks before the fixes beca",
+    "created_at": "2026-12-30T10:31:17.380486+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189661",
+    "title": "Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution",
+    "link": "https://cybersecuritynews.com/laravel-livewire-vulnerability/",
+    "published": "Wed, 30 Dec 2026 10:15:31 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Livewire maintainers have patched a critical vulnerability that lets attackers run PHP code on vulnerable Laravel servers without signing in. The flaw affects Livewire 4.3.2 through 4.4.13 when an attacker can reach a component that uses Livewire’s b",
+    "created_at": "2026-12-30T10:31:23.213501+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189740",
+    "title": "Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks",
+    "link": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks/",
+    "published": "Wed, 30 Dec 2026 10:23:01 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft warned that iPhones running iOS 27 may open phishing and other blocked websites even when Microsoft Defender for Endpoint reports blocking them. The company linked the issue to Apple’s Connectivity Assist feature and advised users to turn i",
+    "created_at": "2026-12-30T10:31:29.126461+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188819",
+    "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password",
+    "link": "https://cybersecuritynews.com/cacti-zero-day-vulnerability/",
+    "published": "Wed, 30 Dec 2026 10:27:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A critical zero-day in Cacti, an open-source network monitoring tool, could let a remote attacker create a permanent administrator account without knowing an existing password. The flaw affects certain deployments that run Cacti behind NGINX and PHP-",
+    "created_at": "2026-12-30T10:31:51.952778+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=188879",
+    "title": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk",
+    "link": "https://cybersecuritynews.com/mistral-ai-breach/",
+    "published": "Wed, 30 Dec 2026 10:29:57 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Mistral AI confirmed that an unidentified intruder accessed a limited number of Vibe cloud workspaces in November 2026, putting customer source code, uploaded files, and API keys at risk. The French AI company told AFP on December 27 that it containe",
+    "created_at": "2026-12-30T10:32:03.513963+00:00"
   }
 ]
