@@ -9565,5 +9565,23 @@
     "source": "CybersecurityNews",
     "summary": "The average enterprise carries tens of thousands of open security findings, and the number rises every quarter. Vulnerability scanners became very good at discovery long before anyone solved remediation, so the backlog simply accumulated. Meanwhile t",
     "created_at": "2026-12-30T07:01:18.006625+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189658",
+    "title": "ARTEX AI Hacking Tool Lets Attackers Run Long-Term Cyberattacks Without Starting Over",
+    "link": "https://cybersecuritynews.com/artex-ai-hacking-tool/",
+    "published": "Wed, 30 Dec 2026 07:11:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The ARTEX AI hacking tool can keep track of a long-running operation even when the AI model starts a fresh session. Instead of asking the model to remember an entire conversation, the framework saves a record of what it found, what it tried, and whic",
+    "created_at": "2026-12-30T07:31:13.441891+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189662",
+    "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+    "link": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+    "published": "Wed, 30 Dec 2026 07:14:59 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The Apache Software Foundation (ASF) disclosed that someone gained unauthorized access to parts of its internal infrastructure through a public Apache Syncope demo. The foundation detected the intrusion on December 8, 2026, and disclosed it in a Dece",
+    "created_at": "2026-12-30T07:31:18.328368+00:00"
   }
 ]
