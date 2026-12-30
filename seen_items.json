@@ -1,77 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=175453",
-    "title": "Top 10 Best Zero Trust Network Access (ZTNA) Solutions in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-ztna-solutions-2/",
-    "published": "Mon, 30 Nov 2026 08:31:52 +0000",
-    "source": "CybersecurityNews",
-    "summary": "ZTNA swaps the VPN’s blanket trust get on the network and you can reach the lot for per-session access to individual apps, verified against identity and device posture every time. But the label stretches from a pillar inside a full SASE fabric down t",
-    "created_at": "2026-11-30T09:01:14.755046+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175512",
-    "title": "Top 10 Best Zero Trust Security Platforms in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-zero-trust-platforms/",
-    "published": "Mon, 30 Nov 2026 08:34:25 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Zero trust is an architecture, not a product off the shelf “never trust, always verify, assume breach” so vendors arrive at it from different pillars: identity, network, device, or data. No one platform ships the whole architecture; you build it from",
-    "created_at": "2026-11-30T09:01:20.965074+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=175554",
-    "title": "Top 10 Best AI Security (AI-SPM / LLM Security) Tools in 2026 [Ranked & Scored]",
-    "link": "https://cybersecuritynews.com/best-ai-security-tools/",
-    "published": "Mon, 30 Nov 2026 08:36:32 +0000",
-    "source": "CybersecurityNews",
-    "summary": "“AI security” has become one label stretched over several separate problems: shielding LLM apps from prompt injection at runtime, finding and governing AI assets (AI-SPM), hardening the model supply chain, and red-teaming models before they ship. Few",
-    "created_at": "2026-11-30T09:01:31.210850+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176728",
-    "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
-    "link": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/",
-    "published": "Mon, 30 Nov 2026 08:50:23 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), allows unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress websites. WordPress administrators should update the plugin to 3.24.2 or later, even if they have ",
-    "created_at": "2026-11-30T09:01:42.783566+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "title": "easyDNS data breach exposes customer personal info, AWS keys",
-    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "published": "Mon, 30 Nov 2026 03:53:56 -0500",
-    "source": "BleepingComputer",
-    "summary": "Canadian domain name registrar easyDNS says attackers stole some customers&#x27; personal information and AWS keys after breaching its AWS account last week. [...]",
-    "created_at": "2026-11-30T09:01:54.204061+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176752",
-    "title": "Critical RubyGems Vulnerability Could Let Attackers Execute Code on Package Registry Servers",
-    "link": "https://cybersecuritynews.com/critical-rubygems-vulnerability/",
-    "published": "Mon, 30 Nov 2026 08:57:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "RubyGems.org disclosed a critical package upload flaw that could let authenticated attackers execute code on registry servers by exploiting how gem metadata is processed. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9",
-    "created_at": "2026-11-30T09:02:05.783953+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "published": "Mon, 30 Nov 2026 14:21:11 +0530",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&#x27;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe",
-    "created_at": "2026-11-30T09:31:10.910696+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=176804",
-    "title": "GrapheneOS Holds Off on Pixel 11 Support as Google Adopts Post-Quantum Boot Signatures",
-    "link": "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/",
-    "published": "Mon, 30 Nov 2026 09:26:34 +0000",
-    "source": "CybersecurityNews",
-    "summary": "GrapheneOS has not released official builds for the Google Pixel 11 series, even after a November Android update restored a key security feature the project requires. Google launched the phones with post-quantum protection for secure boot. However, t",
-    "created_at": "2026-11-30T09:31:22.146554+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
     "title": "RuneScape dev discloses breach, warns players to change passwords",
     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
@@ -9610,5 +9538,23 @@
     "source": "CybersecurityNews",
     "summary": "Jio Financial Services confirmed on December 30 that a cyber incident affected a vendor system used by its wholly owned subsidiary, Jio Payments Bank. The bank detected the incident on December 19 and shut down the affected system within 32 minutes. ",
     "created_at": "2026-12-30T08:32:05.979924+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189686",
+    "title": "Fake Chrome Update Installs Mac Malware That Steals Passwords and Hijacks Browser Sessions",
+    "link": "https://cybersecuritynews.com/fake-chrome-update/",
+    "published": "Wed, 30 Dec 2026 09:05:42 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A fake Google Chrome update is being used to install RPG Stealer, Mac malware that steals saved passwords and gives attackers remote access to accounts that are already signed in. The infection starts when a user runs a command in Terminal. Once inst",
+    "created_at": "2026-12-30T09:31:17.876764+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+    "source": "BleepingComputer",
+    "summary": "Coinbase, one of the world&#x27;s largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn&#x27;t steal any customer funds. [...]",
+    "created_at": "2026-12-30T09:31:30.572688+00:00"
   }
 ]
