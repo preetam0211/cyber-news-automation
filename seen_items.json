@@ -9601,5 +9601,14 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal b",
     "created_at": "2026-12-30T12:01:25.378503+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189409",
+    "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+    "link": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
+    "published": "Wed, 30 Dec 2026 11:35:20 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are exploiting CVE-2026-81735, a critical vulnerability in ByteDance’s open-source UI-TARS project that lets attackers run commands on a developer’s machine without a password. VulnCheck’s advisory rates the flaw 10.0 under CVSS 4.0 and lists",
+    "created_at": "2026-12-30T12:31:10.297113+00:00"
   }
 ]
