@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176879",
-    "title": "Hackers Target Ukrainian Government With Fake Military Documents to Install Spy Malware",
-    "link": "https://cybersecuritynews.com/hackers-target-ukrainian-government/",
-    "published": "Mon, 30 Nov 2026 12:03:20 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers targeted Ukrainian government officials with a fake military funding letter designed to install spy malware on Windows computers. The email looked like a forwarded message about reallocating three million hryvnias for Ukrainian military unit ",
-    "created_at": "2026-11-30T12:31:11.845030+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "published": "Mon, 30 Nov 2026 17:34:14 +0530",
-    "source": "The Hacker News",
-    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it&#x27;s immediately discontinuing the tool following its abuse b",
-    "created_at": "2026-11-30T12:31:22.889282+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-    "published": "Mon, 30 Nov 2026 07:39:54 -0500",
-    "source": "BleepingComputer",
-    "summary": "An automated AI-powered credential theft campaign dubbed &quot;React2Keys&quot; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-    "created_at": "2026-11-30T13:01:32.853508+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=176881",
     "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fix",
     "link": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
@@ -9610,5 +9583,32 @@
     "source": "CybersecurityNews",
     "summary": "Hackers are exploiting CVE-2026-81735, a critical vulnerability in ByteDance’s open-source UI-TARS project that lets attackers run commands on a developer’s machine without a password. VulnCheck’s advisory rates the flaw 10.0 under CVSS 4.0 and lists",
     "created_at": "2026-12-30T12:31:10.297113+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189879",
+    "title": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
+    "link": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
+    "published": "Wed, 30 Dec 2026 12:50:12 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used stolen Amazon Web Services (AWS) credentials from eight identities across four accounts, reading secrets and pulling cloud server startup data at a speed that points to automation. In the busiest burst, a single role session made 56 requ",
+    "created_at": "2026-12-30T13:01:13.070990+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189938",
+    "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
+    "link": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/",
+    "published": "Wed, 30 Dec 2026 12:50:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers are hiding the addresses of servers that receive stolen iPhone passwords inside copies of Nike, Facebook and Telegram logos. The P7 iPhone stealer downloads the images from public cloud storage after a device is compromised. The logos do not ",
+    "created_at": "2026-12-30T13:01:18.681371+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "published": "Wed, 30 Dec 2026 07:51:52 -0500",
+    "source": "BleepingComputer",
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+    "created_at": "2026-12-30T13:01:35.782450+00:00"
   }
 ]
