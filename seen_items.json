@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=176714",
-    "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses",
-    "link": "https://cybersecuritynews.com/decathlon-data-breach/",
-    "published": "Mon, 30 Nov 2026 04:54:58 +0000",
-    "source": "CybersecurityNews",
-    "summary": "French sporting goods retailer Decathlon confirmed that someone gained unauthorized access to customer data held by an external service provider on November 22, 2026. The breach affected some customers who ordered through Decathlon’s French website. ",
-    "created_at": "2026-11-30T05:01:13.883027+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=176715",
     "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records",
     "link": "https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/",
@@ -9565,5 +9556,14 @@
     "source": "The Hacker News",
     "summary": "An intruder gained access to some of the Apache Software Foundation&#x27;s internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the fo",
     "created_at": "2026-12-30T03:31:16.054654+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence",
+    "created_at": "2026-12-30T05:31:25.795241+00:00"
   }
 ]
