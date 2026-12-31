@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177121",
-    "title": "Anthropic Brings Claude Security Scans to GitHub Pull Requests",
-    "link": "https://cybersecuritynews.com/claude-security-scans-to-github/",
-    "published": "Tue, 01 Dec 2026 01:57:54 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before they merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes developers can commit, and c",
-    "created_at": "2026-12-01T02:01:11.967082+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
     "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
@@ -9520,5 +9511,23 @@
     "source": "The Hacker News",
     "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that&#x27;s assessed to be used ",
     "created_at": "2026-12-31T01:31:17.928415+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to &quot;copy information from the system where we keep our customer records,&quot; the business software maker said this week.\n\nNo lo",
+    "created_at": "2026-12-31T02:31:20.415624+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027.",
+    "created_at": "2026-12-31T02:31:26.376104+00:00"
   }
 ]
