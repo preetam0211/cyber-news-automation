@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "published": "Tue, 01 Dec 2026 15:07:01 +0530",
-    "source": "The Hacker News",
-    "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now&#x27;s Digital Security Helpline, the U",
-    "created_at": "2026-12-01T11:01:18.578380+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "published": "Tue, 01 Dec 2026 15:53:27 +0530",
-    "source": "The Hacker News",
-    "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two",
-    "created_at": "2026-12-01T11:01:26.355276+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
     "title": "CISA warns of hackers using AI tools to target federal agencies",
     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
@@ -9484,5 +9466,23 @@
     "source": "CybersecurityNews",
     "summary": "WhatsApp for Mac can record when you add someone to your contacts, how often you open their profile, and how many of their messages disappear unread. Researchers at Symbolic Software found 198 fields in a single conversation activity record in WhatsA",
     "created_at": "2026-12-31T10:31:10.501485+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190056",
+    "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+    "link": "https://cybersecuritynews.com/xchanging-cyberattack/",
+    "published": "Thu, 31 Dec 2026 10:36:33 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A cyberattack on Xchanging Italy exposed customer data from around 30 financial firms, including banks, brokers, and asset managers, Reuters reported on December 30, citing a person familiar with the incident. The attack took place in late September ",
+    "created_at": "2026-12-31T11:01:18.497773+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190098",
+    "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
+    "link": "https://cybersecuritynews.com/state-linked-hacktivists/",
+    "published": "Thu, 31 Dec 2026 10:49:21 +0000",
+    "source": "CybersecurityNews",
+    "summary": "State-linked and politically aligned hackers put water utilities and power facilities in the spotlight in 2026, as groups better known for knocking websites offline claimed access to systems that control physical equipment. Flashpoint’s year-end revi",
+    "created_at": "2026-12-31T11:01:29.460229+00:00"
   }
 ]
