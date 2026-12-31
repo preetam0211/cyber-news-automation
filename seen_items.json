@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "published": "Tue, 01 Dec 2026 13:08:25 +0530",
-    "source": "The Hacker News",
-    "summary": "A crafted USB device can make an unpatched Linux machine run an attacker&#x27;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed &quot;USB2Shell,&quot; is ",
-    "created_at": "2026-12-01T08:31:12.659893+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177137",
     "title": "FBI Launches 90-Day Countershift Campaign to Combat AI-Driven Cyberattacks and Credential Theft",
     "link": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
@@ -9484,5 +9475,14 @@
     "source": "CybersecurityNews",
     "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites. It also ",
     "created_at": "2026-12-31T08:01:26.091418+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+    "source": "BleepingComputer",
+    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+    "created_at": "2026-12-31T08:31:15.528248+00:00"
   }
 ]
