@@ -9484,5 +9484,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage. The 80 minutes refers to the uploa",
     "created_at": "2026-12-31T12:31:51.893611+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190218",
+    "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks",
+    "link": "https://cybersecuritynews.com/android-post-quantum-secure/",
+    "published": "Thu, 31 Dec 2026 12:54:07 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will make hybrid post-quantum key exchange the preferr",
+    "created_at": "2026-12-31T13:01:06.273064+00:00"
   }
 ]
