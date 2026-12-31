@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "published": "Tue, 01 Dec 2026 17:03:30 +0530",
-    "source": "The Hacker News",
-    "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high",
-    "created_at": "2026-12-01T12:01:15.544291+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "published": "Tue, 01 Dec 2026 06:56:28 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-    "created_at": "2026-12-01T12:01:22.582429+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177267",
-    "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
-    "link": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
-    "published": "Tue, 01 Dec 2026 12:09:13 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earl",
-    "created_at": "2026-12-01T12:31:14.013500+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
     "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
@@ -9466,5 +9439,50 @@
     "source": "CybersecurityNews",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added eight actively exploited flaws to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four vulnerabilities in PaperCut print management software, t",
     "created_at": "2026-12-31T11:31:13.862412+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190159",
+    "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets",
+    "link": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/",
+    "published": "Thu, 31 Dec 2026 11:44:27 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers used Google Display Ads to send iPhone users to a fake streaming website that could try to install password-stealing malware. The malware, tracked as P7, targets saved credentials, cryptocurrency wallet data and private messages. On a vulnera",
+    "created_at": "2026-12-31T12:31:14.092569+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+    "source": "The Hacker News",
+    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n&quot;Last night we became aware of a potential security issue that could ",
+    "created_at": "2026-12-31T12:31:23.939845+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190170",
+    "title": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
+    "link": "https://cybersecuritynews.com/corporate-networks/",
+    "published": "Thu, 31 Dec 2026 12:05:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listings appeared on BreachForums and Telegram, but neit",
+    "created_at": "2026-12-31T12:31:34.973030+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190157",
+    "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack",
+    "link": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
+    "published": "Thu, 31 Dec 2026 12:11:54 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Crypto.com warned on December 31 that transaction data belonging to some customers of its Exchange trading platform may have been exposed in a security incident at ScyllaDB, a third-party database provider. The company said it had contacted everyone ",
+    "created_at": "2026-12-31T12:31:46.092999+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190222",
+    "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
+    "link": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
+    "published": "Thu, 31 Dec 2026 12:20:15 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage. The 80 minutes refers to the uploa",
+    "created_at": "2026-12-31T12:31:51.893611+00:00"
   }
 ]
