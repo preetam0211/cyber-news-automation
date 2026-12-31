@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "published": "Tue, 01 Dec 2026 22:20:26 +0530",
-    "source": "The Hacker News",
-    "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n&quot;A vulnerability",
-    "created_at": "2026-12-01T17:31:14.265106+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177348",
-    "title": "Microsoft to Add Extra Validation Step for Entra ID Users Using SMS or Voice MFA",
-    "link": "https://cybersecuritynews.com/entra-id-mfa-verification/",
-    "published": "Tue, 01 Dec 2026 17:13:28 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft began rolling out an extra verification step for Microsoft Entra ID users who rely on text messages or voice calls for multifactor authentication (MFA). The worldwide rollout began in mid-November 2026, according to Microsoft Message Center",
-    "created_at": "2026-12-01T17:31:20.177038+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-    "published": "Tue, 01 Dec 2026 12:50:15 -0500",
-    "source": "BleepingComputer",
-    "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-    "created_at": "2026-12-01T18:01:16.390488+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
     "title": "Canada says AI-driven attack breached its export permit system",
     "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
@@ -9421,5 +9394,14 @@
     "source": "CybersecurityNews",
     "summary": "GitHub patched a security flaw that could have let attackers hijack some GitHub Actions workflows, the automated jobs developers use to test, build, and release software. The company temporarily reduced the service’s availability while it contained t",
     "created_at": "2026-12-31T17:31:05.976779+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190272",
+    "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
+    "link": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+    "published": "Thu, 31 Dec 2026 17:33:02 +0000",
+    "source": "CybersecurityNews",
+    "summary": "France took its passport, national identity card and driver’s license website offline on Thursday, December 31, 2026, after confirming a data breach at France Titres. The government also shut down its main tax website that day, but for a different re",
+    "created_at": "2026-12-31T18:01:17.121779+00:00"
   }
 ]
