@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-    "title": "UK probes suspected AI-powered cyberattack on pensions department",
-    "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-    "published": "Tue, 01 Dec 2026 14:59:41 -0500",
-    "source": "BleepingComputer",
-    "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-    "created_at": "2026-12-01T20:01:15.961392+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
     "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
     "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
