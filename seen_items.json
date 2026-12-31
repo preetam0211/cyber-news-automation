@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-    "title": "Why the Service Desk Must Rethink Identity Verification",
-    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-    "published": "Tue, 01 Dec 2026 10:01:11 -0500",
-    "source": "BleepingComputer",
-    "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help de",
-    "created_at": "2026-12-01T15:31:15.066362+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
     "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
@@ -9430,5 +9421,23 @@
     "source": "BleepingComputer",
     "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
     "created_at": "2026-12-31T15:01:10.463264+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+    "source": "The Hacker News",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurre",
+    "created_at": "2026-12-31T16:01:15.559971+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+    "source": "BleepingComputer",
+    "summary": "Nearly 9 million email addresses from Vail Resorts&#x27; systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "created_at": "2026-12-31T16:01:29.234048+00:00"
   }
 ]
