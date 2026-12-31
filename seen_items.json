@@ -9502,5 +9502,14 @@
     "source": "CybersecurityNews",
     "summary": "The National Security Agency and four other U.S. agencies are urging organizations to replace several widely used public-key cryptography standards sooner than planned. The joint statement calls for immediate action on the Digital Signature Algorithm",
     "created_at": "2026-12-31T09:01:37.038902+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190101",
+    "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+    "link": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+    "published": "Thu, 31 Dec 2026 09:09:29 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic says hackers tried to break into its systems around the same time Google suffered a breach that exposed software code from two Gemini 4 models. Anthropic CEO Dario Amodei said the attempts did not compromise his company. The incidents occur",
+    "created_at": "2026-12-31T09:31:08.045651+00:00"
   }
 ]
