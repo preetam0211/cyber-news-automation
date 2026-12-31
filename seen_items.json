@@ -9475,5 +9475,14 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic says hackers tried to break into its systems around the same time Google suffered a breach that exposed software code from two Gemini 4 models. Anthropic CEO Dario Amodei said the attempts did not compromise his company. The incidents occur",
     "created_at": "2026-12-31T09:31:08.045651+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190116",
+    "title": "WhatsApp Can Track 198 Chat Data Fields to Build Profiles of Your Relationships Without Reading Messages",
+    "link": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+    "published": "Thu, 31 Dec 2026 10:06:36 +0000",
+    "source": "CybersecurityNews",
+    "summary": "WhatsApp for Mac can record when you add someone to your contacts, how often you open their profile, and how many of their messages disappear unread. Researchers at Symbolic Software found 198 fields in a single conversation activity record in WhatsA",
+    "created_at": "2026-12-31T10:31:10.501485+00:00"
   }
 ]
