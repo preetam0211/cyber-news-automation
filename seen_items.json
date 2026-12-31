@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177137",
-    "title": "FBI Launches 90-Day Countershift Campaign to Combat AI-Driven Cyberattacks and Credential Theft",
-    "link": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
-    "published": "Tue, 01 Dec 2026 08:54:52 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The FBI launched Countershift on November 30, 2026, a 90-day national cyber defense campaign to help businesses, utilities, and local governments respond to faster cyberattacks, credential theft, and identity fraud. The campaign runs through March 1,",
-    "created_at": "2026-12-01T09:01:14.104304+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177149",
-    "title": "Microsoft Revamps Azure and Entra ID Bug Bounty Programs, Offers Up to $100,000 for Critical Flaws",
-    "link": "https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/",
-    "published": "Tue, 01 Dec 2026 08:58:52 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has revamped its Azure and Identity bug bounty programs, moving Microsoft Entra ID into the Identity program and changing how it sets rewards for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards of up to $100,000 ",
-    "created_at": "2026-12-01T09:01:25.632955+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177163",
     "title": "Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline",
     "link": "https://cybersecuritynews.com/canada-government-network-breach/",
@@ -9484,5 +9466,41 @@
     "source": "BleepingComputer",
     "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
     "created_at": "2026-12-31T08:31:15.528248+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+    "source": "The Hacker News",
+    "summary": "Google has announced that it&#x27;s upgrading Android&#x27;s network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it&#x27;s rolling out hybrid post-quantum key ",
+    "created_at": "2026-12-31T09:01:12.728587+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing eviden",
+    "created_at": "2026-12-31T09:01:23.781982+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+    "source": "The Hacker News",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters report",
+    "created_at": "2026-12-31T09:01:34.930998+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190049",
+    "title": "NSA Confirms New Security Risks in ECC, DSA, and Diffie-Hellman Cryptography",
+    "link": "https://cybersecuritynews.com/nsa-cryptography-security-risks/",
+    "published": "Thu, 31 Dec 2026 08:51:58 +0000",
+    "source": "CybersecurityNews",
+    "summary": "The National Security Agency and four other U.S. agencies are urging organizations to replace several widely used public-key cryptography standards sooner than planned. The joint statement calls for immediate action on the Digital Signature Algorithm",
+    "created_at": "2026-12-31T09:01:37.038902+00:00"
   }
 ]
