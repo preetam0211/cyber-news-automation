@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177318",
-    "title": "Hackers Hide Password-Stealing Malware in Hugging Face AI Models, Then Trick Users Into Running It",
-    "link": "https://cybersecuritynews.com/malware-in-hugging-face-ai-models/",
-    "published": "Tue, 01 Dec 2026 14:08:41 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers hid a Windows password stealer inside two AI models uploaded to Hugging Face, then changed the files so the models would tell users to run the malware. The downloads could still answer questions normally. What gave them away was an unexpected",
-    "created_at": "2026-12-01T14:31:16.678181+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "title": "Japan's largest power company JERA hacked, operations unaffected",
-    "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "published": "Tue, 01 Dec 2026 09:18:36 -0500",
-    "source": "BleepingComputer",
-    "summary": "JERA, Japan&#x27;s largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-    "created_at": "2026-12-01T14:31:28.542341+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
     "title": "Why the Service Desk Must Rethink Identity Verification",
     "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
@@ -9439,5 +9421,14 @@
     "source": "CybersecurityNews",
     "summary": "Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will make hybrid post-quantum key exchange the preferr",
     "created_at": "2026-12-31T13:01:06.273064+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+    "source": "BleepingComputer",
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "created_at": "2026-12-31T15:01:10.463264+00:00"
   }
 ]
