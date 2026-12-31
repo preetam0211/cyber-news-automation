@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177129",
-    "title": "Anthropic’s Claude Discovers Theoretical Attack on NIST Post-Quantum Cryptography Standards",
-    "link": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
-    "published": "Tue, 01 Dec 2026 04:03:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Anthropic has published research from an unreleased Claude model that identifies a theoretical quantum attack on some of the mathematics behind two NIST post-quantum cryptography standards. The research does not show how to break either standard at t",
-    "created_at": "2026-12-01T04:31:11.136083+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177133",
-    "title": "Google Authenticator Update Crashes on iPhones, Then Locks Users Out of Accounts",
-    "link": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
-    "published": "Tue, 01 Dec 2026 04:23:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Google Authenticator update released on November 30, 2026, is crashing on some iPhones running iOS 27, leaving users unable to sign in to accounts that require a one-time code. People who installed version 5.2.2 say the app shows its logo and close",
-    "created_at": "2026-12-01T04:31:15.909635+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
@@ -9520,5 +9502,14 @@
     "source": "CybersecurityNews",
     "summary": "Zoho confirmed a data breach on December 30, 2026, after hackers took over two employee accounts and used one to copy information from an internal customer records system. The company said customer passwords, sign-in tokens and business data stored i",
     "created_at": "2026-12-31T03:01:09.261847+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189911",
+    "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls",
+    "link": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/",
+    "published": "Thu, 31 Dec 2026 04:32:34 +0000",
+    "source": "CybersecurityNews",
+    "summary": "A Linux kernel flaw dubbed BunkerBuster (CVE-2026-157642) could allow remote attackers to access SSH and other services that a server’s firewall is configured to block. Ikotas Labs disclosed the vulnerability on December 28 after researching the Linu",
+    "created_at": "2026-12-31T05:01:08.672860+00:00"
   }
 ]
