@@ -9511,5 +9511,14 @@
     "source": "BleepingComputer",
     "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
     "created_at": "2026-12-30T23:01:26.550487+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+    "source": "The Hacker News",
+    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that&#x27;s assessed to be used ",
+    "created_at": "2026-12-31T01:31:17.928415+00:00"
   }
 ]
