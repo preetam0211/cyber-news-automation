@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "published": "Tue, 01 Dec 2026 11:56:48 +0530",
-    "source": "The Hacker News",
-    "summary": "A breach of Canada&#x27;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, ",
-    "created_at": "2026-12-01T07:31:11.305385+00:00"
-  },
-  {
-    "guid": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-    "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-    "published": "Tue, 01 Dec 2026 02:00:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labe",
-    "created_at": "2026-12-01T07:31:22.853876+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177155",
-    "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies",
-    "link": "https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/",
-    "published": "Tue, 01 Dec 2026 07:44:38 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) says hackers are using AI tools such as ARTEX, PentAGI, and HexStrike to run cyberattacks faster and at greater scale. In a November 30 alert, CISA said it had observed and responded to",
-    "created_at": "2026-12-01T08:01:14.658771+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
     "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -9493,5 +9466,23 @@
     "source": "CybersecurityNews",
     "summary": "A ClearFake-delivered Amatera Stealer sample uploaded about 2.45 MB of data from a Windows 10 workstation in 57 seconds, then left behind four more payloads. About 90 minutes later, one of those implants launched a hidden Chrome browser. The browser ",
     "created_at": "2026-12-31T07:01:23.643561+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=189854",
+    "title": "AI DevOps Tools Power Rankings: 10 Leaders for 2027",
+    "link": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+    "published": "Thu, 31 Dec 2026 07:21:13 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Every change to production carries risk, and modern organisations make thousands of changes a day. The discipline of DevOps exists to make that pace survivable through automation: pipelines that build and test, infrastructure defined as code, monitor",
+    "created_at": "2026-12-31T08:01:15.236759+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190061",
+    "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
+    "link": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
+    "published": "Thu, 31 Dec 2026 07:57:01 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites. It also ",
+    "created_at": "2026-12-31T08:01:26.091418+00:00"
   }
 ]
