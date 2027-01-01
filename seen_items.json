@@ -9394,5 +9394,14 @@
     "source": "CybersecurityNews",
     "summary": "Hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability. The kit tries to steal iPhone login cookies, but researchers have not confirmed that the attackers s",
     "created_at": "2027-01-01T04:01:16.662872+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190292",
+    "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+    "link": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+    "published": "Fri, 01 Jan 2027 05:26:30 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID. In its December 31 incident notice, Foxit said attackers accessed some client secrets ",
+    "created_at": "2027-01-01T05:31:10.716592+00:00"
   }
 ]
