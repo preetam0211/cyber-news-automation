@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177778",
-    "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
-    "link": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
-    "published": "Wed, 02 Dec 2026 13:45:27 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure p",
-    "created_at": "2026-12-02T14:01:11.515709+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177916",
-    "title": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
-    "link": "https://cybersecuritynews.com/wardenstealer-malware/",
-    "published": "Wed, 02 Dec 2026 13:48:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "WardenStealer, a Windows information stealer written in Rust, is collecting login tokens, session cookies, and API keys tied to ChatGPT, Claude, and other AI tools. The stolen data can give criminals access to accounts or paid AI services without kno",
-    "created_at": "2026-12-02T14:01:21.819458+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177959",
     "title": "FBI Warns Fake European Investors Are Stealing Cryptocurrency From US Tech Startups",
     "link": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/",
