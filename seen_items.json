@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177553",
-    "title": "Node.js 24.23.0 Strengthens Server Security Against Network Access-Control Bypass",
-    "link": "https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/",
-    "published": "Wed, 02 Dec 2026 07:19:06 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The Node.js project released version 24.23.0 on November 30, 2026, bringing a stricter network access check to its Krypton long-term support branch. The update changes how servers using net.BlockList handle incoming connections when Node.js cannot de",
-    "created_at": "2026-12-02T07:31:26.130611+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177597",
-    "title": "OpenAI Releases GPT-6.2 Cyber With Advanced Cybersecurity Capabilities",
-    "link": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
-    "published": "Wed, 02 Dec 2026 07:24:05 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenAI announced GPT-6.2 Cyber on December 1, 2026, as part of an expanded partnership with Amazon Web Services. The company says the model performs better on cybersecurity tasks and uses tokens more efficiently. However, it did not provide a release",
-    "created_at": "2026-12-02T07:31:37.147565+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
     "title": "Google upgrades Android security and scam protection features",
     "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
