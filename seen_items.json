@@ -9385,5 +9385,14 @@
     "source": "CybersecurityNews",
     "summary": "Zapier has confirmed a data breach involving customer records and automated workflow settings. In a December 31 security bulletin, the company said an unauthorized third party used a staff account to access Looker, its internal analytics tool. From M",
     "created_at": "2027-01-01T03:31:11.320703+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190283",
+    "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+    "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+    "published": "Fri, 01 Jan 2027 03:53:22 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability. The kit tries to steal iPhone login cookies, but researchers have not confirmed that the attackers s",
+    "created_at": "2027-01-01T04:01:16.662872+00:00"
   }
 ]
