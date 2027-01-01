@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=178164",
-    "title": "Google Strengthens Android 17 to Protect Phones From Unsafe Wi-Fi and USB Threats",
-    "link": "https://cybersecuritynews.com/android-17-security-updates/",
-    "published": "Wed, 02 Dec 2026 17:04:42 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Google began rolling out the Android 17 December update on December 1, giving users separate controls to stop their phones from automatically rejoining unsecured Wi-Fi networks and to block new USB data connections while the screen is locked. The saf",
-    "created_at": "2026-12-02T18:31:15.587161+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=178227",
-    "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems",
-    "link": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
-    "published": "Wed, 02 Dec 2026 17:40:26 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The U.S. National Security Agency is urging owners, operators, and vendors of National Security Systems (NSS) to speed up their move to post-quantum cryptography (PQC). In a December 1 cybersecurity advisory, the agency said teams can reduce risk now",
-    "created_at": "2026-12-02T18:31:26.442981+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
     "title": "Foxconn confirms security breach after hackers demand $15 million",
     "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
