@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-    "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-    "published": "Wed, 02 Dec 2026 08:05:42 -0500",
-    "source": "BleepingComputer",
-    "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-    "created_at": "2026-12-02T13:31:08.370803+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177808",
-    "title": "PavokwiLoader Malware Hijacks Windows Browsers to Steal Passwords and Crypto Wallet Data",
-    "link": "https://cybersecuritynews.com/pavokwiloader-malware/",
-    "published": "Wed, 02 Dec 2026 13:16:03 +0000",
-    "source": "CybersecurityNews",
-    "summary": "PavokwiLoader, a Windows malware loader that lets attackers control browsers on a hidden desktop, can also deliver a separate infostealer that targets saved passwords, session cookies, and cryptocurrency wallet data. The two payloads put the same inf",
-    "created_at": "2026-12-02T13:31:18.479005+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177778",
     "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
     "link": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
@@ -9268,5 +9250,14 @@
     "source": "CybersecurityNews",
     "summary": "Anthropic says it mistakenly sent private Claude chat titles to Sift, an outside company it uses to detect fraud and fake accounts. The sharing affected Claude on the web and Claude Desktop across all plans from June 2024 through December 2026. In it",
     "created_at": "2027-01-01T12:01:18.258112+00:00"
+  },
+  {
+    "guid": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+    "source": "BleepingComputer",
+    "summary": "A new iOS 27 exploit kit named &quot;d0wnp0ur&quot; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+    "created_at": "2027-01-01T14:01:10.414739+00:00"
   }
 ]
