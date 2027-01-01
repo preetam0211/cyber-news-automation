@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177277",
-    "title": "Windows Server LDAP Signing Bypass Flaw CVE-2026-70229 Could Enable Active Directory Takeover",
-    "link": "https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/",
-    "published": "Wed, 02 Dec 2026 12:05:21 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A Windows Server flaw could let attackers make unauthorized changes in Active Directory even when domain controllers require LDAP signing. Microsoft patched CVE-2026-70229 on October 13, 2026, and rates it Critical with a CVSS base score of 8.1. Micr",
-    "created_at": "2026-12-02T12:31:19.992282+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177661",
-    "title": "Zyxel Warns of Vulnerability in Network Switches Allowing Password-Free Access for Hackers",
-    "link": "https://cybersecuritynews.com/zyxel-network-switches-vulnerability/",
-    "published": "Wed, 02 Dec 2026 12:12:39 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Zyxel Networks has released firmware updates to fix six vulnerabilities in five GS1200v3 series network switches. The most serious flaw, CVE-2026-109102, could let an attacker on the local network enable a debug function without knowing the switch’s ",
-    "created_at": "2026-12-02T12:31:27.472232+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177721",
     "title": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
     "link": "https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/",
