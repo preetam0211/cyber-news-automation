@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-    "title": "FBI warns of scammers impersonating European venture capitalists",
-    "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-    "published": "Wed, 02 Dec 2026 05:16:28 -0500",
-    "source": "BleepingComputer",
-    "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-    "created_at": "2026-12-02T10:31:12.646561+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=177602",
     "title": "Hackers Use WhatsApp and Facebook to Target Victims With Powerful Windows Spyware",
     "link": "https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/",
@@ -9322,5 +9313,14 @@
     "source": "CybersecurityNews",
     "summary": "ProjectDiscovery’s internal security test spilled into public GitHub repositories on January 1, 2027, exposing build credentials and briefly distributing signed test templates to Nuclei users. StepSecurity reported that a leaked personal access token",
     "created_at": "2027-01-01T10:01:20.492078+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+    "source": "The Hacker News",
+    "summary": "Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n&quot;We rece",
+    "created_at": "2027-01-01T11:01:23.134698+00:00"
   }
 ]
