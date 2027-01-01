@@ -9376,5 +9376,14 @@
     "source": "BleepingComputer",
     "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
     "created_at": "2026-12-31T21:01:18.724702+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+    "source": "The Hacker News",
+    "summary": "Some of the software showing up in this week&#x27;s crime reports is stuff you&#x27;d happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make di",
+    "created_at": "2027-01-01T02:31:16.840361+00:00"
   }
 ]
