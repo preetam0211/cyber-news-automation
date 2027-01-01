@@ -1,32 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177889",
-    "title": "Critical Gemini CLI Vulnerability Lets Hackers Run Malicious Commands Without Login",
-    "link": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
-    "published": "Wed, 02 Dec 2026 14:34:46 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A critical vulnerability in Google Gemini CLI’s automated GitHub Actions workflows could let remote attackers execute commands and read sensitive files through crafted GitHub issue text. Tracked as CVE-2026-85259, the flaw affects legacy workflows in",
-    "created_at": "2026-12-02T15:31:14.272510+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=177962",
-    "title": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
-    "link": "https://cybersecuritynews.com/mcp-oauth-flaws/",
-    "published": "Wed, 02 Dec 2026 14:52:59 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tool",
-    "created_at": "2026-12-02T15:31:25.908169+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-    "published": "Wed, 02 Dec 2026 20:27:04 +0530",
-    "source": "The Hacker News",
-    "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sen",
-    "created_at": "2026-12-02T15:31:31.803004+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=178062",
     "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
     "link": "https://cybersecuritynews.com/node-js-issues-security-alert/",
