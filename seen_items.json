@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=177602",
-    "title": "Hackers Use WhatsApp and Facebook to Target Victims With Powerful Windows Spyware",
-    "link": "https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/",
-    "published": "Wed, 02 Dec 2026 11:29:02 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers used WhatsApp, Facebook Messenger, and email to target members of Azerbaijani civil society with custom Windows spyware. The operators sent links that appeared to lead to appeals about political prisoners or to project proposals. Known target",
-    "created_at": "2026-12-02T11:31:09.733808+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-    "published": "Wed, 02 Dec 2026 17:00:00 +0530",
-    "source": "The Hacker News",
-    "summary": "Almost every time I talk with people about AI, it&#x27;s being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from ",
-    "created_at": "2026-12-02T12:01:14.434961+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
     "title": "HPE warns of hardcoded credentials in Networking COP platform",
     "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
@@ -9322,5 +9304,32 @@
     "source": "The Hacker News",
     "summary": "Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n&quot;We rece",
     "created_at": "2027-01-01T11:01:23.134698+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+    "source": "The Hacker News",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted ",
+    "created_at": "2027-01-01T12:01:13.015158+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+    "source": "The Hacker News",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, ",
+    "created_at": "2027-01-01T12:01:15.551397+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190307",
+    "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
+    "link": "https://cybersecuritynews.com/claude-shared-private-chat-titles/",
+    "published": "Fri, 01 Jan 2027 11:44:55 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Anthropic says it mistakenly sent private Claude chat titles to Sift, an outside company it uses to detect fraud and fake accounts. The sharing affected Claude on the web and Claude Desktop across all plans from June 2024 through December 2026. In it",
+    "created_at": "2027-01-01T12:01:18.258112+00:00"
   }
 ]
