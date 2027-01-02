@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-    "published": "Thu, 03 Dec 2026 18:04:55 +0530",
-    "source": "The Hacker News",
-    "summary": "Having multi-factor authentication (MFA) in place doesn&#x27;t mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their acc",
-    "created_at": "2026-12-03T13:31:13.035680+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
     "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
     "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
