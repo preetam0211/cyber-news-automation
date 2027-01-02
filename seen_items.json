@@ -9079,5 +9079,14 @@
     "source": "BleepingComputer",
     "summary": "A new iOS 27 exploit kit named &quot;d0wnp0ur&quot; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
     "created_at": "2027-01-01T14:01:10.414739+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+    "source": "The Hacker News",
+    "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&#x27;s Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wn",
+    "created_at": "2027-01-02T03:01:14.171350+00:00"
   }
 ]
