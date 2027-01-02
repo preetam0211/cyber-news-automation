@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=178231",
-    "title": "OpenSSH Warns Hackers Could Decrypt Today’s SSH Traffic Using Future Quantum Computers",
-    "link": "https://cybersecuritynews.com/openssh-post-quantum-cryptography/",
-    "published": "Thu, 03 Dec 2026 02:42:15 +0000",
-    "source": "CybersecurityNews",
-    "summary": "OpenSSH warns that attackers could record encrypted SSH traffic today and read it later if quantum computers become powerful enough to break the older methods used to set up those connections. The OpenSSH 10.1 release, issued on October 6, 2025, made",
-    "created_at": "2026-12-03T03:01:16.069763+00:00"
-  },
-  {
     "guid": "https://cybersecuritynews.com/?p=178235",
     "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
     "link": "https://cybersecuritynews.com/netkit-telnet-vulnerability/",
@@ -9088,5 +9079,14 @@
     "source": "The Hacker News",
     "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&#x27;s Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wn",
     "created_at": "2027-01-02T03:01:14.171350+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190314",
+    "title": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk",
+    "link": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+    "published": "Sat, 02 Jan 2027 03:29:43 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Michelin confirmed on January 1, 2027, that a cybersecurity incident affected part of its IT systems. The French tire maker said its teams moved to isolate affected systems as soon as they detected the incident. In its public statement, Michelin warn",
+    "created_at": "2027-01-02T03:31:09.912269+00:00"
   }
 ]
