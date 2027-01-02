@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=178261",
-    "title": "Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs",
-    "link": "https://cybersecuritynews.com/microsoft-warns-softwareok-malware/",
-    "published": "Thu, 03 Dec 2026 06:48:43 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s",
-    "created_at": "2026-12-03T07:01:17.121089+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
     "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
