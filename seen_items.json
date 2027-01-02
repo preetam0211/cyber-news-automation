@@ -1,41 +1,5 @@
 [
   {
-    "guid": "https://cybersecuritynews.com/?p=178460",
-    "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
-    "link": "https://cybersecuritynews.com/european-commission-it-outage/",
-    "published": "Thu, 03 Dec 2026 11:05:57 +0000",
-    "source": "CybersecurityNews",
-    "summary": "The European Commission’s core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work. Four EU officials told Euronews that key services were unavailable, including the Commission’s corporate virt",
-    "created_at": "2026-12-03T12:31:14.782198+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=178352",
-    "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
-    "link": "https://cybersecuritynews.com/chinese-speaking-hackers/",
-    "published": "Thu, 03 Dec 2026 11:38:14 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromi",
-    "created_at": "2026-12-03T12:31:36.608588+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=178483",
-    "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
-    "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
-    "published": "Thu, 03 Dec 2026 12:04:00 +0000",
-    "source": "CybersecurityNews",
-    "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they co",
-    "created_at": "2026-12-03T12:31:53.825574+00:00"
-  },
-  {
-    "guid": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-    "title": "Patches Take Weeks, Here's What to Do Until Then",
-    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-    "published": "Thu, 03 Dec 2026 17:33:32 +0530",
-    "source": "The Hacker News",
-    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in t",
-    "created_at": "2026-12-03T13:01:41.986227+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
     "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
     "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
@@ -8899,5 +8863,32 @@
     "source": "CybersecurityNews",
     "summary": "Microsoft has brought MAI Cyber 2 Flash to its MDASH software security scanner, giving some preview customers access to a cheaper AI model for finding vulnerabilities in code. In a December 31 announcement, Microsoft said the model found 85.14% of kn",
     "created_at": "2027-01-02T09:01:10.561318+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "published": "Sat, 02 Jan 2027 17:30:38 +0530",
+    "source": "The Hacker News",
+    "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribu",
+    "created_at": "2027-01-02T13:01:21.954961+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "published": "Sat, 02 Jan 2027 17:55:16 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said to",
+    "created_at": "2027-01-02T13:01:34.164464+00:00"
+  },
+  {
+    "guid": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "published": "Sat, 02 Jan 2027 18:00:52 +0530",
+    "source": "The Hacker News",
+    "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and &quot;funds have been drained&quot; from some customers of its Alby Cloud hosting service, it said today.\n\nAs a precaution, i",
+    "created_at": "2027-01-02T13:01:46.474863+00:00"
   }
 ]
