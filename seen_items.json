@@ -1,14 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-    "published": "Thu, 03 Dec 2026 02:25:58 -0500",
-    "source": "BleepingComputer",
-    "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-    "created_at": "2026-12-03T07:31:26.567581+00:00"
-  },
-  {
     "guid": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
