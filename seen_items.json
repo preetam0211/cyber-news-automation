@@ -1,23 +1,5 @@
 [
   {
-    "guid": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "published": "Thu, 03 Dec 2026 08:30:00 -0500",
-    "source": "BleepingComputer",
-    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-    "created_at": "2026-12-03T14:01:32.236504+00:00"
-  },
-  {
-    "guid": "https://cybersecuritynews.com/?p=178560",
-    "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
-    "link": "https://cybersecuritynews.com/fake-captcha-checks/",
-    "published": "Thu, 03 Dec 2026 13:34:37 +0000",
-    "source": "CybersecurityNews",
-    "summary": "A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a malicious command look like part of a routine secur",
-    "created_at": "2026-12-03T14:01:57.546882+00:00"
-  },
-  {
     "guid": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
     "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
