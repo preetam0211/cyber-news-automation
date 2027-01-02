@@ -8962,5 +8962,14 @@
     "source": "CybersecurityNews",
     "summary": "Michelin confirmed on January 1, 2027, that a cybersecurity incident affected part of its IT systems. The French tire maker said its teams moved to isolate affected systems as soon as they detected the incident. In its public statement, Michelin warn",
     "created_at": "2027-01-02T03:31:09.912269+00:00"
+  },
+  {
+    "guid": "https://cybersecuritynews.com/?p=190350",
+    "title": "Microsoft’s MAI Cyber 2 Flash AI Finds Software Vulnerabilities at One-Tenth the Cost",
+    "link": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+    "published": "Sat, 02 Jan 2027 08:57:23 +0000",
+    "source": "CybersecurityNews",
+    "summary": "Microsoft has brought MAI Cyber 2 Flash to its MDASH software security scanner, giving some preview customers access to a cheaper AI model for finding vulnerabilities in code. In a December 31 announcement, Microsoft said the model found 85.14% of kn",
+    "created_at": "2027-01-02T09:01:10.561318+00:00"
   }
 ]
